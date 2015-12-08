@@ -6,7 +6,7 @@ Handle incoming requests from php backend and forward them to actual workers, al
 ## Worker (Iso-eval)
 Program which executes and evaluates tasks given by QM. Its internally divided into net part (communication with QM) and evaluation part which evaluates task itself.
 
-* **Submission** - It corresponds with job. But logically submission is larger term enclosing user submit of exercise, its evaluation and all other information.
+* **Submission** - It corresponds with job. But logically submission is larger term enclosing user submit of exercise (solution) and all other information which are needed for evaluation.
 
 * **Job** - Basically structure which is transfered from QM (Aka. one request from QM is job). Internally set of tasks. Job itself has configuration which includes all information about this one submission.
 
