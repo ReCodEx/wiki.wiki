@@ -138,10 +138,10 @@ results:
 	  killed:
 	  message: "Time limit exceeded"  # status message
 	- task-id: eval1
-          exitcode: 0
-          .
-          .
-          .
+	  exitcode: 0
+	  .
+	  .
+	  .
 ```
 
 ### Logs
