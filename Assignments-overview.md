@@ -126,15 +126,22 @@ Parameters are only read by the tasks (they can be used in task parameters). Som
 #### Example result file
 
 ```
+job-id: 5
 results:
-	exitcode: 0
-	status: RE # two letter status code
-	exitsig: 1
-	time: 5 # in seconds
-	time-wall: 5 # in seconds
-	memory: 50000 # in KB
-	killed:
-	message: "Time limit exceeded" # status message
+        - task-id: compile1
+	  exitcode: 0
+	  status: RE  # two letter status code
+	  exitsig: 1
+	  time: 5  # in seconds
+	  time-wall: 5  # in seconds
+	  memory: 50000  # in KB
+	  killed:
+	  message: "Time limit exceeded"  # status message
+        - task-id: eval1
+          exitcode: 0
+          .
+          .
+          .
 ```
 
 ### Logs
