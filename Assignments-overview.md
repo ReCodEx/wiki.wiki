@@ -105,6 +105,9 @@ tasks:
 			memory: 50000 # in KB
 			parallel: false # time and memory limits are merged from all potential processes/threads
 			disk-usage: 5 # MB
+			directory-bindings:
+				- "/tmp/prepared": "/box"
+				- "/tmp/skeleton": "/"
 			environ-variable:
 				ISOLATE_BOX: "/box"
 				ISOLATE_TMP: "/tmp"
