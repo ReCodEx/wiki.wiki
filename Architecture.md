@@ -36,6 +36,11 @@ limits:
     memory: 50000  # in KB
     parallel: false  # time and memory limits are merged
     disk-usage: 5  # MB
+sandboxes-wrap-limits:
+    - name: "isolate"
+      time: 10  # in seconds
+    - name: "csharp"
+      time: 20  # in seconds
 ...
 ```
 
