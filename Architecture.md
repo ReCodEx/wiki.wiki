@@ -20,6 +20,7 @@ Worker should have some default configuration which is applied to worker itself 
 job-collector:
     hostname: "localhost"
     port: 36587
+    headers: exact_time&&all
 file-manager:
     file-collector:
         hostname: "localhost"
