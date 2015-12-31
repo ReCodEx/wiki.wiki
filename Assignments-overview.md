@@ -114,8 +114,6 @@ tasks:
 			  parallel: false  # time and memory limits are merged from all potential processes/threads
 			  disk-blocks: 50
 			  disk-inodes: 5
-			  directory-bindings:  # describes which folders will be visible inside sandbox
-				- "/tmp/prepared_home": "/home/"
 ...
 ```
 
