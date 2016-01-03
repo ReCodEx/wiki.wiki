@@ -45,7 +45,8 @@ limits:
     stack-size: 50000  # KB
     memory: 50000  # in KB
     parallel: false  # time and memory limits are merged
-    disk-usage: 5  # MB
+    disk-blocks: 50
+    disk-inodes: 5
 sandboxes-wrap-limits:
     - name: "isolate"
       time: 10  # in seconds
