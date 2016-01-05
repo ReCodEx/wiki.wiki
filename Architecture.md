@@ -24,7 +24,7 @@ headers:
         - c
         - python
     threads: 2
-hwgroup: "group1"
+    hwgroup: "group1"
 file-manager:
     file-collector:
         hostname: "localhost"
