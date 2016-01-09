@@ -47,6 +47,8 @@ limits:
     parallel: false  # time and memory limits are merged
     disk-blocks: 50
     disk-inodes: 5
+    bound-directories:
+        /tmp/isoeval/eval5: /eval
 sandboxes-wrap-limits:
     - name: "isolate"
       time: 10  # in seconds
