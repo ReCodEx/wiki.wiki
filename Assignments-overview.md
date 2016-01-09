@@ -115,7 +115,7 @@ tasks:
 				ISOLATE_BOX: "/box"
 				ISOLATE_TMP: "/tmp"
 			  chdir: /evaluate
-			  directory-bindings:
+			  bound-directories:
 			  	/tmp/isoeval/eval_5: /evaluate
 			- hw-group-id: group2  # determines specific limits for specific machines
 			  time: 6  # seconds
