@@ -1,7 +1,7 @@
 # System configuration
 This page contains steps to set up a server to successfully run **ReCodEx**. Before final release most of them will be included in instalation script or listed as dependecies to binary package (`rpm` or `deb`). This page is mostly oriented to Red Hat based Linux distros (like RHEL, Centos or Fedora), but I'll try to keep updated information about Debian too. Before starting, make sure you have completed basic OS installation and set up, including users and logins, SSH, Git, firewall, etc.
 
-## Menu
+## Table of Content
 * [Common](#common)
 * [Worker](#worker)
 * [Windows Worker](#windows-worker)
