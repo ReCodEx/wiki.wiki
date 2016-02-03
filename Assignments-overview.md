@@ -102,8 +102,8 @@ tasks:
 			  stack-size: 50000  # KB
 			  memory: 50000  # in KB
 			  parallel: false  # time and memory limits are merged from all potential processes/threads
-			  disk-blocks: 50
-			  disk-inodes: 5
+			  disk-size: 50
+			  disk-files: 5
 			  environ-variable:
 				ISOLATE_BOX: "/box"
 				ISOLATE_TMP: "/tmp"
@@ -116,8 +116,8 @@ tasks:
 			  extra-time: 3  # seconds
 			  memory: 60000  # in KB
 			  parallel: false  # time and memory limits are merged from all potential processes/threads
-			  disk-blocks: 50
-			  disk-inodes: 5
+			  disk-size: 50
+			  disk-files: 5
 ...
 ```
 
