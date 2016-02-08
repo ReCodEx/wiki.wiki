@@ -59,6 +59,7 @@ submission:  # information about this particular submission
 	job-id: eval_5
 	language: "cpp"
 	file-collector: "http://localhost:36587"
+	log: true  # default is false, can be omitted, determines whether job execution will be logged
 tasks:
 	- task-id: "fetch_input"
 	  priority: 2
