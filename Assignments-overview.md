@@ -153,7 +153,6 @@ results:
 	- task-id: eval1
 	  status: FAILED
 	  error_message: "Task failed, something very bad happend!"
-		  exitcode: 0
 	  .
 	  .
 	  .
