@@ -110,7 +110,9 @@ tasks:
 				ISOLATE_TMP: "/tmp"
 			  chdir: /evaluate
 			  bound-directories:
-			  	/tmp/isoeval/eval_5: /evaluate
+			  	- src: /tmp/isoeval/eval_5
+			  	  dst: /evaluate
+			  	  mode: RW,NOEXEC
 			- hw-group-id: group2  # determines specific limits for specific machines
 			  time: 6  # seconds
 			  wall-time: 7  # seconds
