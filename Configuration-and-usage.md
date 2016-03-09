@@ -21,6 +21,8 @@ Worker should have some default configuration which is applied to worker itself 
 ```
 worker-id: 1
 broker-uri: tcp://localhost:9657
+broker-ping-interval: 10  # milliseconds
+max-broker-liveness: 10
 headers:
     env:
         - c
