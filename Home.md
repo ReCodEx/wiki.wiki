@@ -4,7 +4,7 @@
 ## Contents
 * [[Home]]
 * [[Architecture]]
-* [[Assigments overview]]
+* [[Assignments overview]]
 * [[Coding style]]
 * [[Configuration and usage]]
 * [[Running a demo version]]
