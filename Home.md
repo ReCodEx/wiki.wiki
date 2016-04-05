@@ -14,5 +14,6 @@
 
 ## Documentation
 * [API documentation](http://recodex.github.io/api-doc)
-* [Programmer doc - Worker](http://recodex.github.io/worker/)
-* [Programmer doc - Broker](http://recodex.github.io/broker/)
+* Programmer documentation
+  * [Worker](http://recodex.github.io/worker/)
+  * [Broker](http://recodex.github.io/broker/)
