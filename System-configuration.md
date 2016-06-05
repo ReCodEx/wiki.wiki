@@ -46,14 +46,13 @@ Install as new version of each package as possible, so mostly Debian packages ar
 - Debian packages: `libyaml-cpp0.5v5` and `libyaml-cpp-dev`.
 - RedHat packages are `yaml-cpp` and `yaml-cpp-devel`.
 
+**Install libcurl library**
+- Debian package is `libcurl4-gnutls-dev`.
+- RedHat package is `libcurl-devel`.
 
 ### Worker specific dependencies
 
 Worker requirements are written in this section. Some parts of this guide may be different for each type of worker, for example Compiler principles worker is not fully covered here.
-
-**Install libcurl library**
-- Debian package is `libcurl4-gnutls-dev`.
-- RedHat package is `libcurl-devel`.
 
 **Install libarchive library** (optional)
 
