@@ -7,7 +7,8 @@
 * [[Assignments overview]]
 * [[Coding style]]
 * [[Configuration and usage]]
-* [[Running a demo version]]
+* [[Communication]]
+* [[Logo]]
 * [[System configuration]]
 * [[Tasks]]
 * [[Terminology]]
@@ -17,3 +18,4 @@
 * Programmer documentation
   * [Worker](http://recodex.github.io/worker/)
   * [Broker](http://recodex.github.io/broker/)
+  * [Monitor](http://recodex.github.io/monitor/)
