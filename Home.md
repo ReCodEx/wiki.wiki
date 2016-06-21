@@ -5,11 +5,11 @@
 * [[Home]]
 * [[Architecture]]
 * [[Assignments overview]]
+* [[Build and Deployment]]
 * [[Coding style]]
 * [[Configuration and usage]]
 * [[Communication]]
 * [[Logo]]
-* [[System configuration]]
 * [[Tasks]]
 * [[Terminology]]
 
