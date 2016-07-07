@@ -10,6 +10,8 @@
 * [[Configuration and usage]]
 * [[Communication]]
 * [[Logo]]
+* [[Monitor]]
+* [[Submissions flow]]
 * [[Tasks]]
 * [[Terminology]]
 
