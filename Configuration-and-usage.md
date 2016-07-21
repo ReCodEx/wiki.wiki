@@ -1,6 +1,6 @@
 # Configuration and usage
 
-This page describes how to set up and run **broker** and **worker** programs. It's supposed to have required binaries installed. For instructions see [[system configuration|System configuration]] page. Also, using _systemd_ is recommended for best user experience, but it's not required. Almost all modern Linux distribuions are using _systemd_ now.
+This page describes how to set up and run **broker** and **worker** programs. It's supposed to have required binaries installed. For instructions see [[Build and Deployment]] page. Also, using _systemd_ is recommended for best user experience, but it's not required. Almost all modern Linux distribuions are using _systemd_ now.
 
 ## Worker
 
