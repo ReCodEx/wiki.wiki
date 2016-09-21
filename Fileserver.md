@@ -6,6 +6,4 @@
 
 ## Installation
 
-## Configuration
-
-## Usage
+## Configuration and usage
