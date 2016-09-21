@@ -5,3 +5,5 @@
 ## Analysis of related projects
 
 ## ReCodEx goals
+
+## Terminology
