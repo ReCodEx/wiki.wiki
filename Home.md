@@ -13,6 +13,10 @@
 * [[Web application]]
 * [[Conclusion]]
 
+## Separated pages
+* [[Logo]]
+* [[Coding style]]
+
 ## Documentation
 * [API documentation](http://recodex.github.io/api-doc)
 * Programmer documentation
