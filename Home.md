@@ -2,18 +2,16 @@
 **ReCodEx** is complex programmer testing solution, primary targeted to technical universities. It's highly customizable and based on modern technologies.
 
 ## Contents
-* [[Home]]
-* [[Architecture]]
-* [[Assignments overview]]
-* [[Build and Deployment]]
-* [[Coding style]]
-* [[Configuration and usage]]
-* [[Communication]]
-* [[Logo]]
+* [[Introduction]]
+* [[User documentation]]
+* [[Project architecture]]
+* [[Worker]]
+* [[Broker]]
 * [[Monitor]]
-* [[Submissions flow]]
-* [[Tasks]]
-* [[Terminology]]
+* [[Fileserver]]
+* [[Web API]]
+* [[Web application]]
+* [[Conclusion]]
 
 ## Documentation
 * [API documentation](http://recodex.github.io/api-doc)
