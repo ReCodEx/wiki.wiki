@@ -4,7 +4,7 @@
 ## Contents
 * [[Introduction]]
 * [[User documentation]]
-* [[Project architecture]]
+* [[Overall architecture]]
 * [[Worker]]
 * [[Broker]]
 * [[Monitor]]
