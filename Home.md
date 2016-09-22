@@ -9,7 +9,7 @@
     * [[Terminology|Introduction#terminology]]
 * [[User documentation]]
 * [[Overall architecture]]
-    * [[Components|Overall architecture#components]]
+    * [[Description|Overall architecture#description]]
     * [[Communication|Overall architecture#communication]]
     * [[Assignments|Overall architecture#assignments]]
     * [[Submission flow|Overall architecture#submission-flow]]
