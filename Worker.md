@@ -23,3 +23,4 @@ Picture below is overall internal architecture of worker which shows its defined
 ## Installation
 
 ## Configuration and usage
+Following text describes how to set up and run worker program. It's supposed to have required binaries installed. For instructions see [[Installation|Worker#installation]] section. Also, using systemd is recommended for best user experience, but it's not required. Almost all modern Linux distributions are using systemd now.
