@@ -1,3 +1,6 @@
+### [[Home]]
+
+### Content
 * [[Introduction]]
 * [[User documentation]]
 * [[Overall architecture]]
