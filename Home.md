@@ -23,6 +23,8 @@
     * [[Architecture|Worker#architecture]]
     * [[Installation|Worker#installation]]
     * [[Configuration and usage|Worker#configuration-and-usage]]
+    * [[Sandboxes|Worker#sandboxes]]
+    * [[Cleaner|Worker#cleaner]]
 * [[Broker]]
     * [[Description|Broker#description]]
     * [[Architecture|Broker#architecture]]
