@@ -1,20 +1,49 @@
 # Worker
 
 ## Description
-**Worker's** main role is securely execute given submission and possibly _evaluate_ results against model solutions provided by submitter. **Worker** is logicaly divided into two parts:
-- **Listener** - listens and communicates with **Broker** through [ZeroMQ](http://zeromq.org/). It receives new jobs, communicates with **Evaluator** part and sends back results or progress.
-- **Evaluator** - gets jobs to evaluate from **Listener** part, evaluate them (possibly in sandbox) and get to know to other part that evaluation ended. This part also communicates with **Fileserver**, downloads needed files and uploads detailed results.
+The **worker's** job is to securely execute submitted assignments and possibly 
+_evaluate_ results against model solutions provided by submitter. **Worker** is 
+divided into two parts:
+- **Listener** - communicates with **Broker** through 
+  [ZeroMQ](http://zeromq.org/). On startup, it introduces itself to the broker. 
+  Then it receives new jobs, passes them to the **Evaluator** part and sends 
+  back results and progress reports.
+- **Evaluator** - gets jobs from the **Listener** part, evaluates them (possibly 
+  in sandbox) and notifies the other part when the evaluation ends. This part 
+  also communicates with **Fileserver**, downloads supplementary files and 
+  uploads detailed results.
 
-**Worker** after getting evaluation request has to:
+These parts run in separate threads that communicate through a ZeroMQ in-process 
+socket. This design allows the worker to keep sending `ping` messages even when 
+it's processing a job.
+
+After receiving an evaluation request, **Worker** has to:
 
 - Download the archive containing submitted source files and configuration file
 - Download any supplementary files based on the configuration file, such as test 
   inputs or helper programs (This is done on demand, using a `fetch` command
   in the assignment configuration)
 - Evaluate the submission accordingly to job configuration
-- During evaluation progress states can be sent back to **Broker**
+- During evaluation progress messages can be sent back to **Broker**
 - Upload the results of the evaluation to the **Fileserver**
 - Notify **Broker** that the evaluation finished
+
+### Header matching
+
+Every worker belongs to exactly one **hardware group** and has a set of headers. 
+These properties help the broker decide which worker is suitable for processing 
+a request. 
+
+The **hardware group** is a string identifier used to group worker machines with 
+simmilar hardware configuration -- for example "i7-4560-quad-ssd". It's 
+important for assignments where running times are compared to those of reference 
+solutions -- we have to make sure that both programs run on simmilar hardware.
+
+The **headers** are a set of key-value pairs that describe the worker's 
+capabilities -- which runtime environments are installed, how many threads can 
+the worker run or whether it measures time precisely.
+
+This information is sent to the broker on startup using the `init` command.
 
 ## Architecture
 Picture below is overall internal architecture of worker which shows its defined classes with private variables and public functions. Vector version of this picture is available [here](https://github.com/ReCodEx/GlobalWiki/raw/master/images/Worker_Internal_Architecture.pdf).
@@ -86,7 +115,11 @@ install> win-build.cmd -test
 install> win-build.cmd -package
 ```
 
-All build binaries and cmake temporary files can be found in *build* folder, classically there will be subfolder *Release* which will contain compiled application with all needed dlls. Once if clickable installation binary is created, it can be found in *build* folder named something like *recodex-worker-${VERSION}-win32.exe*.
+All build binaries and cmake temporary files can be found in *build* folder, 
+classically there will be subfolder *Release* which will contain compiled 
+application with all needed dlls. Once if clickable installation binary is 
+created, it can be found in *build* folder named something like 
+*recodex-worker-VERSION-win32.exe*.
 
 **Clickable installation feature:**
 
@@ -136,7 +169,7 @@ _**TODO**_
 ## Configuration and usage
 Following text describes how to set up and run **worker** program. It's supposed to have required binaries installed. For instructions see [[Installation|Worker#installation]] section. Also, using systemd is recommended for best user experience, but it's not required. Almost all modern Linux distributions are using systemd now.
 
-Installation of **worker** program does following step to your computer:
+The **worker** installation program is composed of following steps:
 - create config file `/etc/recodex/worker/config-1.yml`
 - create _systemd_ unit file `/etc/systemd/system/recodex-worker@.service`
 - put main binary to `/usr/bin/recodex-worker`
@@ -218,9 +251,15 @@ limits:
           mode: RW,NOEXEC
 ```
 
-### Running worker
+### Running the worker
 
-For easy and comfortable managing worker is included systemd unit file. It integrates worker nicely into your Linux system and allow you to run worker automaticaly after system startup for example. It's supposed to have more than one worker on every server, so provided unit file is templated. Each instance of worker have unique string identifier, which is used for managing that instance through systemd. By default, only one worker instance is ready to use after installation. It's ID is "1".
+A systemd unit file is distributed with the worker to simplify its launch. It 
+integrates worker nicely into your Linux system and allows you to run it 
+automatically on system startup. It's possible to have more than one worker on 
+every server, so the provided unit file is templated. Each instance of the 
+worker unit has a unique string identifier, which is used for managing that 
+instance through systemd. By default, only one worker instance is ready to use 
+after installation and its ID is "1".
 
 - Starting worker with id "1" can be done this way:
 ```
@@ -242,7 +281,7 @@ For further information about using systemd please refer to systemd documentatio
 ### Adding new worker
 
 To add a new worker you need to do a few steps:
-- Get unique string ID. Think of one.
+- Make up an unique string ID.
 - Copy default configuration file `/etc/recodex/worker/config-1.yml` to the same directory and name it `config-<your_unique_ID>.yml`
 - Edit that config file to fit your needs. Note that you must at least change _worker-id_ and _logger file_ values to be unique.
 - Run new instance using

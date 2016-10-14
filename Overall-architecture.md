@@ -17,49 +17,51 @@ This section gives detailed overview about communication in ReCodEx solution. Ba
 
 Red connections are through ZeroMQ sockets, Blue are through WebSockets and Green are through HTTP. All ZeroMQ messages are sent as multipart with one string (command, option) per part, with no empty frames (unles explicitly specified otherwise).
 
+### Broker - Worker communication
 
-### Internal worker communication
+Broker is server when communicating with worker. IP address and port are configurable, protocol is TCP. Worker socket is DEALER, broker one is ROUTER type. Because of that, very first part of every (multipart) message from broker to worker must be target worker's socket identity (which is saved on it's **init** command).
 
-Communication between the two worker threads is split into two separate parts, 
-each one holding dedicated connection line. These internal lines are realized by 
-ZeroMQ inproc PAIR sockets. In this section we assume that the thread of the 
-worker which communicates with broker is called _listening thread_ and the other 
-one, which is evaluating incoming jobs is called _execution thread_. _Listening 
-thread_ is a server in both cases (the one who calls the `bind()` method), but 
-because of how ZeroMQ works, it's not very important (`connect()` call in 
-clients can precede server `bind()` call with no issue).
-
-#### Main communication
-
-Main communication is on `inproc://jobs` sockets. _Listening thread_ is waiting 
-for any messages (from broker, jobs and progress sockets) and passes incoming 
-requests to the _execution thread_, which handles them properly.
-
-Commands from _listening thread_ to _execution thread_:
+Commands from broker to worker:
 
 - **eval** - evaluate a job. Requires 3 message frames:
-    - `job_id` - identifier of this job (in ASCII representation -- we avoid endianness issues and also support alphabetic ids)
-    - `job_url` - URI location of archive with job configuration and submitted source code
-    - `result_url` - remote URI where results will be pushed to
+    - `job_id` - identifier of the job (in ASCII representation -- we avoid 
+      endianness issues and also support alphabetic ids)
+    - `job_url` - URL of the archive with job configuration and submitted source 
+      code
+    - `result_url` - URL where the results should be stored after evaluation
+- **intro** - introduce yourself to the broker (with **init** command) - this is 
+  required when the broker loses track of the worker who sent the command. 
+  Possible reasons for such event are e.g. that one of the communicating sides 
+  shut down and restarted without the other side noticing.
+- **pong** - reply to **ping** command, no arguments
 
-Commands from _execution thread_ to _listening thread_:
+Commands from worker to broker:
 
-- **done** - notifying of finished job. Requires 2 message frames:
+- **init** - introduce yourself to the broker. Useful on startup or after reestablishing lost connection. Requires at least 2 arguments:
+    - `hwgroup` - hardware group of this worker
+    - `header` - additional header describing worker capabilities. Format must 
+      be `header_name=value`, every header shall be in a separate message frame. 
+      There is no limit on number of headers.
+
+    There is also an optional third argument - additional information. If 
+    present, it should be separated from the headers with an empty frame. The 
+    format is the same. Supported keys for additional information are:
+    - `description` - a human readable description of the worker for 
+      administrators (it will show up in broker logs)
+    - `current_job` - an identifier of a job the worker is now processing. This 
+      is useful when we're reassembling a connection to the broker and need it 
+      to know the worker won't accept a new job.
+- **done** - notifying of finished job. Contains following message frames:
     - `job_id` - identifier of finished job
-    - `result` - response result, possible values below
-        - OK - everything ok
-        - FAILED - execution failed and cannot be reassigned to another worker (due to error in configuration for example)
-        - INTERNAL_ERROR - execution failed due to internal worker error, but other worker possibly can execute this without error
-    - `message` - non-empty error description if result was not "OK"
-
-
-#### Progress callback
-
-Progress messages are sent through `inproc://progress` sockets. This is only one way communication from _execution thread_ to the _listening thread_.
-
-Commands:
-
-- **progress** - notice about evaluation progress. Requires 2 or 4 arguments:
+    - `result` - response result, possible values are:
+	- OK - evaluation finished successfully
+	- FAILED - job failed and cannot be reassigned to another worker (e.g. 
+	  due to error in configuration)
+	- INTERNAL_ERROR - job failed due to internal worker error, but another 
+	  worker might be able to process it (e.g. downloading a file failed)
+    - `message` - a human readable error message
+- **progress** - notice about evaluation progress. Contains following message 
+  frames
     - `job_id` - identifier of current job
     - `state` - what is happening now. 
         - DOWNLOADED - submission successfuly fetched from fileserver
@@ -75,37 +77,6 @@ Commands:
         - COMPLETED - task was successfully executed without any error, subsequent task will be executed
         - FAILED - task ended up with some error, subsequent task will be skipped
         - SKIPPED - some of the previous dependencies failed to execute, so this task wont be executed at all
-
-
-### Broker - Worker communication
-
-Broker is server when communicating with worker. IP address and port are configurable, protocol is TCP. Worker socket is DEALER, broker one is ROUTER type. Because of that, very first part of every (multipart) message from broker to worker must be target worker's socket identity (which is saved on it's **init** command).
-
-Commands from broker to worker:
-
-- **eval** - evaluate a job. See **eval** command in [Main communication](#main-communication) section
-- **intro** - introduce yourself to the broker (with **init** command) - this is 
-  required when the broker loses track of the worker who sent the command. 
-  Possible reasons for such event are e.g. that one of the communicating sides 
-  shut down and restarted without the other side noticing.
-- **pong** - reply to **ping** command, no arguments
-
-Commands from worker to broker:
-
-- **init** - introduce yourself to the broker. Useful on startup or after reestablishing lost connection. Requires at least 2 arguments:
-    - `hwgroup` - hardware group of this worker
-    - `header` - additional header describing worker capabilities. Format must be `header_name=value`, every header shall be in a separate message frame. There is no maximum limit on number of headers.
-
-    There is also an optional third argument - additional information. If 
-    present, it should be separated from the headers with an empty frame. The 
-    format is the same. Supported keys for additional information are:
-    - `description` - a human readable description of the worker for 
-      administrators (it will show up in broker logs)
-    - `current_job` - an identifier of a job the worker is now processing. This 
-      is useful when we're reassembling a connection to the broker and need it 
-      to know the worker won't accept a new job.
-- **done** - job evaluation finished, see **done** command in [Main communication](#main-communication) section.
-- **progress** - evaluation progress report, see **progress** command in [Progress callback](#progress-callback) section
 - **ping** - tell broker I'm alive, no arguments
 
 #### Heartbeating
