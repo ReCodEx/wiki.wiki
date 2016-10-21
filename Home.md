@@ -17,7 +17,7 @@
     * [[Communication|Overall architecture#communication]]
     * [[Assignments|Overall architecture#assignments]]
     * [[Submission flow|Overall architecture#submission-flow]]
-    * [[Common install|Overall architecture#common-install]]
+    * [[Installation|Overall architecture#installation]]
 * [[Worker]]
     * [[Description|Worker#description]]
     * [[Architecture|Worker#architecture]]
