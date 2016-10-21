@@ -1,6 +1,6 @@
 # Broker
 
-The broker is a cental part of the ReCodEx backend that directs almost all 
+The broker is a central part of the ReCodEx backend that directs almost all 
 communication.
 
 ## Description
