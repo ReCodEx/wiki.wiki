@@ -63,7 +63,23 @@ headers - they are reported as failed immediately.
 ## Installation
 
 ### Dependencies
-Broker has no special dependencies only the ones written in [[Common install|Overall architecture#common-install]] chapter.
+
+Broker has similar basic dependencies as worker.
+
+**Install ZeroMQ** in version at least 4.0
+
+- Debian package is `libzmq3-dev`.
+- RedHat packages are `zeromq` and `zeromq-devel`.
+
+**Install YAML-CPP library**
+
+- Debian packages: `libyaml-cpp0.5v5` and `libyaml-cpp-dev`.
+- RedHat packages are `yaml-cpp` and `yaml-cpp-devel`.
+
+**Install libcurl library**
+
+- Debian package is `libcurl4-gnutls-dev`.
+- RedHat package is `libcurl-devel`.
 
 ### Clone broker source code repository
 ```

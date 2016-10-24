@@ -53,11 +53,28 @@ Picture below is internal architecture of worker which shows its defined classes
 ## Installation
 
 ### Dependencies
+
 Worker specific requirements are written in this section. Some parts of this guide may be different for each type of worker, for example Compiler principles worker is not fully covered here.
+
+**Install ZeroMQ** in version at least 4.0
+
+- Debian package is `libzmq3-dev`.
+- RedHat packages are `zeromq` and `zeromq-devel`.
+
+**Install YAML-CPP library**
+
+- Debian packages: `libyaml-cpp0.5v5` and `libyaml-cpp-dev`.
+- RedHat packages are `yaml-cpp` and `yaml-cpp-devel`.
+
+**Install libcurl library**
+
+- Debian package is `libcurl4-gnutls-dev`.
+- RedHat package is `libcurl-devel`.
 
 **Install libarchive library** (optional)
 
 Installing this package will only speed up build process, otherwise libarchive is built from source.
+
 - Debian package is `libarchive-dev`.
 - RedHat packages are `libarchive` and `libarchive-devel`. These are probably not available for RHEL.
 
