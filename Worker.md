@@ -47,7 +47,8 @@ This information is sent to the broker on startup using the `init` command.
 
 ## Architecture
 Picture below is internal architecture of worker which shows its defined classes with private variables and public functions.
-![Worker class diagram](https://rawgit.com/ReCodEx/wiki/master/images/worker_class_diagram.svg)
+
+[comment]: TODO: FIX THIS: ![Worker class diagram](https://rawgit.com/ReCodEx/wiki/master/images/worker_class_diagram.svg)
 
 ## Installation
 
