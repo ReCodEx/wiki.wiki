@@ -84,7 +84,7 @@ usage: mkconfig.py apache [-h] [--port PORT] --working-directory
 
 - **port** -- port where the fileserver should listen
 - **working_directory** -- directory where the files should be stored
-- **htpasswd** -- path to user file fot HTTP Basic Authentication
+- **htpasswd** -- path to user file for HTTP Basic Authentication
 - **user** -- user under which the server should be run
 
 ### Running using uWSGI
