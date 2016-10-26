@@ -1,14 +1,16 @@
 # Broker
 
 The broker is a central part of the ReCodEx backend that directs almost all 
-communication.
+communication. It was designed to properly maintain heavy load of messages
+by making only small actions in main communication thread and asynchronous
+execution of other actions.
 
 ## Description
 
 The broker's responsibilites are:
 
 - allowing workers to register themselves and keep track of their capabilities
-- tracking worker's status and handle cases when they crash
+- tracking status of each worker and handle cases when they crash
 - accepting assignment evaluation requests from the frontend and forwarding them 
   to workers
 - receiving job status information from workers and forward it to the frontend 
@@ -17,7 +19,7 @@ The broker's responsibilites are:
 
 ## Architecture
 
-The broker uses our ZeroMQ reactor to bind events on sockets to handler classes. 
+The broker uses our ZeroMQ _reactor_ to bind events on sockets to handler classes. 
 There are currently two handlers - one that handles the main functionality and 
 another one that sends status reports to the REST API asynchronously so that the 
 broker doesn't have to wait for HTTP requests which can take a lot of time, 
@@ -53,7 +55,7 @@ be the reason of the crash, its reassignment is also counted towards the
 could process a job (i.e. it cannot be reassigned), the job is reported as 
 failed to the frontend via REST API.
 
-**Broker failure** - when the broker itself crashes and is restarted, workers 
+**Broker failure** - when the broker itself crashed and is restarted, workers 
 will reconnect automatically. However, all jobs in their queues are lost. If a 
 worker manages to finish a job and notifies the "new" broker, the report is 
 forwarded to the frontend. The same goes for external failures. Jobs that fail 
@@ -64,22 +66,11 @@ headers - they are reported as failed immediately.
 
 ### Dependencies
 
-Broker has similar basic dependencies as worker.
+Broker has similar basic dependencies as worker, for recapitulation:
 
-**Install ZeroMQ** in version at least 4.0
-
-- Debian package is `libzmq3-dev`.
-- RedHat packages are `zeromq` and `zeromq-devel`.
-
-**Install YAML-CPP library**
-
-- Debian packages: `libyaml-cpp0.5v5` and `libyaml-cpp-dev`.
-- RedHat packages are `yaml-cpp` and `yaml-cpp-devel`.
-
-**Install libcurl library**
-
-- Debian package is `libcurl4-gnutls-dev`.
-- RedHat package is `libcurl-devel`.
+- ZeroMQ in version at least 4.0, packages `zeromq` and `zeromq-devel` (`libzmq3-dev` on Debian)
+- YAML-CPP library, `yaml-cpp` and `yaml-cpp-devel` (`libyaml-cpp0.5v5` and `libyaml-cpp-dev` on Debian)
+- libcurl library `libcurl-devel` (`libcurl4-gnutls-dev` on Debian)
 
 ### Clone broker source code repository
 ```
@@ -91,7 +82,7 @@ $ git submodule update --init
 It's supposed that your current working directory is that one with clonned worker source codes.
 
 - Prepare environment running `mkdir build && cd build`
-- Build sources by `cmake ..` following by `make -j#` where '#' symbol refers to number of your CPU threads.
+- Build sources by `cmake ..` following by `make -j#` where `#` symbol refers to number of your CPU threads.
 - Build binary package by `make package` (may require root permissions).
 Note that `rpm` and `deb` packages are build in the same time. You may need to have `rpmbuild` command (usually as `rpmbuild` or `rpm` package) or edit CPACK_GENERATOR variable _CMakeLists.txt_ file in root of source code tree.
 - Install generated package through your package manager (`yum`, `dnf`, `dpkg`).
@@ -100,10 +91,11 @@ _Note:_ If you don't want to generate binary packages, you can just install the 
 
 
 ## Configuration and usage
-Following text describes how to set up and run **broker** program. It's supposed to have required binaries installed. For instructions see [[Installation|Broker#installation]] section. Also, using systemd is recommended for best user experience, but it's not required. Almost all modern Linux distributions are using systemd now.
+Following text describes how to set up and run broker program. It's supposed to have required binaries installed. Also, using systemd is recommended for best user experience, but it's not required. Almost all modern Linux distributions are using systemd now.
 
-Installation of **broker** program does following step to your computer:
-- create config file `/etc/recodex/brokerr/config.yml`
+Installation of broker program does following step to your computer:
+
+- create config file `/etc/recodex/broker/config.yml`
 - create _systemd_ unit file `/etc/systemd/system/recodex-broker.service`
 - put main binary to `/usr/bin/recodex-broker`
 - create system user and group `recodex` with nologin shell (if not existing)
@@ -114,29 +106,29 @@ Installation of **broker** program does following step to your computer:
 
 #### Configuration items
 
-Mandatory items are bold, optional italic.
+Description of configurable items in broker's config. Mandatory items are bold, optional italic.
 
-- _clients_ - specifies address and port to bind for clients (eq. frontends)
-    - _address_ - hostname or IP address as string (`*` for any)
-    - _port_ - desired port
-- _workers_ - specifies address and port to bind for workers
-    - _address_ - hostname or IP address as string (`*` for any)
-    - _port_ - desired port
-    - _max_liveness_ - maximum amount of pings the worker can fail to send before it is considered disconnected
-    - _max_request_failures_ - maximum number of times a job can fail (due to e.g. worker disconnect or a network error when downloading something from the fileserver) and be assigned again 
-- _monitor_ - settings of monitor service connection
-    - _address_ - IP address of running monitor service
-    - _port_ - desired port
-- _notifier_ - details of connection which is used in case of errors and good to know states
-    - _address_ - address where frontend API runs
-    - _port_ - desired port
-    - _username_ - username which can be used for HTTP authentication
-    - _password_ - password which can be used for HTTP authentication
-- _logger_ - settings of logging capabilities
-    - _file_ - path to the logging file with name without suffix. `/var/log/recodex/broker` item will produce `broker.log`, `broker.1.log`, ...
-    - _level_ - level of logging, one of `off`, `emerg`, `alert`, `critical`, `err`, `warn`, `notice`, `info` and `debug`
-    - _max-size_ - maximal size of log file before rotating
-    - _rotations_ - number of rotation kept
+- _clients_ -- specifies address and port to bind for clients (eq. frontends)
+    - _address_ -- hostname or IP address as string (`*` for any)
+    - _port_ -- desired port
+- _workers_ -- specifies address and port to bind for workers
+    - _address_ -- hostname or IP address as string (`*` for any)
+    - _port_ -- desired port
+    - _max_liveness_ -- maximum amount of pings the worker can fail to send before it is considered disconnected
+    - _max_request_failures_ -- maximum number of times a job can fail (due to e.g. worker disconnect or a network error when downloading something from the fileserver) and be assigned again 
+- _monitor_ -- settings of monitor service connection
+    - _address_ -- IP address of running monitor service
+    - _port_ -- desired port
+- _notifier_ -- details of connection which is used in case of errors and good to know states
+    - _address_ -- address where frontend API runs
+    - _port_ -- desired port
+    - _username_ -- username which can be used for HTTP authentication
+    - _password_ -- password which can be used for HTTP authentication
+- _logger_ -- settings of logging capabilities
+    - _file_ -- path to the logging file with name without suffix. `/var/log/recodex/broker` item will produce `broker.log`, `broker.1.log`, ...
+    - _level_ -- level of logging, one of `off`, `emerg`, `alert`, `critical`, `err`, `warn`, `notice`, `info` and `debug`
+    - _max-size_ -- maximal size of log file before rotating
+    - _rotations_ -- number of rotation kept
 
 #### Example config file
 
@@ -159,7 +151,8 @@ notifier:
     username: ""
     password: ""
 logger:
-    file: "/var/log/recodex/broker"  # w/o suffix - actual names will be broker.log, broker.1.log, ...
+    file: "/var/log/recodex/broker"  # w/o suffix - actual names will be
+	                                 # broker.log, broker.1.log, ...
     level: "debug"  # level of logging
     max-size: 1048576  # 1 MB; max size of file before log rotation
     rotations: 3  # number of rotations kept
@@ -167,8 +160,23 @@ logger:
 
 ### Running broker
 
-Running broker is very similar to the worker setup. There is only one broker per whole ReCodEx solution, so there is no need for systemd templates. So running broker is just:
+Running broker is very similar to the worker setup. There is also provided systemd unit file for convenient usage. There is only one broker per whole ReCodEx solution, so there is no need for systemd templates.
+
+- Running broker can be done by following command:
 ```
 # systemctl start recodex-broker.service
 ```
-For more info please refer to worker part of this page or systemd documentation.
+Check with
+```
+# systemctl status recodex-broker.service
+```
+if the broker is running. You should see "active (running)" message.
+
+- Broker can be stopped or restarted accordigly using `systemctl stop` and `systemctl restart` commands.
+- If you want to run broker after system startup, run:
+```
+# systemctl enable recodex-broker.service
+```
+
+For further information about using systemd please refer to systemd documentation.
+
