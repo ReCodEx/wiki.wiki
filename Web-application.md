@@ -52,6 +52,62 @@ There are two basic types of React components - presentational and stateful comp
 
 *Redux* simplifies this architecture by allowing only a single *store* and introducing a special pure function called *reducer* which deterministically transforms *old* state to a *new* state according to the given *action*. The *state* of app is represented by one plain javascript object - a tree - inside the *store*. *Reducer* is commonly a function composed by many simple functions which handle only a small subtree of the whole state.
 
+
 ## Installation
 
+Web application requires NodeJS server as its runtime environment. Stable versions of 4th and 6th series are sufficient, using at least 6th series is highly recommended. Please check version of NodeJS in your distribution's repositories, there is often too old one. However there are some third party repositories for all main linux systems.
+
+The app depends on several libraries and components, all of them are listed in `package.json` file in source repository. For managing dependencies is used node package manager (`npm`), which can come with NodeJS installation otherwise can be installed separately. To fetch and install all dependencies run:
+```
+$ npm install
+```
+
+To easy production usage there is additional package for managing NodeJS processes, `pm2`. This tool can run your application as a daemon, monitor occupied resources, gather logs and provide simple console interface for managing app's state. To install it globally into your system run:
+```
+# npm install pm2 -g
+```
+
+For production it's also recommended to use full fledged web server like Apache or Nginx as a proxy providing HTTPS encryption and caching of static files.
+
+
 ## Configuration and usage
+
+The application can be run in two modes, development and production.
+
+- Development mode can be use for local testing of the app. This mode uses webpack dev server, so all code runs on a client, there is no server side rendering available. Starting is simple command, default address is http://localhost:8080.
+```
+$ npm run dev
+```
+- Production mode us mostly used on the servers. It provides all features such as server side rendering. This can be run via:
+```
+$ npm run build
+$ npm run start
+```
+
+Both modes can be configured to use different ports or set base address of used API server. This can be configured in `.env` file in root of the repository. There is `.env-sample` file which can be just copied and altered.
+
+The production mode can be run also as a demon controled by `pm2` tool. First the web application has to be built and then the server javascript file can run as a daemon.
+```
+$ npm run build
+$ pm2 start bin/server.js
+```
+
+The `pm2` tool has several options, most notably _status_, _stop_, _restart_ and _logs_. Further description is available on project [website](http://pm2.keymetrics.io).
+
+#### Configurable items
+
+Description of configurable options. Bold are required values, optional ones are in italics.
+
+- **NODE_ENV** -- mode of the server
+- **API_BASE** -- base address of API server, including port and API version
+- **PORT** -- port where the app is listening
+- _WEBPACK_DEV_SERVER_PORT_ -- port for webpack dev server when running in development mode. Default one is 8081, this option might be useful when this port is necessary for some other service.
+
+#### Example configuration file
+```
+NODE_ENV=production
+API_BASE=https://recodex.projekty.ms.mff.cuni.cz:4000/v1
+PORT=8080
+# WEBPACK_DEV_SERVER_PORT=8081
+```
+
