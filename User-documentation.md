@@ -5,7 +5,7 @@
 ### Authentication
 
 #### Registration
-// TODO: normal, cas
+// TODO: normal, external (cas)
 
 #### Login
 
@@ -40,25 +40,34 @@
 #### Management
 // TODO: create sub-group, delete sub-group, change parameters of group
 
-#### Assignment of exercise
-// TODO: howto assign, de-assign
-
 #### Students submissions
 // TODO: list of them, submitted files, etc
 
 ### Exercises
 // TODO: not implemented yet
 
-#### Create exercise
+#### Management
+// TODO: update, create, delete
 
-#### Fork exercise
+#### Exercise detail
 
-#### Update exercise
+### Assignment of exercise
+
+#### Management
+// TODO: update, create, delete, etc
 
 
 ## Administrator
 
+### Instances
+
+#### Management
+// TODO: create, delete, update
+
+#### Licenses
+
 ### Groups
+// TODO: management, higher privileges than supervisor
 
 ### Users management
 
