@@ -38,12 +38,12 @@ Another annotation is `@LoggedIn` which takes no arguments. It can be placed bef
  * @LoggedIn
  * @UserIsAllowed(users="create")
  * @Param(type="post", name="email", validation="email",
-      description="An email that will serve as a login name")
+ *    description="An email that will serve as a login name")
  * @Param(type="post", name="name", validation="string:2..",
-      description="First name")
+ *    description="First name")
  * @Param(type="post", name="password", validation="string:1..",
-      msg="Password cannot be empty.",
-	  description="A password for authentication")
+ *    msg="Password cannot be empty.",
+ *    description="A password for authentication")
  */
 public function actionCreateAccount() {
     ...

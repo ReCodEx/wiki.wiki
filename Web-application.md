@@ -108,6 +108,5 @@ Description of configurable options. Bold are required values, optional ones are
 NODE_ENV=production
 API_BASE=https://recodex.projekty.ms.mff.cuni.cz:4000/v1
 PORT=8080
-# WEBPACK_DEV_SERVER_PORT=8081
 ```
 
