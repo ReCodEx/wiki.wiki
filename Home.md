@@ -1,5 +1,5 @@
 # ReCodEx
-**ReCodEx** is complex programmer testing solution, primary targeted to technical universities. It's highly customizable and based on modern technologies.
+**ReCodEx** is complex programmer testing solution, primary targeted to technical universities. It is highly customizable and based on modern technologies.
 
 ## Contents
 * [[Introduction]]
