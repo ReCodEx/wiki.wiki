@@ -53,6 +53,7 @@
     * [[Further improvements|Conclusion#further-improvements]]
 
 ## Separated pages
+* [[FAQ]]
 * [[Logo]]
 * [[Coding style]]
 
