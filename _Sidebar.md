@@ -13,5 +13,6 @@
 * [[Conclusion]]
 
 ### Separated pages
+* [[FAQ]]
 * [[Logo]]
 * [[Coding style]]
