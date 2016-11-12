@@ -10,28 +10,17 @@
 
 // TODO: password change, profile change, email notifications
 
+
 ## Group supervisor
 
-### Groups
+### Create group, add students in it and view their results
 
-#### Management
-// TODO: create sub-group, delete sub-group, change parameters of group
-
-#### Students submissions
-// TODO: list of them, submitted files, etc
-
-### Exercises
-
-// TODO: update, create, delete
-
-### Assignment of exercise
-
-// TODO: update, create, delete, etc
+### Create exercise update its information and then assign it to group
 
 
 ## Administrator
 
-### Instances
+### Create instance and manage it
 
 // TODO: create, delete, update, manage licenses
 
@@ -46,9 +35,3 @@ Roles description:
 - Student -- Default role which is used for newly created accounts. Student can join or leave public groups and submit solutions of assigned exercises.
 - Supervisor -- Inherits all permissions from student role. Can manage groups to which he/she belongs to. Supervisor can also view and change groups details, manage assigned exercises, view students in group and their solutions for assigned exercises. On top of that supervisor can create/delete groups too, but only as subgroup of groups he/she belongs to.
 - Superadmin -- Inherits all permissions from supervisor role. Most powerfull user in ReCodEx who should be able to do everything which is provided by application.
-
-// TODO: user actions (delete, create, update or whatever)
-
-### Groups
-
-// TODO: management, higher privileges than supervisor
