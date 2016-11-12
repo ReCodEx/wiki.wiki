@@ -14,7 +14,7 @@
 - The most important thing to student in ReCodEx is "Submit new solution" button. After clicking on it you can upload all files which will be used on evaluation and then submit them.
 - By submitting files to evaluation our unique and cool progress bar should show up. In there you can observe progress of your solution which is now beeing executed on one of our workers.
 - If everything goes right, hopefully good results of evaluation can be displayed. In there you can found a lot of information about execution, which tests were right and also points which were assigned to you.
-- If you want to get back to some previous results of evaluation, list of all submission can be found on assignment detail page.
+- If you want to get back to some previous results of evaluation, list of all submissions can be found on assignment detail page.
 
 ### Forgot your password, do not worry
 
