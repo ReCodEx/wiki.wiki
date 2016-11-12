@@ -26,21 +26,25 @@
 
 ### Change your profile information and some of other settings
 
-// TODO: password change, profile change, email notifications
+- Not implemented in web application yet!
 
 
 ## Group supervisor
 
 ### Create group, add students in it and view their results
 
-### Create exercise update its information and then assign it to group
+- As a supervisor you can create groups on instance level or sub-groups logically under some other groups.
+
+### Create exercise, update its information and then assign it to group
+
+- Not implemented in web application yet!
 
 
 ## Administrator
 
 ### Create instance and manage it
 
-// TODO: create, delete, update, manage licenses
+- Not implemented in web application yet!
 
 ### Users management
 
