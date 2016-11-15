@@ -55,7 +55,7 @@
 
 ## Superadministrator
 
-Superadmin is user with the most priviledges. "With great power comes great responsibility", so please, use it carefully.
+Superadmin is user with the most priviledges.
 
 ### Users management
 
