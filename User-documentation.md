@@ -27,13 +27,17 @@
 
 ## Group supervisor
 
-### Add students in your group and view their results
-
-- todo
-
 ### Create exercise, update its information and then assign it to group
 
 - Not implemented in web application yet!
+
+### Add students in your group and view their results
+
+- Groups can be public or private. Public groups are visible to all instance users and students can join them. Private ones are hidden and students can be only added to them.
+- As supervisor of group you can add students to it by hand on group detail page.
+- Over there you can also see list of all students in group, their overall results and all assigned exercises.
+- In students profiles there can be found detailed information about their submissions in all assignments.
+- Detailed description of particular submission, files which was submitted etc. can be also found in students profile.
 
 
 ## Group administrator
@@ -46,7 +50,7 @@
 
 ## Superadministrator
 
-Superadmin is the ultimate role of whole ReCodEx. If you are one of the few ones be aware that you can do anything in web application. With great power comes great responsibility, so please, use it carefully.
+Superadmin is the ultimate role of whole ReCodEx. If you are one of the few ones be aware that you can do anything in web application. "With great power comes great responsibility", so please, use it carefully.
 
 ### Users management
 
