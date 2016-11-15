@@ -19,7 +19,7 @@
 ### Forgot your password? Do not worry!
 
 - Well... First, let me tell you that this option is available only if you registered with our authentication service, for external ones this will not work.
-- Under login form there is link which can lead you to forgotten password page. Here you can type you email address which was used during registration.
+- Under login form there is link which can lead you to forgotten password page. Here you can type your email address which was used during registration.
 - On given email short message from ReCodEx robots should arrive. Part of this message will be link which will lead you back to us on password change page.
 - In here password change takes place, after that you can hopefully log in with your new password.
 - Please note that password change link is time limited and is functional only for few minutes.
