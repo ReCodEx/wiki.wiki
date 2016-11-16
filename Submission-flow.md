@@ -1,6 +1,6 @@
 # Submission flow
 
-This article will describe in detail execution flow of submission from the point of submission into web application to the point of evaluation of results from execution.
+This article will describe in execution flow of submission from the point of submission into web application to the point of evaluation of results from execution. Note that following text is simplified and should only show concepts which are used during execution.
 
 ## Web Application
 
