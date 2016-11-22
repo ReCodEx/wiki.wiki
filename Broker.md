@@ -82,7 +82,7 @@ $ git submodule update --init
 It is supposed that your current working directory is that one with clonned worker source codes.
 
 - Prepare environment running `mkdir build && cd build`
-- Build sources by `cmake ..` following by `make -j#` where `#` symbol refers to number of your CPU threads.
+- Build sources by `cmake ..` following by `make`
 - Build binary package by `make package` (may require root permissions).
 Note that `rpm` and `deb` packages are build in the same time. You may need to have `rpmbuild` command (usually as `rpmbuild` or `rpm` package) or edit CPACK_GENERATOR variable _CMakeLists.txt_ file in root of source code tree.
 - Install generated package through your package manager (`yum`, `dnf`, `dpkg`).
@@ -108,7 +108,7 @@ Installation of broker program does following step to your computer:
 
 Description of configurable items in broker's config. Mandatory items are bold, optional italic.
 
-- _clients_ -- specifies address and port to bind for clients (eq. frontends)
+- _clients_ -- specifies address and port to bind for clients (frontend instance)
     - _address_ -- hostname or IP address as string (`*` for any)
     - _port_ -- desired port
 - _workers_ -- specifies address and port to bind for workers
