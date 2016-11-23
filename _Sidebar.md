@@ -13,6 +13,7 @@
 * [[Fileserver]]
 * [[Web API]]
 * [[Web application]]
+* [[Database]]
 * [[Conclusion]]
 
 ### Separated pages

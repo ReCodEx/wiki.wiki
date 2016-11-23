@@ -50,6 +50,7 @@
     * [[Architecture|Web application#architecture]]
     * [[Installation|Web application#installation]]
     * [[Configuration and usage|Web application#configuration-and-usage]]
+* [[Database]]
 * [[Conclusion]]
     * [[Further improvements|Conclusion#further-improvements]]
 
