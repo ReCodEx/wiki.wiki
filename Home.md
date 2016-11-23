@@ -10,6 +10,7 @@
 * [[User documentation]]
     * [[Student|User documentation#student]]
     * [[Group supervisor|User documentation#group-supervisor]]
+    * [[Group administrator|User documentation#group-administrator]]
     * [[Administrator|User documentation#administrator]]
 * [[Overall architecture]]
     * [[Description|Overall architecture#description]]
