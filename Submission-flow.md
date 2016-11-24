@@ -4,7 +4,7 @@ This article will describe in execution flow of submission from the point of sub
 
 ## Web Application
 
-First thing user has to submit his/hers solution to web application which provides interface to upload multiple files and then submit them. More detailed description follows:
+First thing users have to do is to submit their solutions to web application which provides interface to upload multiple files and then submit them. More detailed description follows:
 
 1. user upload file by file into prepared submit form
 2. after uploading all files connected to assignment user clicks on submit button
@@ -87,4 +87,4 @@ Web api is notified about job status from broker. After that api is deciding if 
 Web application has only a simple work to do. It has to obtain results from web api. More detailed description follows:
 
 1. web application sends request for results of particular submission
-2. if results are available than they are sent back to web application and displayed to user
+2. if results are available then they are sent back to web application and displayed to user

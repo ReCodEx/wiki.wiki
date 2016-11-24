@@ -20,7 +20,7 @@ The broker's responsibilites are:
 ## Architecture
 
 The broker uses our ZeroMQ _reactor_ to bind events on sockets to handler classes. 
-There are currently two handlers - one that handles the main functionality and 
+There are currently two handlers -- one that handles the main functionality and 
 another one that sends status reports to the REST API asynchronously so that the 
 broker does not have to wait for HTTP requests which can take a lot of time, 
 especially when some kind of error happens on the server.
@@ -29,7 +29,7 @@ especially when some kind of error happens on the server.
 
 The `worker_registry` class is used to store information about workers, their 
 status and the jobs in their queue. It can look up a worker using the headers 
-received with a request. It also uses a basic load balancing algorithm - the 
+received with a request. It also uses a basic load balancing algorithm -- the 
 workers are contained in a queue and whenever one of them receives a job, it is 
 moved to the back, which makes it less likely to receive another job soon.
 
@@ -38,8 +38,8 @@ receive a `done` message from it.
 
 ### Error handling
 
-**Job failure** - we recognize two ways a job can fail - an internally and 
-externally. An internal failure is the worker's fault - for example when it 
+**Job failure** -- we recognize two ways a job can fail -- an internally and 
+externally. An internal failure is the worker's fault -- for example when it 
 cannot download a file needed for the evaluation for some reason. An external 
 error is for example when the job configuration is malformed. Note that we do not 
 consider a student entering an incorrect solution a job failure.
@@ -48,19 +48,19 @@ Jobs that failed internally are reassigned until a limit on the amount of
 reassingments (configurable with the `max_request_failures` option) is reached. 
 External failures are reported to the frontend immediately.
 
-**Worker failure** - when a worker crash is detected, we attempt to reassign its 
+**Worker failure** -- when a worker crash is detected, we attempt to reassign its 
 current job and also all the jobs from its queue. Because the current job might 
 be the reason of the crash, its reassignment is also counted towards the 
 `max_request_failures` limit (the counter is shared). If there is no worker that 
 could process a job (i.e. it cannot be reassigned), the job is reported as 
 failed to the frontend via REST API.
 
-**Broker failure** - when the broker itself crashed and is restarted, workers 
+**Broker failure** -- when the broker itself crashed and is restarted, workers 
 will reconnect automatically. However, all jobs in their queues are lost. If a 
 worker manages to finish a job and notifies the "new" broker, the report is 
 forwarded to the frontend. The same goes for external failures. Jobs that fail 
 internally cannot be reassigned, because the "new" broker does not know their 
-headers - they are reported as failed immediately.
+headers -- they are reported as failed immediately.
 
 ## Installation
 

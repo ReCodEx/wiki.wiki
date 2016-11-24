@@ -100,7 +100,7 @@ The worker installation process is composed of following steps:
 - create config file `/etc/recodex/worker/config-1.yml`
 - create systemd unit file `/etc/systemd/system/recodex-worker@.service`
 - put main binary to `/usr/bin/recodex-worker`
-- put judges binaries to `/usr/bin/recodex-judge-normal`, `/usr/bin/recodex-judge-shuffle` and `/usr/bin/recodex-judge-filter`
+- put judges binaries to `/usr/bin/` directory
 - create system user and group `recodex` with `/sbin/nologin` shell (if not already existing)
 - create log directory `/var/log/recodex`
 - set ownership of config (`/etc/recodex`) and log (`/var/log/recodex`) directories to `recodex` user and group
@@ -149,27 +149,27 @@ Worker should have some default configuration which is applied to worker itself 
 
 Mandatory items are bold, optional italic.
 
-- **worker-id** - unique identification of worker at one server. This id is used by _isolate_ sanbox on linux systems, so make sure to meet isolate's requirements (default is number from 1 to 999).
-- **broker-uri** - URI of the broker (hostname, IP address, including port, ...)
-- _broker-ping-interval_ - time interval how often to send ping messages to broker. Used units are milliseconds.
-- _max-broker-liveness_ - specifies how many pings in a row can broker miss without making the worker dead.
-- _headers_ - map of headers specifies worker's capabilities
-    - _env_ - list of enviromental variables which are sent to broker in init command
-    - _threads_ - information about available threads for this worker
-- **hwgroup** - hardware group of this worker. Hardware group must specify worker hardware and software capabilities and it is main item for broker routing decisions.
-- _working-directory_ - where will be stored all needed files. Can be the same for multiple workers on one server.
-- **file-managers** - addresses and credentials to all file managers used (eq. all different frontends using this worker)
-    - **hostname** - URI of file manager
-    - _username_ - username for http authentication (if needed)
-    - _password_ - password for http authentication (if needed)
-- _file-cache_ - configuration of caching feature
-    - _cache-dir_ - path to caching directory. Can be the same for multiple workers.
-- _logger_ - settings of logging capabilities
-    - _file_ - path to the logging file with name without suffix. `/var/log/recodex/worker` item will produce `worker.log`, `worker.1.log`, ...
-    - _level_ - level of logging, one of `off`, `emerg`, `alert`, `critical`, `err`, `warn`, `notice`, `info` and `debug`
-    - _max-size_ - maximal size of log file before rotating
-    - _rotations_ - number of rotation kept
-- _limits_ - default sandbox limits for this worker. All items are described in assignments section in job configuration description. If some limits are not set in job configuration, defaults from worker config will be used. In such case the worker's defaults will be set as the maximum for the job. Also, limits in job configuration cannot exceed limits from worker.
+- **worker-id** -- unique identification of worker at one server. This id is used by _isolate_ sanbox on linux systems, so make sure to meet isolate's requirements (default is number from 1 to 999).
+- **broker-uri** -- URI of the broker (hostname, IP address, including port, ...)
+- _broker-ping-interval_ -- time interval how often to send ping messages to broker. Used units are milliseconds.
+- _max-broker-liveness_ -- specifies how many pings in a row can broker miss without making the worker dead.
+- _headers_ -- map of headers specifies worker's capabilities
+    - _env_ -- list of enviromental variables which are sent to broker in init command
+    - _threads_ -- information about available threads for this worker
+- **hwgroup** -- hardware group of this worker. Hardware group must specify worker hardware and software capabilities and it is main item for broker routing decisions.
+- _working-directory_ -- where will be stored all needed files. Can be the same for multiple workers on one server.
+- **file-managers** -- addresses and credentials to all file managers used (eq. all different frontends using this worker)
+    - **hostname** -- URI of file manager
+    - _username_ -- username for http authentication (if needed)
+    - _password_ -- password for http authentication (if needed)
+- _file-cache_ -- configuration of caching feature
+    - _cache-dir_ -- path to caching directory. Can be the same for multiple workers.
+- _logger_ -- settings of logging capabilities
+    - _file_ -- path to the logging file with name without suffix. `/var/log/recodex/worker` item will produce `worker.log`, `worker.1.log`, ...
+    - _level_ -- level of logging, one of `off`, `emerg`, `alert`, `critical`, `err`, `warn`, `notice`, `info` and `debug`
+    - _max-size_ -- maximal size of log file before rotating
+    - _rotations_ -- number of rotation kept
+- _limits_ -- default sandbox limits for this worker. All items are described in assignments section in job configuration description. If some limits are not set in job configuration, defaults from worker config will be used. In such case the worker's defaults will be set as the maximum for the job. Also, limits in job configuration cannot exceed limits from worker.
 
 #### Example config file
 
