@@ -1,1 +1,3 @@
-![Database schema](https://raw.githubusercontent.com/ReCodEx/wiki/master/images/recodex-db.svg)
+# Database schema
+
+![Database schema](https://rawgit.com/ReCodEx/wiki/master/images/recodex-db.svg)
