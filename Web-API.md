@@ -121,7 +121,7 @@ Description of configurable items. All timeouts are in milliseconds if not state
 	- ldapConnection -- parameters for connecting to LDAP, _hostname_, _base_dn_, _port_, _security_ and _bindName_
 	- fields -- names of LDAP keys for informations as _email_, _firstName_ and _lastName_
 - emails -- common configuration for sending email (addresses and template variables)
-	- apiUrl -- base URL of api server including port (for referencing pictures in messages)
+	- apiUrl -- base URL of API server including port (for referencing pictures in messages)
 	- footerUrl -- link in the message footer
 	- siteName -- name of frontend (ReCodEx, or KSP for unique instance for KSP course)
 	- githubUrl -- URL to GitHub repository of this project
