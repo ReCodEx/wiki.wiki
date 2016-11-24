@@ -20,3 +20,5 @@
 * [[FAQ]]
 * [[Logo]]
 * [[Coding style]]
+* [[Database schema]]
+

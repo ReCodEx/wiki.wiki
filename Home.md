@@ -58,6 +58,7 @@
 * [[FAQ]]
 * [[Logo]]
 * [[Coding style]]
+* [[Database schema]]
 
 ## Documentation
 * [API documentation](http://recodex.github.io/api-doc)
