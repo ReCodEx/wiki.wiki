@@ -62,7 +62,7 @@
 
 ## Superadministrator
 
-Superadmin is user with the most priviledges.
+Superadmin is user with the most priviledges and as such superadmin should be quite unique role. Ideally there should be only one of this kind, used with special caution and adequate security.
 
 ### Users management
 
