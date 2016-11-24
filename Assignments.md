@@ -1,6 +1,6 @@
 # Assignments
 
-Assignments are programming tasks that can be tested and evaluated by a worker after user submits his/hers solution. An assignment is described by a YAML file that contains information on how to build, run and test it. One submitted assignment is called a (worker) job.
+Assignments are programming tasks that can be tested and evaluated by a worker after user submits a solution. An assignment is described by a YAML file that contains information on how to build, run and test it. One submitted assignment is called a (worker) job.
 
 ## Basics
 
@@ -182,7 +182,7 @@ This configuration example is written in YAML and serves only for demonstration 
 submission:  # happy hippoes fence
     job-id: hippoes
     language: c
-    file-collector: http://localhost:9999/tasks
+    file-collector: http://localhost:9999/exercises
     log: true
 	hw-groups:
 	    - group1

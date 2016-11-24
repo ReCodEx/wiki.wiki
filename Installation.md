@@ -43,7 +43,7 @@ Configurable variables are saved in _group_vars/all.yml_ file. Syntax is basic k
 - _mysql_recodex_username_ -- MySQL username for ReCodEx API access.
 - _mysql_recodex_password_ -- Password for the user above.
 - _admin_email_ -- Email of administrator. Used when configuring Apache webserver.
-- _recodex_hostname -- Hostname where the API and web app will be accessible. For example "recodex.projekty.ms.mff.cuni.cz".
+- _recodex_hostname_ -- Hostname where the API and web app will be accessible. For example "recodex.projekty.ms.mff.cuni.cz".
 - _webapp_node_addr_ -- IP address of NodeJS server running web app. Defaults to "127.0.0.1" and should not be changed.
 - _webapp_node_port_ -- Port to above.
 - _webapp_public_addr_ -- Public address, where web server for web app will listen. Defaults to "*".

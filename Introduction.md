@@ -55,7 +55,7 @@ Current system is old, but robust. There were no major security incidents during
   rapid development in web technologies opens new horizons of how web interface 
   can be made.
 - **web api** -- CodEx offers a very limited XML API based on outdated 
-  technologies that isn't sufficient for users who would like to create custom 
+  technologies that is not sufficient for users who would like to create custom 
   interfaces such as a command line tool or mobile application.
 - **sandboxing** -- MO-Eval sandbox is based on principle of monitoring system 
   calls and blocking the bad ones. This can be easily done for single-threaded 
@@ -136,12 +136,12 @@ principles. Modifying CodEx is also not an option -- the required scope of a new
 solution is too big. To sum up, a new evaluation system has to be written, with 
 only small parts of reused code from CodEx (for example judges).
 
-The new project is **ReCodEx - ReCodEx Code Examiner**. The name should point to 
+The new project is **ReCodEx -- ReCodEx Code Examiner**. The name should point to 
 CodEx, previous evaluation solution, but also reflect new approach to solve 
 issues. **Re** as part of the name means redesigned, rewritten, renewed or 
 restarted.
 
-Official assignment of the project is available [here](http://www.ksi.mff.cuni.cz/sw-projekty/zadani/recodex.pdf) (only in czech). Most notable features are following:
+Official assignment of the project is available [here](http://www.ksi.mff.cuni.cz/sw-projekty/zadani/recodex.pdf) (only in Czech). Most notable features are following:
 
 - modern HTML5 web frontend written in Javascript using a suitable framework
 - REST API implemented in PHP, communicating with database, backend and file server
