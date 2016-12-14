@@ -97,7 +97,7 @@ For future extensibility is critical that judges have some shared interface of c
         - exitcode: 1
         - stdout: there is one line with double value which should be percentage of correctness of quality of two given files
     - _error during execution_
-        - exitcode: 1
+        - exitcode: 2
         - stderr: there should be description of error
 
 
