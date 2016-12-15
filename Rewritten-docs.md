@@ -692,7 +692,6 @@ configuration of workers please contact your administrator.
 ```{.yml}
 - task-id: "compilation"
   type: "initiation"
-  priority: 1
   fatal-failure: true
   cmd:
       bin: "/usr/bin/gcc"
@@ -727,7 +726,6 @@ at will)
 - task-id: "execution_1"
   test-id: "A"
   type: "execution"
-  priority: 2
   dependencies:
       - compilation
   cmd:
@@ -748,7 +746,6 @@ so only the name of required file (`sha1sum` in our case) is necessary.
 ```{.yml}
 - task-id: "fetch_solution_1"
   test-id: "A"
-  priority: 3
   dependencies:
       - execution
   cmd:
@@ -766,7 +763,6 @@ or not (other). Worker default limits are used.
 - task-id: "judge_1"
   test-id: "A"
   type: "evaluation"
-  priority: 4
   dependencies:
       - fetch_solution_1
   cmd:
