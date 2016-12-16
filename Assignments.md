@@ -133,7 +133,7 @@ Below is list of judges which are packed with ReCodEx project and comply above r
 
 ## Job configuration
 
-Configuration of the job which is passed to worker is generated on demand by web API. Each job has unique one.
+Configuration of the job which is passed to worker is generated on demand by web API. Each job has unique one which is stored on fileserver alongside with submitted files. Following description will cover configuration as seen from API point of view, worker may have some optional items mandatory.
 
 
 ### Configuration items
