@@ -1637,6 +1637,369 @@ be implemented in next releases.
 
 
 
+# User documentation
+
+@todo: Describe different scenarios of the usage of the Web App
+
+@todo: Describe the requirements of running the web application (modern web browser, enabled CSS, JavaScript, Cookies & Local storage)
+
+## Terminology
+
+@todo: Describe the terminology: Instance, User, Group, Student,
+Supervisor, Admin
+
+## General basics
+
+@todo: actions which are available for all users
+
+@todo: how to solve problems with ReCodEx, first supervisors, then administrators, etc...
+
+### First steps in ReCodEx
+
+You can create an account if you click on the “*Create account*” menu
+item in the left sidebar. You can choose between two types of
+registration methods – by creating a local account with a specific
+password, or pairing your new account with an existing CAS UK account.
+
+If you decide a new “*local*” account using the “*Create ReCodEx
+account*” form, you will have to provide your details and choose a
+password for your account. You will later sign in using your email
+address as your username and the password you select.
+
+If you decide to use the CAS UK, then we will verify your credentials
+and access your name and email stored in the system and create your
+account based on this information. You can change your personal
+information or email later on the “*Settings*” page.
+
+When creating your account both ways, you must select an instance your
+account will belong to by default. The instance you will select will be
+most likely your university or other organization you are a member of.
+
+To log in, go to the homepage of ReCodEx and in the left sidebar choose
+the menu item “*Sign in*”. Then you must enter your credentials into one
+of the two forms – if you selected a password during registration, then
+you should sign with your email and password in the first form called
+“*Sign into ReCodEx*”. If you registered using the Charles University
+Authentication Service (CAS), you should put your student’s number and
+your CAS password into the second form called “Sign into ReCodEx using
+CAS UK”.
+
+There are several options you can edit in your user account:
+
+-   changing your personal information (i.e., name)
+-   changing your credentials (email and password)
+-   updating your preferences (e.g., source code viewer/editor settings,
+    default language)
+
+You can access the settings page through the “*Settings*” button right
+under your name in the left sidebar.
+
+If you don’t use ReCodEx for a whole day, you will be logged out
+automatically. However, we recommend you sign out of the application
+after you finished your interaction with it. The logout button is placed
+in the top section of the left sidebar right under your name. You will
+have to expand the sidebar with a button next to the “*ReCodEx*” title
+(shown in the picture below).
+
+### Forgotten password
+
+If you can’t remember your password and you don’t use CAS UK
+authentication, then you can reset your password. You will find a link
+saying “*You cannot remember what your password was? Reset your
+password.*” under the sign in form. After you click on this link, you
+will be asked to submit your email address. An email with a link
+containing a special token will be sent to the address you fill in. We
+make sure that the person who requested password resetting is really
+you. When you click on the link (or you copy & paste it into your web
+browser) you will be able to select a new password for your account. The
+token is valid only for a couple of minutes, so do not forget to reset
+the password as soon as possible, or you will have to request a new link
+with a valid token.
+
+If you sign in through CAS UK, then please follow the instructions
+provided by the administrators of the service described on their
+website.
+
+
+## Student
+
+@todo: describe what it means to be a “student” and what are the
+student’s rights
+
+### Join group and start solving assignments
+
+@todo: How to join a specific group
+
+@todo: Where can the user see groups description and details, what
+information is available.
+
+@todo: Where the student can find the list of the assignment he is
+expected to solve, what is the first and second deadline.
+
+@todo: How does a student submit his solution through the web app
+
+@todo: When the results are ready and what the results mean and what to
+do about them, when the user is convinced, that his solution is correct
+although the results say different
+
+@todo: Describe the comments thread behavior (public/private comments),
+who else can see the comments, how notifications work (*not implemented
+yet*!).
+
+
+## Group supervisor
+
+@todo: describe what it means to be a “supervisor” of a group and what
+are the supervisors rights
+
+### Create groups and manage them
+
+@todo: How does a user become a supervisor of a group?
+
+@todo: How to add a specific student to a given group
+
+### Assigning exercises
+
+@todo: Describe how to access the database of the exercises and what are
+the possibilities of assignment setup – availability, deadlines, points,
+score configuration, limits
+
+@todo: How can I assign some exercises only to some students of the group? Describe how to achieve this using subgroups
+
+### Students' solutions management
+
+@todo Describe where all the students’ solutions for a given assignment
+can be found, where to look for all solutions of a given student, how to
+see results of a specific student’s solution’s evaluation result.
+
+@todo Can I assign points to my students’ solutions manually instead of depending on automatic scoring? If and how to change the score of a solution – assignment
+settings, setting points, bonus points, accepting a solution (*not
+implemented yet!*). Describe how the student and supervisor will still
+be able to see the percentage received from the automatic scoring, but
+the awarded points will be overridden.
+
+@todo: Describe the comments thread behavior (public/private comments),
+who else can see the comments -- same as from the student perspective
+
+### Creating exercises
+
+@todo: how to create exercise, what has to be provided during creation, who can create exercises
+
+@todo: Describe the form and explain the concept of reference solutions.
+How to evaluate the reference solutions for the exercise right now (to
+get the up-to-date information).
+
+
+## Group administrator
+
+@todo: who is this?
+
+### Creating subgroups and managing supervisors
+
+@todo: What it means to create a subgroup and how to do it.
+
+@todo: who can add another supervisor, what would be the rights of the
+second supervisor
+
+
+## Superadministrator
+
+Superadmin is user with the most priviledges and as such superadmin should be
+quite unique role. Ideally there should be only one of this kind, used with
+special caution and adequate security. With this stated it is obvious that
+superadmin can perform any action the API is capable of.
+
+### Users management
+
+There are only few roles to which users can belong in ReCodEx. Basically there
+are only three: _student_, _supervisor_, and _superadmin_. Base role is student
+which is assigned to every registered user. Roles are stored in database
+alongside other information about user. One user always has only one role at the
+time. At first startup of ReCodEx administrator should create his account and
+then change role in database by hand. After that manual intervention into
+database should never be needed.
+
+There is a little catch in groups and instances management. Groups can have
+admins and supervisors. This setting is valid only per one particular group and
+has to be separated from basic role system. This implies that supervisor in one
+group can be student in another and simultaneously have global supervisor role.
+Changing role from student to supervisor and back is done automatically by
+application and should not be managed by hand in database! Previously stated
+information can be applied to instances as well, but instances can only have
+admins.
+
+Roles description:
+
+- Student -- Default role which is used for newly created accounts. Student can
+  join or leave public groups and submit solutions of assigned exercises.
+- Supervisor -- Inherits all permissions from student role. Can manage groups to
+  which he/she belongs to. Supervisor can also view and change groups details,
+  manage assigned exercises, view students in group and their solutions for
+  assigned exercises. On top of that supervisor can create/delete groups too,
+  but only as subgroup of groups he/she belongs to.
+- Superadmin -- Inherits all permissions from supervisor role. Most powerful
+  user in ReCodEx who should be able to do everything which is provided by
+  application.
+
+
+## Writing job configuration
+
+To run and evaluate an exercise the backend needs to know the steps how to do
+that. This is different for each environment (operation system, programming
+language, etc.), so each of the environments needs to have separate
+configuration.
+
+Backend works with a powerful, but quite low level description of simple
+connected tasks written in YAML syntax. More about the syntax and general task
+overview can be found on [separate
+page](https://github.com/ReCodEx/wiki/wiki/Assignments). One of the planned
+features was user friendly configuration editor, but due to tight deadline and
+team composition it did not make it to the first release. However, writing
+configuration in the basic format will be always available and allows users to 
+use the full expressive power of the system.
+
+This section walks through creation of job configuration for _hello world_
+exercise. The goal is to compile file _source.c_ and check if it prints `Hello
+World!` to the standard output. This is the only test case, let's call it
+**A**.
+
+The problem can be split into several tasks:
+
+- compile _source.c_ into _helloworld_ with `/usr/bin/gcc`
+- run _helloworld_ and save standard output into _out.txt_
+- fetch predefined output (suppose it is already uploaded to fileserver) with
+  hash `a0b65939670bc2c010f4d5d6a0b3e4e4590fb92b` to _reference.txt_
+- compare _out.txt_ and _reference.txt_ by `/usr/bin/diff`
+
+The absolute path of tools can be obtained from system administrator. However,
+`/usr/bin/gcc` is location, where the GCC binary is available almost everywhere,
+so location of some tools can be (professionally) guessed.
+
+First, write header of the job to the configuration file. 
+
+```{.yml}
+submission:
+    job-id: hello-word-job
+    hw-groups:
+        - group1
+```
+
+Basically it means, that the job _hello-world-job_ needs to be run on workers
+that belong to the `group_1` hardware group . Reference files are downloaded 
+from the default location configured in API (such as 
+`http://localhost:9999/exercises`) if not stated explicitly otherwise. Job 
+execution log will not be saved to result archive.
+
+Next the tasks have to be constructed under _tasks_ section. In this demo job,
+every task depends only on previous one. The first task has input file
+_source.c_ (if submitted by user) already available in working directory, so
+just call the GCC. Compilation is run in sandbox as any other external program
+and should have relaxed time and memory limits. In this scenario, worker
+defaults are used. If compilation fails, the whole job is immediately terminated
+(because the _fatal-failure_ bit is set). Because _bound-directories_ option in 
+sandbox limits section is mostly shared between all tasks, it can be set in 
+worker configuration instead of job configuration (suppose this for following 
+tasks). For configuration of workers please contact your administrator.
+
+```{.yml}
+- task-id: "compilation"
+  type: "initiation"
+  fatal-failure: true
+  cmd:
+      bin: "/usr/bin/gcc"
+      args:
+          - "source.c"
+          - "-o"
+          - "helloworld"
+  sandbox:
+      name: "isolate"
+      limits:
+          - hw-group-id: group1
+            chdir: ${EVAL_DIR}
+            bound-directories:
+                - src: ${SOURCE_DIR}
+                  dst: ${EVAL_DIR}
+                  mode: RW
+```
+
+The compiled program is executed with time and memory limit set and the standard
+output is redirected to a file. This task depends on _compilation_ task, because
+the program cannot be executed without being compiled first. It is important to
+mark this task with _execution_ type, so exceeded limits will be reported in
+frontend.
+
+Time and memory limits set directly for a task have higher priority than worker
+defaults. One important constraint is, that these limits cannot exceed limits
+set by workers. Worker defaults are present as a safety measure so that a 
+malformed job configuration cannot block the worker forever. Worker default 
+limits should be reasonably high, like a gigabyte of memory and several hours of 
+execution time. For exact numbers please contact your administrator.
+
+It is important to know that if the output of a program (both standard and 
+error) is redirected to a file, the sandbox disk quotas apply to that file, as 
+well as the files created directly by the program. In case the outputs are 
+ignored, they are redirected to `/dev/null`, which means there is no limit on 
+the output length (as long as the printing fits in the time limit).
+
+```{.yml}
+- task-id: "execution_1"
+  test-id: "A"
+  type: "execution"
+  dependencies:
+      - compilation
+  cmd:
+      bin: "helloworld"
+  sandbox:
+      name: "isolate"
+      stdout: ${EVAL_DIR}/out.txt
+      limits:
+          - hw-group-id: group1
+            chdir: ${EVAL_DIR}
+            time: 0.5
+            memory: 8192
+```
+
+Fetch sample solution from file server. Base URL of file server is in the header 
+of the job configuration, so only the name of required file (its `sha1sum` in 
+our case) is necessary.
+
+```{.yml}
+- task-id: "fetch_solution_1"
+  test-id: "A"
+  dependencies:
+      - execution
+  cmd:
+      bin: "fetch"
+      args:
+          - "a0b65939670bc2c010f4d5d6a0b3e4e4590fb92b"
+          - "${SOURCE_DIR}/reference.txt"
+```
+
+Comparison of results is quite straightforward. It is important to set the task
+type to _evaluation_, so that the return code is set to 0 if the program is
+correct and 1 otherwise. We do not set our own limits, so the default limits are
+used.
+
+```{.yml}
+- task-id: "judge_1"
+  test-id: "A"
+  type: "evaluation"
+  dependencies:
+      - fetch_solution_1
+  cmd:
+      bin: "/usr/bin/diff"
+      args:
+          - "out.txt"
+          - "reference.txt"
+  sandbox:
+      name: "isolate"
+      limits:
+          - hw-group-id: group1
+            chdir: ${EVAL_DIR} 
+```
+
+
+
 # The Backend
 
 The backend is the part which is hidden to the user and which has only
@@ -2054,366 +2417,6 @@ file generated by worker and saving data to the database. Also, points are
 assigned by score calculator.
 
 
-# User documentation
-
-@todo: Describe different scenarios of the usage of the Web App
-
-@todo: Describe the requirements of running the web application (modern web browser, enabled CSS, JavaScript, Cookies & Local storage)
-
-## Terminology
-
-@todo: Describe the terminology: Instance, User, Group, Student,
-Supervisor, Admin
-
-## General basics
-
-@todo: actions which are available for all users
-
-@todo: how to solve problems with ReCodEx, first supervisors, then administrators, etc...
-
-### First steps in ReCodEx
-
-You can create an account if you click on the “*Create account*” menu
-item in the left sidebar. You can choose between two types of
-registration methods – by creating a local account with a specific
-password, or pairing your new account with an existing CAS UK account.
-
-If you decide a new “*local*” account using the “*Create ReCodEx
-account*” form, you will have to provide your details and choose a
-password for your account. You will later sign in using your email
-address as your username and the password you select.
-
-If you decide to use the CAS UK, then we will verify your credentials
-and access your name and email stored in the system and create your
-account based on this information. You can change your personal
-information or email later on the “*Settings*” page.
-
-When creating your account both ways, you must select an instance your
-account will belong to by default. The instance you will select will be
-most likely your university or other organization you are a member of.
-
-To log in, go to the homepage of ReCodEx and in the left sidebar choose
-the menu item “*Sign in*”. Then you must enter your credentials into one
-of the two forms – if you selected a password during registration, then
-you should sign with your email and password in the first form called
-“*Sign into ReCodEx*”. If you registered using the Charles University
-Authentication Service (CAS), you should put your student’s number and
-your CAS password into the second form called “Sign into ReCodEx using
-CAS UK”.
-
-There are several options you can edit in your user account:
-
--   changing your personal information (i.e., name)
--   changing your credentials (email and password)
--   updating your preferences (e.g., source code viewer/editor settings,
-    default language)
-
-You can access the settings page through the “*Settings*” button right
-under your name in the left sidebar.
-
-If you don’t use ReCodEx for a whole day, you will be logged out
-automatically. However, we recommend you sign out of the application
-after you finished your interaction with it. The logout button is placed
-in the top section of the left sidebar right under your name. You will
-have to expand the sidebar with a button next to the “*ReCodEx*” title
-(shown in the picture below).
-
-### Forgotten password
-
-If you can’t remember your password and you don’t use CAS UK
-authentication, then you can reset your password. You will find a link
-saying “*You cannot remember what your password was? Reset your
-password.*” under the sign in form. After you click on this link, you
-will be asked to submit your email address. An email with a link
-containing a special token will be sent to the address you fill in. We
-make sure that the person who requested password resetting is really
-you. When you click on the link (or you copy & paste it into your web
-browser) you will be able to select a new password for your account. The
-token is valid only for a couple of minutes, so do not forget to reset
-the password as soon as possible, or you will have to request a new link
-with a valid token.
-
-If you sign in through CAS UK, then please follow the instructions
-provided by the administrators of the service described on their
-website.
-
-
-## Student
-
-@todo: describe what it means to be a “student” and what are the
-student’s rights
-
-### Join group and start solving assignments
-
-@todo: How to join a specific group
-
-@todo: Where can the user see groups description and details, what
-information is available.
-
-@todo: Where the student can find the list of the assignment he is
-expected to solve, what is the first and second deadline.
-
-@todo: How does a student submit his solution through the web app
-
-@todo: When the results are ready and what the results mean and what to
-do about them, when the user is convinced, that his solution is correct
-although the results say different
-
-@todo: Describe the comments thread behavior (public/private comments),
-who else can see the comments, how notifications work (*not implemented
-yet*!).
-
-
-## Group supervisor
-
-@todo: describe what it means to be a “supervisor” of a group and what
-are the supervisors rights
-
-### Create groups and manage them
-
-@todo: How does a user become a supervisor of a group?
-
-@todo: How to add a specific student to a given group
-
-### Assigning exercises
-
-@todo: Describe how to access the database of the exercises and what are
-the possibilities of assignment setup – availability, deadlines, points,
-score configuration, limits
-
-@todo: How can I assign some exercises only to some students of the group? Describe how to achieve this using subgroups
-
-### Students' solutions management
-
-@todo Describe where all the students’ solutions for a given assignment
-can be found, where to look for all solutions of a given student, how to
-see results of a specific student’s solution’s evaluation result.
-
-@todo Can I assign points to my students’ solutions manually instead of depending on automatic scoring? If and how to change the score of a solution – assignment
-settings, setting points, bonus points, accepting a solution (*not
-implemented yet!*). Describe how the student and supervisor will still
-be able to see the percentage received from the automatic scoring, but
-the awarded points will be overridden.
-
-@todo: Describe the comments thread behavior (public/private comments),
-who else can see the comments -- same as from the student perspective
-
-### Creating exercises
-
-@todo: how to create exercise, what has to be provided during creation, who can create exercises
-
-@todo: Describe the form and explain the concept of reference solutions.
-How to evaluate the reference solutions for the exercise right now (to
-get the up-to-date information).
-
-
-## Group administrator
-
-@todo: who is this?
-
-### Creating subgroups and managing supervisors
-
-@todo: What it means to create a subgroup and how to do it.
-
-@todo: who can add another supervisor, what would be the rights of the
-second supervisor
-
-
-## Superadministrator
-
-Superadmin is user with the most priviledges and as such superadmin should be
-quite unique role. Ideally there should be only one of this kind, used with
-special caution and adequate security. With this stated it is obvious that
-superadmin can perform any action the API is capable of.
-
-### Users management
-
-There are only few roles to which users can belong in ReCodEx. Basically there
-are only three: _student_, _supervisor_, and _superadmin_. Base role is student
-which is assigned to every registered user. Roles are stored in database
-alongside other information about user. One user always has only one role at the
-time. At first startup of ReCodEx administrator should create his account and
-then change role in database by hand. After that manual intervention into
-database should never be needed.
-
-There is a little catch in groups and instances management. Groups can have
-admins and supervisors. This setting is valid only per one particular group and
-has to be separated from basic role system. This implies that supervisor in one
-group can be student in another and simultaneously have global supervisor role.
-Changing role from student to supervisor and back is done automatically by
-application and should not be managed by hand in database! Previously stated
-information can be applied to instances as well, but instances can only have
-admins.
-
-Roles description:
-
-- Student -- Default role which is used for newly created accounts. Student can
-  join or leave public groups and submit solutions of assigned exercises.
-- Supervisor -- Inherits all permissions from student role. Can manage groups to
-  which he/she belongs to. Supervisor can also view and change groups details,
-  manage assigned exercises, view students in group and their solutions for
-  assigned exercises. On top of that supervisor can create/delete groups too,
-  but only as subgroup of groups he/she belongs to.
-- Superadmin -- Inherits all permissions from supervisor role. Most powerful
-  user in ReCodEx who should be able to do everything which is provided by
-  application.
-
-
-## Writing job configuration
-
-To run and evaluate an exercise the backend needs to know the steps how to do
-that. This is different for each environment (operation system, programming
-language, etc.), so each of the environments needs to have separate
-configuration.
-
-Backend works with a powerful, but quite low level description of simple
-connected tasks written in YAML syntax. More about the syntax and general task
-overview can be found on [separate
-page](https://github.com/ReCodEx/wiki/wiki/Assignments). One of the planned
-features was user friendly configuration editor, but due to tight deadline and
-team composition it did not make it to the first release. However, writing
-configuration in the basic format will be always available and allows users to 
-use the full expressive power of the system.
-
-This section walks through creation of job configuration for _hello world_
-exercise. The goal is to compile file _source.c_ and check if it prints `Hello
-World!` to the standard output. This is the only test case, let's call it
-**A**.
-
-The problem can be split into several tasks:
-
-- compile _source.c_ into _helloworld_ with `/usr/bin/gcc`
-- run _helloworld_ and save standard output into _out.txt_
-- fetch predefined output (suppose it is already uploaded to fileserver) with
-  hash `a0b65939670bc2c010f4d5d6a0b3e4e4590fb92b` to _reference.txt_
-- compare _out.txt_ and _reference.txt_ by `/usr/bin/diff`
-
-The absolute path of tools can be obtained from system administrator. However,
-`/usr/bin/gcc` is location, where the GCC binary is available almost everywhere,
-so location of some tools can be (professionally) guessed.
-
-First, write header of the job to the configuration file. 
-
-```{.yml}
-submission:
-    job-id: hello-word-job
-    hw-groups:
-        - group1
-```
-
-Basically it means, that the job _hello-world-job_ needs to be run on workers
-that belong to the `group_1` hardware group . Reference files are downloaded 
-from the default location configured in API (such as 
-`http://localhost:9999/exercises`) if not stated explicitly otherwise. Job 
-execution log will not be saved to result archive.
-
-Next the tasks have to be constructed under _tasks_ section. In this demo job,
-every task depends only on previous one. The first task has input file
-_source.c_ (if submitted by user) already available in working directory, so
-just call the GCC. Compilation is run in sandbox as any other external program
-and should have relaxed time and memory limits. In this scenario, worker
-defaults are used. If compilation fails, the whole job is immediately terminated
-(because the _fatal-failure_ bit is set). Because _bound-directories_ option in 
-sandbox limits section is mostly shared between all tasks, it can be set in 
-worker configuration instead of job configuration (suppose this for following 
-tasks). For configuration of workers please contact your administrator.
-
-```{.yml}
-- task-id: "compilation"
-  type: "initiation"
-  fatal-failure: true
-  cmd:
-      bin: "/usr/bin/gcc"
-      args:
-          - "source.c"
-          - "-o"
-          - "helloworld"
-  sandbox:
-      name: "isolate"
-      limits:
-          - hw-group-id: group1
-            chdir: ${EVAL_DIR}
-            bound-directories:
-                - src: ${SOURCE_DIR}
-                  dst: ${EVAL_DIR}
-                  mode: RW
-```
-
-The compiled program is executed with time and memory limit set and the standard
-output is redirected to a file. This task depends on _compilation_ task, because
-the program cannot be executed without being compiled first. It is important to
-mark this task with _execution_ type, so exceeded limits will be reported in
-frontend.
-
-Time and memory limits set directly for a task have higher priority than worker
-defaults. One important constraint is, that these limits cannot exceed limits
-set by workers. Worker defaults are present as a safety measure so that a 
-malformed job configuration cannot block the worker forever. Worker default 
-limits should be reasonably high, like a gigabyte of memory and several hours of 
-execution time. For exact numbers please contact your administrator.
-
-It is important to know that if the output of a program (both standard and 
-error) is redirected to a file, the sandbox disk quotas apply to that file, as 
-well as the files created directly by the program. In case the outputs are 
-ignored, they are redirected to `/dev/null`, which means there is no limit on 
-the output length (as long as the printing fits in the time limit).
-
-```{.yml}
-- task-id: "execution_1"
-  test-id: "A"
-  type: "execution"
-  dependencies:
-      - compilation
-  cmd:
-      bin: "helloworld"
-  sandbox:
-      name: "isolate"
-      stdout: ${EVAL_DIR}/out.txt
-      limits:
-          - hw-group-id: group1
-            chdir: ${EVAL_DIR}
-            time: 0.5
-            memory: 8192
-```
-
-Fetch sample solution from file server. Base URL of file server is in the header 
-of the job configuration, so only the name of required file (its `sha1sum` in 
-our case) is necessary.
-
-```{.yml}
-- task-id: "fetch_solution_1"
-  test-id: "A"
-  dependencies:
-      - execution
-  cmd:
-      bin: "fetch"
-      args:
-          - "a0b65939670bc2c010f4d5d6a0b3e4e4590fb92b"
-          - "${SOURCE_DIR}/reference.txt"
-```
-
-Comparison of results is quite straightforward. It is important to set the task
-type to _evaluation_, so that the return code is set to 0 if the program is
-correct and 1 otherwise. We do not set our own limits, so the default limits are
-used.
-
-```{.yml}
-- task-id: "judge_1"
-  test-id: "A"
-  type: "evaluation"
-  dependencies:
-      - fetch_solution_1
-  cmd:
-      bin: "/usr/bin/diff"
-      args:
-          - "out.txt"
-          - "reference.txt"
-  sandbox:
-      name: "isolate"
-      limits:
-          - hw-group-id: group1
-            chdir: ${EVAL_DIR} 
-```
 <!---
 // vim: set formatoptions=tqn flp+=\\\|^\\*\\s* textwidth=80 colorcolumn=+1:
 -->
