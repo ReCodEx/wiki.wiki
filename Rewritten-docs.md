@@ -85,10 +85,10 @@ outputs ones; provides good real world experience, but requires extensive
 security measures).
 
 This project focuses on the machine-controlled part of source code evaluation.
-First, general concepts of grading systems are observed, new requirements are
-specified and project with similar functionality are examined. Also, problems of
-the software previously used at Charles University in Prague are briefly
-discussed. With acquired knowledge from such projects in production, we set up
+First, general concepts of grading systems are observed and problems of the
+software previously used at Charles University in Prague are briefly discussed.
+Then new requirements are specified and projects with similar functionality are
+examined. With acquired knowledge from such projects in production, we set up
 goals for the new evaluation system, designed the architecture and implemented a
 fully operational solution based on dynamic evaluation. The system is now ready
 for production testing at the university.
@@ -110,39 +110,33 @@ consists of following basic steps:
 4. compare program outputs with predefined values
 5. award the code with a numeric score 
 
-The project has a great starting point -- there is an old grading system
+The whole system is intended to help both teachers (supervisors) and students.
+To achieve this, it is crucial to keep in mind the typical usage scenarios of
+the system and to try to make these tasks as simple as possible. To fulfil this
+task, the project has a great starting point -- there is an old grading system
 currently used at the university (CodEx), so its flaws and weaknesses can be
 addressed. Furthermore, many teachers desire to use and test the new system and
 they are willing to consult ideas or problems during development with us.
 
-### Intended usage
+## Current system
 
-The whole system is intended to help both teachers (supervisors) and students.
-To achieve this, it is crucial to keep in mind the typical usage scenarios of
-the system and to try to make these tasks as simple as possible.
+The grading solution currently used at the Faculty of Mathematics and Physics of
+the Charles University in Prague was implemented in 2006 by a group of students.
+It is called [CodEx -- The Code Examiner](http://codex.ms.mff.cuni.cz/project/)
+and it has been used with some improvements since then. The original plan was to
+use the system only for basic programming courses, but there was a demand for
+adapting it for many different subjects.
+
+CodEx is based on dynamic analysis. It features a web-based interface, where
+supervisors can assign exercises to their students and the students have a time
+window to submit their solutions. Each solution is compiled and run in sandbox
+(MO-Eval). The metrics which are checked are: correctness of the output, time
+and memory limits. It supports programs written in C, C++, C#, Java, Pascal,
+Python and Haskell.
 
 The system has a database of users. Each user is assigned a role, which
 corresponds to his/her privileges. There are user groups reflecting the
-structure of lectured courses. Groups can be hierarchically ordered to reflect
-additional metadata such as the academic year. For example, a reasonable group
-hierarchy could look like this:
-
-```
-Summer term 2016
-|-- Language C# and .NET platform
-|   |-- Labs Monday 10:30
-|   `-- Labs Thursday 9:00
-|-- Programming I
-|   |-- Labs Monday 14:00
- ...
-```
-
-In this example, students are members of the leaf groups and the higher level
-nodes are just for keeping related groups together. The structure can be
-modified and altered to fit specific needs of the university or any other
-organization, even a flat structure is possible. One user can be a member of
-multiple groups and have a different role in each of them (a student can attend
-labs for several courses while also teaching one).
+structure of lectured courses.
 
 A database of exercises (algorithmic problems) is another part of the project.
 Each exercise consists of a text describing the problem in multiple language
@@ -155,30 +149,48 @@ points, a configuration for calculating the score, a maximum number of
 submissions, and a list of supported runtime environments (e.g. programming
 languages) including specific time and memory limits for each one.
 
-Typical use cases for supported user roles are illustrated on following UML
-diagram:
+Typical use cases for supported user roles are following:
 
-![System use case diagram](https://github.com/ReCodEx/wiki/raw/master/images/System_use_case.png)
+- **student**
+	- join a group
+	- get assignments in group
+	- submit solution to assignment -- upload one source file and trigger
+	  evaluation process
+	- view solution results -- which parts succeeded and failed, total number of
+	  acquired points, bonus points
+- **supervisor**
+	- create exercise -- create description text and evaluation configuration
+	  (for each programming environment), upload testing inputs and outputs
+	- assign exercise to group -- choose exercise and set deadlines, number of
+	  allowed submissions, weights of all testing cases and amount of points for
+	  correct solutions
+	- modify assignment
+	- view all results in group
+	- check automatic solution grading -- view submitted source and optionally
+	  set bonus points
+- **administrator**
+	- create groups
+	- alter user privileges -- make supervisor accounts
+	- check system logs, upgrades and other management
 
-#### Exercise evaluation chain
+### Exercise evaluation chain
 
 The most important part of the system is evaluation of solutions submitted by
 students. Concepts of consecutive steps from source code to final results
 is described in more detail below to give readers solid overview of what have to
 happen during evaluation process.
 
-First thing users have to do is to submit their solutions through some user
-interface. Then, the system checks assignment invariants (deadlines, count of
-submissions, ...) and stores submitted files. The runtime environment is
-automatically detected based on input files and a suitable evaluation
+First thing users have to do is to submit their solutions through web user
+interface. The system checks assignment invariants (deadlines, count of
+submissions, ...) and stores the submitted file. The runtime environment is
+automatically detected based on input file and a suitable evaluation
 configuration variant is chosen (one exercise can have multiple variants, for
 example C and Java languages). This exercise configuration is then used for
 taking care of evaluation process.
 
-There is a pool of worker computers dedicated to evaluation jobs. Each one of
-them can support different environments and programming languages to allow
-testing programs for as many platforms as possible. Incoming jobs are scheduled
-to a worker that is capable of running the job.
+There is a pool of uniform worker engines dedicated to evaluation jobs. Incoming
+jobs are kept in a queue until a free worker picks them. Worker is capable of
+sequential evaluation of jobs, one at a time.
 
 The worker obtains the solution and its evaluation configuration, parses it and
 starts executing the contained instructions. It is crucial to keep the worker
@@ -192,133 +204,7 @@ was correct. The system then calculates a numeric score from this data, which is
 presented to the student. If the solution is wrong (incorrect output, uses too
 much memory,..), error messages are also displayed to the submitter.
 
-## Requirements
-
-There are many different formal requirements for the system. Some of them
-are necessary for any system for source code evaluation, some of them are
-specific for university deployment and some of them arose during the ten year
-long lifetime of the old system. There are not many ways to improve CodEx
-experience from the perspective of a student, but a lot of feature requests come
-from administrators and supervisors. The ideas were gathered mostly from our
-personal experience with the system and from meetings with faculty staff
-involved with the current system.
-
-For clear arrangement all the requirements and wishes are presented grouped by
-categories.
-
-### System features
-
-System features represents directly accessible functionality to users of the
-system.  They describe the evaluation system in general and also university
-addons (mostly administrative features).
-
-<<<<<<< HEAD
-#### Requirements of the users
-=======
-#### End user requirements
->>>>>>> 87e4bcd39a4fca3eadbb4748e9a3b6ced2bd7150
-
-- users have their own accounts in the system
-- system users can be members of multiple groups (reflecting courses or labs)
-- there is a database of exercises; teachers can create exercises including
-  textual description, sample inputs and correct reference outputs (for example
-  "sum all numbers from given file and write the result to the standard output")
-- there is a list of assigned exercises in each group and an interface to submit
-  a solution; teachers can assign an existing exercise to their class with some
-  specific properties set (deadlines, etc.)
-- users can see a list of submitted solutions for each assignment with
-  corresponding results
-- teachers can specify way of computation grading points which will be awarded
-  to the students depending on the quality of his/her solution for each
-  assignment extra
-- teachers can view detailed data about their students (users of a their groups)
-  including all submitted solutions; also, each of the solution can be manually
-  reviewed, commented and assigned additional points (positive or negative)
-- one particular solution can be marked as accepted (used for grading this
-  assignment); otherwise, the solution with most points is used
-- teacher can edit student solution and privately resubmit it; optionally saving
-  all results (including temporary ones)
-- localization of all texts (user interface (UI) and exercises)
-- Markdown support for creating exercise texts
-- tagging exercises in database and search by these tags
-- comments, comments, comments (exercises, tests, solutions, ...)
-- plagiarism detection
-
-#### Administrative requirements
-
-- users can use an intuitive user interface for interaction with the system,
-  mainly for viewing assigned exercises, uploading their own solutions to the
-  assignments, and viewing the results of the solutions after an automatic
-  evaluation is finished; the two wanted interfaces are web and command-line
-  based
-- user privilege separation (at least two roles -- _student_ and _supervisor_)
-- logging in through a university authentication system (e.g. LDAP)
-- SIS (university information system) integration for fetching personal user
-  data
-- safe environment in which the students' solutions are executed
-- support for multiple programming environments at once to avoid unacceptable
-  workload for administrator (maintain separate installation for every course)
-  and high hardware occupation
-- advanced low-level evaluation flow configuration with high-level abstraction
-  layer for ordinary configuration cases; the configuration should be able to
-  express more complicated flows than just compiling a source code and running
-  the program against test inputs -- for example, some exercises need to build
-  the source code with a tool, run some tests, then run the program through
-  another tool and perform additional tests
-- use of modern technologies with state-of-the-art compilers
-
-### Technical details
-
-Technical details are requirements of technical character with no direct mapping
-to visible parts of system. In ideal word, users should not know about these if
-they work properly, but would be at least annoyed if these requirements were not
-met. Most notably they are these ones:
-
-- user interface of the system accessible on users' computers without
-  installation of any kind of additional software
-- easy implementation of different user interfaces
-- be ready for workload hundreds of students and tens of supervisors
-- automated installation of all components
-- source code with permissive license allowing further development; this also
-  applies on used libraries and frameworks
-- multi-platform worker supporting at least two major operating systems
-
-### Conclusion
-
-The survey shows that there are a lot of different requirements and wishes for
-the new system. When the system is ready it is likely that there will be new
-ideas of how to use the system and thus the system must be designed to be easily
-extendable, so everyone can develop their own feature.  This also means that
-widely used programming languages and techniques should be used, so users can
-quickly understand the code and make changes.
-
-To find out the current state in the field of automatic grading systems we did a
-short market survey on the field of automatic grading systems at universities,
-programming contests, and possibly other places where similar tools are
-available.
-
-
-## Related work
-
-This is not a complete list of available evaluators, but only a few projects
-which are used these days and can be an inspiration for our project. Each
-project from the list has a brief description and some key features mentioned.
-
-### CodEx
-
-Currently used grading solution at the Faculty of Mathematics and Physics of
-the Charles University in Prague which was implemented in 2006 by a group
-of students. It is called [CodEx -- The Code Examiner](http://codex.ms.mff.cuni.cz/project/)
-and it has been used with some improvements since then. The original plan was
-to use the system only for basic programming courses, but there was a demand
-for adapting it for many different subjects.
-
-CodEx is based on dynamic analysis. It features a web-based interface, where
-supervisors can assign exercises to their students and the students have a time
-window to submit their solutions. Each solution is compiled and run in sandbox
-(MO-Eval). The metrics which are checked are: correctness of the output, time
-and memory limits. It supports programs written in C, C++, C#, Java, Pascal,
-Python and Haskell.
+### Weaknesses
 
 Current system is old, but robust. There were no major security incidents
 during its production usage. However, from today's perspective there are
@@ -345,6 +231,141 @@ several drawbacks. The main ones are:
   programs for classes such as Parallel programming or Compiler principles,
   which have a more difficult evaluation chain than simple
   compilation/execution/evaluation provided by CodEx.
+
+
+## Requirements
+
+There are many different formal requirements for the system. Some of them
+are necessary for any system for source code evaluation, some of them are
+specific for university deployment and some of them arose during the ten year
+long lifetime of the old system. There are not many ways to improve CodEx
+experience from the perspective of a student, but a lot of feature requests come
+from administrators and supervisors. The ideas were gathered mostly from our
+personal experience with the system and from meetings with faculty staff
+involved with the current system.
+
+In general, CodEx features should be preserved, so only differences are
+presented here. For clear arrangement all the requirements and wishes are
+presented grouped by categories.
+
+### System features
+
+System features represents directly accessible functionality to users of the
+system. They describe the evaluation system in general and also university
+addons (mostly administrative features).
+
+#### Requirements of the users
+
+- _group hierarchy_ -- creating an arbitrarily nested tree structure should be
+  supported to allow keeping related groups together, such as in the example
+  below. A group hierarchy also allows archiving data from past courses.
+
+```
+  Summer term 2016
+  |-- Language C# and .NET platform
+  |   |-- Labs Monday 10:30
+  |   `-- Labs Thursday 9:00
+  |-- Programming I
+  |   |-- Labs Monday 14:00
+   ...
+```
+
+- _a database of exercises_ -- teachers should be able to create exercises
+  including textual description, sample inputs and correct reference outputs
+  (for example "sum all numbers from given file and write the result to the
+  standard output") and to browse this database
+- _customizable grading system_ -- teachers need to specify the way of
+  computation of the final score, which will be awarded to the student's
+  submissions depending on their quality
+- _viewing student details_ -- teachers should be able to view the details of
+  their students (members of their groups), including all submitted solutions
+- _awarding additional points_ -- adding (or subtracting) points from the final
+  score of a submission by a supervisor must be supported
+- _marking a solution as accepted_ -- the system should allow marking one
+  particular solution as accepted (used for grading the assignment) by the
+  supervisor
+- _solution resubmission_ -- teachers should be able edit student's solutions
+  and privately resubmit them, optionally saving all results (including
+  temporary ones); this feature can be used to quickly fix errors in the
+  solution 
+- _localization_ -- all texts (UI and exercises) should be translatable
+- _formatted exercise texts_ -- Markdown or another lightweight markup language
+  should be supported for formatting exercise texts
+- _exercise tags_ -- the system should support tagging exercises searching by
+  these tags
+- _comments_ -- adding both private and public comments to exercises, tests and
+  solutions should be supported
+- _plagiarism detection_
+
+#### Administrative requirements
+
+- _pluggable user interface_ -- the system should allow using an alternative
+  user interface, such as a command line client; implementation of such clients
+  should be as straightforward as possible
+- _privilege separation_ -- there should be at least two roles -- _student_ and
+  _supervisor_. Cases when a student of a course is also a teacher of another
+  lab must be handled correctly
+- _alternate authentication methods_ -- logging in through a university
+  authentication system (e.g. LDAP) and potentially other services, such as
+  OAuth, should be supported
+- _querying SIS_ -- loading user data from the university information system
+  should be supported
+- _sandboxing_ -- there should be a safe environment in which the students'
+  solutions are executed to prevent system failures due to malicious code being
+  submitted; the sandboxed environment should have the least possible impact on
+  measurement results (most importantly on measured times)
+- _heterogeneous worker pool_ -- there must be support for submission evaluation
+  in multiple programming environments in a single installation to avoid
+  unacceptable workload for the administrator (maintaining a separate
+  installation for every course) and high hardware occupation
+- advanced low-level evaluation flow configuration with high-level abstraction
+  layer for ordinary configuration cases; the configuration should be able to
+  express more complicated flows than just compiling a source code and running
+  the program against test inputs -- for example, some exercises need to build
+  the source code with a tool, run some tests, then run the program through
+  another tool and perform additional tests
+- use of modern technologies with state-of-the-art compilers
+
+### Non-functional requirements
+
+Non-functional requirements are requirements of technical character with no
+direct mapping to visible parts of the system. In an ideal world, users should
+not know about these features if they work properly, but would be at least
+annoyed if they did not. 
+
+- _no installation_ -- the primary user interface of the system must be
+  accessible on users' computers without the need to install any additional
+  software
+- _performance_ -- the system must be ready for at least hundreds of students
+  and tens of supervisors using it at once
+- _automated deployment_ -- all of the components of the system must be easy to
+  deploy in an automated fashion
+- _open source licensing_ -- the source code should be released under a
+  permissive license allowing further development; this also applies to used
+  libraries and frameworks
+- _multi-platform worker_ -- worker machines running Linux, Windows and
+  potentially other operating systems must be supported
+
+### Conclusion
+
+The survey shows that there are a lot of different requirements and wishes for
+the new system. When the system is ready, it is likely that there will be new
+ideas of how to use the system and thus the system must be designed to be easily
+extendable, so that these new ideas can be easily implemented, either by us or
+community members. This also means that widely used programming languages and
+techniques should be used, so that users can quickly understand the code and
+make changes.
+
+## Related work
+
+To find out the current state in the field of automatic grading systems, we did
+a short market survey on the field of automatic grading systems at universities,
+programming contests, and possibly other places where similar tools are
+available.
+
+This is not a complete list of available evaluators, but only a few projects
+which are used these days and can be an inspiration for our project. Each
+project from the list has a brief description and some key features mentioned.
 
 ### Progtest
 
@@ -909,10 +930,10 @@ protocol between these two logical parts will be described as well.
 ## Implementation analysis
 
 When developing a project like ReCodEx there has to be some discussion over
-implementation details and how to solve some particular problems properly.
-This discussion is a never ending story which is done through the whole
-development process. Some of the most important implementation problems or
-interesting observations will be discussed in this chapter.
+implementation details and how to solve some particular problems properly. This
+discussion is a never ending story which goes on through the whole development
+process. Some of the most important implementation problems or interesting
+observations will be discussed in this chapter.
 
 ### General communication
 
@@ -1721,6 +1742,369 @@ applications.
 
 
 
+# User documentation
+
+@todo: Describe different scenarios of the usage of the Web App
+
+@todo: Describe the requirements of running the web application (modern web browser, enabled CSS, JavaScript, Cookies & Local storage)
+
+## Terminology
+
+@todo: Describe the terminology: Instance, User, Group, Student,
+Supervisor, Admin
+
+## General basics
+
+@todo: actions which are available for all users
+
+@todo: how to solve problems with ReCodEx, first supervisors, then administrators, etc...
+
+### First steps in ReCodEx
+
+You can create an account if you click on the “*Create account*” menu
+item in the left sidebar. You can choose between two types of
+registration methods – by creating a local account with a specific
+password, or pairing your new account with an existing CAS UK account.
+
+If you decide a new “*local*” account using the “*Create ReCodEx
+account*” form, you will have to provide your details and choose a
+password for your account. You will later sign in using your email
+address as your username and the password you select.
+
+If you decide to use the CAS UK, then we will verify your credentials
+and access your name and email stored in the system and create your
+account based on this information. You can change your personal
+information or email later on the “*Settings*” page.
+
+When creating your account both ways, you must select an instance your
+account will belong to by default. The instance you will select will be
+most likely your university or other organization you are a member of.
+
+To log in, go to the homepage of ReCodEx and in the left sidebar choose
+the menu item “*Sign in*”. Then you must enter your credentials into one
+of the two forms – if you selected a password during registration, then
+you should sign with your email and password in the first form called
+“*Sign into ReCodEx*”. If you registered using the Charles University
+Authentication Service (CAS), you should put your student’s number and
+your CAS password into the second form called “Sign into ReCodEx using
+CAS UK”.
+
+There are several options you can edit in your user account:
+
+-   changing your personal information (i.e., name)
+-   changing your credentials (email and password)
+-   updating your preferences (e.g., source code viewer/editor settings,
+    default language)
+
+You can access the settings page through the “*Settings*” button right
+under your name in the left sidebar.
+
+If you don’t use ReCodEx for a whole day, you will be logged out
+automatically. However, we recommend you sign out of the application
+after you finished your interaction with it. The logout button is placed
+in the top section of the left sidebar right under your name. You will
+have to expand the sidebar with a button next to the “*ReCodEx*” title
+(shown in the picture below).
+
+### Forgotten password
+
+If you can’t remember your password and you don’t use CAS UK
+authentication, then you can reset your password. You will find a link
+saying “*You cannot remember what your password was? Reset your
+password.*” under the sign in form. After you click on this link, you
+will be asked to submit your email address. An email with a link
+containing a special token will be sent to the address you fill in. We
+make sure that the person who requested password resetting is really
+you. When you click on the link (or you copy & paste it into your web
+browser) you will be able to select a new password for your account. The
+token is valid only for a couple of minutes, so do not forget to reset
+the password as soon as possible, or you will have to request a new link
+with a valid token.
+
+If you sign in through CAS UK, then please follow the instructions
+provided by the administrators of the service described on their
+website.
+
+
+## Student
+
+@todo: describe what it means to be a “student” and what are the
+student’s rights
+
+### Join group and start solving assignments
+
+@todo: How to join a specific group
+
+@todo: Where can the user see groups description and details, what
+information is available.
+
+@todo: Where the student can find the list of the assignment he is
+expected to solve, what is the first and second deadline.
+
+@todo: How does a student submit his solution through the web app
+
+@todo: When the results are ready and what the results mean and what to
+do about them, when the user is convinced, that his solution is correct
+although the results say different
+
+@todo: Describe the comments thread behavior (public/private comments),
+who else can see the comments, how notifications work (*not implemented
+yet*!).
+
+
+## Group supervisor
+
+@todo: describe what it means to be a “supervisor” of a group and what
+are the supervisors rights
+
+### Create groups and manage them
+
+@todo: How does a user become a supervisor of a group?
+
+@todo: How to add a specific student to a given group
+
+### Assigning exercises
+
+@todo: Describe how to access the database of the exercises and what are
+the possibilities of assignment setup – availability, deadlines, points,
+score configuration, limits
+
+@todo: How can I assign some exercises only to some students of the group? Describe how to achieve this using subgroups
+
+### Students' solutions management
+
+@todo Describe where all the students’ solutions for a given assignment
+can be found, where to look for all solutions of a given student, how to
+see results of a specific student’s solution’s evaluation result.
+
+@todo Can I assign points to my students’ solutions manually instead of depending on automatic scoring? If and how to change the score of a solution – assignment
+settings, setting points, bonus points, accepting a solution (*not
+implemented yet!*). Describe how the student and supervisor will still
+be able to see the percentage received from the automatic scoring, but
+the awarded points will be overridden.
+
+@todo: Describe the comments thread behavior (public/private comments),
+who else can see the comments -- same as from the student perspective
+
+### Creating exercises
+
+@todo: how to create exercise, what has to be provided during creation, who can create exercises
+
+@todo: Describe the form and explain the concept of reference solutions.
+How to evaluate the reference solutions for the exercise right now (to
+get the up-to-date information).
+
+
+## Group administrator
+
+@todo: who is this?
+
+### Creating subgroups and managing supervisors
+
+@todo: What it means to create a subgroup and how to do it.
+
+@todo: who can add another supervisor, what would be the rights of the
+second supervisor
+
+
+## Superadministrator
+
+Superadmin is user with the most priviledges and as such superadmin should be
+quite unique role. Ideally there should be only one of this kind, used with
+special caution and adequate security. With this stated it is obvious that
+superadmin can perform any action the API is capable of.
+
+### Users management
+
+There are only few roles to which users can belong in ReCodEx. Basically there
+are only three: _student_, _supervisor_, and _superadmin_. Base role is student
+which is assigned to every registered user. Roles are stored in database
+alongside other information about user. One user always has only one role at the
+time. At first startup of ReCodEx administrator should create his account and
+then change role in database by hand. After that manual intervention into
+database should never be needed.
+
+There is a little catch in groups and instances management. Groups can have
+admins and supervisors. This setting is valid only per one particular group and
+has to be separated from basic role system. This implies that supervisor in one
+group can be student in another and simultaneously have global supervisor role.
+Changing role from student to supervisor and back is done automatically by
+application and should not be managed by hand in database! Previously stated
+information can be applied to instances as well, but instances can only have
+admins.
+
+Roles description:
+
+- Student -- Default role which is used for newly created accounts. Student can
+  join or leave public groups and submit solutions of assigned exercises.
+- Supervisor -- Inherits all permissions from student role. Can manage groups to
+  which he/she belongs to. Supervisor can also view and change groups details,
+  manage assigned exercises, view students in group and their solutions for
+  assigned exercises. On top of that supervisor can create/delete groups too,
+  but only as subgroup of groups he/she belongs to.
+- Superadmin -- Inherits all permissions from supervisor role. Most powerful
+  user in ReCodEx who should be able to do everything which is provided by
+  application.
+
+
+## Writing job configuration
+
+To run and evaluate an exercise the backend needs to know the steps how to do
+that. This is different for each environment (operation system, programming
+language, etc.), so each of the environments needs to have separate
+configuration.
+
+Backend works with a powerful, but quite low level description of simple
+connected tasks written in YAML syntax. More about the syntax and general task
+overview can be found on [separate
+page](https://github.com/ReCodEx/wiki/wiki/Assignments). One of the planned
+features was user friendly configuration editor, but due to tight deadline and
+team composition it did not make it to the first release. However, writing
+configuration in the basic format will be always available and allows users to 
+use the full expressive power of the system.
+
+This section walks through creation of job configuration for _hello world_
+exercise. The goal is to compile file _source.c_ and check if it prints `Hello
+World!` to the standard output. This is the only test case, let's call it
+**A**.
+
+The problem can be split into several tasks:
+
+- compile _source.c_ into _helloworld_ with `/usr/bin/gcc`
+- run _helloworld_ and save standard output into _out.txt_
+- fetch predefined output (suppose it is already uploaded to fileserver) with
+  hash `a0b65939670bc2c010f4d5d6a0b3e4e4590fb92b` to _reference.txt_
+- compare _out.txt_ and _reference.txt_ by `/usr/bin/diff`
+
+The absolute path of tools can be obtained from system administrator. However,
+`/usr/bin/gcc` is location, where the GCC binary is available almost everywhere,
+so location of some tools can be (professionally) guessed.
+
+First, write header of the job to the configuration file. 
+
+```{.yml}
+submission:
+    job-id: hello-word-job
+    hw-groups:
+        - group1
+```
+
+Basically it means, that the job _hello-world-job_ needs to be run on workers
+that belong to the `group_1` hardware group . Reference files are downloaded 
+from the default location configured in API (such as 
+`http://localhost:9999/exercises`) if not stated explicitly otherwise. Job 
+execution log will not be saved to result archive.
+
+Next the tasks have to be constructed under _tasks_ section. In this demo job,
+every task depends only on previous one. The first task has input file
+_source.c_ (if submitted by user) already available in working directory, so
+just call the GCC. Compilation is run in sandbox as any other external program
+and should have relaxed time and memory limits. In this scenario, worker
+defaults are used. If compilation fails, the whole job is immediately terminated
+(because the _fatal-failure_ bit is set). Because _bound-directories_ option in 
+sandbox limits section is mostly shared between all tasks, it can be set in 
+worker configuration instead of job configuration (suppose this for following 
+tasks). For configuration of workers please contact your administrator.
+
+```{.yml}
+- task-id: "compilation"
+  type: "initiation"
+  fatal-failure: true
+  cmd:
+      bin: "/usr/bin/gcc"
+      args:
+          - "source.c"
+          - "-o"
+          - "helloworld"
+  sandbox:
+      name: "isolate"
+      limits:
+          - hw-group-id: group1
+            chdir: ${EVAL_DIR}
+            bound-directories:
+                - src: ${SOURCE_DIR}
+                  dst: ${EVAL_DIR}
+                  mode: RW
+```
+
+The compiled program is executed with time and memory limit set and the standard
+output is redirected to a file. This task depends on _compilation_ task, because
+the program cannot be executed without being compiled first. It is important to
+mark this task with _execution_ type, so exceeded limits will be reported in
+frontend.
+
+Time and memory limits set directly for a task have higher priority than worker
+defaults. One important constraint is, that these limits cannot exceed limits
+set by workers. Worker defaults are present as a safety measure so that a 
+malformed job configuration cannot block the worker forever. Worker default 
+limits should be reasonably high, like a gigabyte of memory and several hours of 
+execution time. For exact numbers please contact your administrator.
+
+It is important to know that if the output of a program (both standard and 
+error) is redirected to a file, the sandbox disk quotas apply to that file, as 
+well as the files created directly by the program. In case the outputs are 
+ignored, they are redirected to `/dev/null`, which means there is no limit on 
+the output length (as long as the printing fits in the time limit).
+
+```{.yml}
+- task-id: "execution_1"
+  test-id: "A"
+  type: "execution"
+  dependencies:
+      - compilation
+  cmd:
+      bin: "helloworld"
+  sandbox:
+      name: "isolate"
+      stdout: ${EVAL_DIR}/out.txt
+      limits:
+          - hw-group-id: group1
+            chdir: ${EVAL_DIR}
+            time: 0.5
+            memory: 8192
+```
+
+Fetch sample solution from file server. Base URL of file server is in the header 
+of the job configuration, so only the name of required file (its `sha1sum` in 
+our case) is necessary.
+
+```{.yml}
+- task-id: "fetch_solution_1"
+  test-id: "A"
+  dependencies:
+      - execution
+  cmd:
+      bin: "fetch"
+      args:
+          - "a0b65939670bc2c010f4d5d6a0b3e4e4590fb92b"
+          - "${SOURCE_DIR}/reference.txt"
+```
+
+Comparison of results is quite straightforward. It is important to set the task
+type to _evaluation_, so that the return code is set to 0 if the program is
+correct and 1 otherwise. We do not set our own limits, so the default limits are
+used.
+
+```{.yml}
+- task-id: "judge_1"
+  test-id: "A"
+  type: "evaluation"
+  dependencies:
+      - fetch_solution_1
+  cmd:
+      bin: "/usr/bin/diff"
+      args:
+          - "out.txt"
+          - "reference.txt"
+  sandbox:
+      name: "isolate"
+      limits:
+          - hw-group-id: group1
+            chdir: ${EVAL_DIR} 
+```
+
+
+
 # The Backend
 
 The backend is the part which is hidden to the user and which has only
@@ -2138,390 +2522,6 @@ file generated by worker and saving data to the database. Also, points are
 assigned by score calculator.
 
 
-# User documentation
-
-@todo: Describe different scenarios of the usage of the Web App
-
-@todo: Describe the requirements of running the web application (modern web browser, enabled CSS, JavaScript, Cookies & Local storage)
-
-## Terminology
-
-@todo: Describe the terminology: Instance, User, Group, Student,
-Supervisor, Admin
-
-## General basics
-
-@todo: actions which are available for all users
-
-### How to create a user account?
-
-You can create an account if you click on the “*Create account*” menu
-item in the left sidebar. You can choose between two types of
-registration methods – by creating a local account with a specific
-password, or pairing your new account with an existing CAS UK account.
-
-If you decide a new “*local*” account using the “*Create ReCodEx
-account*” form, you will have to provide your details and choose a
-password for your account. You will later sign in using your email
-address as your username and the password you select.
-
-If you decide to use the CAS UK, then we will verify your credentials
-and access your name and email stored in the system and create your
-account based on this information. You can change your personal
-information or email later on the “*Settings*” page.
-
-When crating your account both ways, you must select an instance your
-account will belong to by default. The instance you will select will be
-most likely your university or other organization you are a member of.
-
-### How to get into ReCodEx?
-
-To log in, go to the homepage of ReCodEx and in the left sidebar choose
-the menu item “*Sign in*”. Then you must enter your credentials into one
-of the two forms – if you selected a password during registration, then
-you should sign with your email and password in the first form called
-“*Sign into ReCodEx*”. If you registered using the Charles University
-Authentication Service (CAS), you should put your student’s number and
-your CAS password into the second form called “Sign into ReCodEx using
-CAS UK”.
-
-### How do I sign out of ReCodEx?
-
-If you don’t use ReCodEx for a whole day, you will be logged out
-automatically. However, we recommend you sign out of the application
-after you finished your interaction with it. The logout button is placed
-in the top section of the left sidebar right under your name. You will
-have to expand the sidebar with a button next to the “*ReCodEx*” title
-(shown in the picture below).
-
-@todo: Simon's image
-
-### What to do when you cannot remember your password?
-
-If you can’t remember your password and you don’t use CAS UK
-authentication, then you can reset your password. You will find a link
-saying “*You cannot remember what your password was? Reset your
-password.*” under the sign in form. After you click on this link, you
-will be asked to submit your email address. An email with a link
-containing a special token will be sent to the address you fill in. We
-make sure that the person who requested password resetting is really
-you. When you click on the link (or you copy & paste it into your web
-browser) you will be able to select a new password for your account. The
-token is valid only for a couple of minutes, so do not forget to reset
-the password as soon as possible, or you will have to request a new link
-with a valid token.
-
-If you sign in through CAS UK, then please follow the instructions
-provided by the administrators of the service described on their
-website.
-
-### How to configure your account?
-
-There are several options you have to edit your user account.
-
--   changing your personal information (i.e., name)
--   changing your credentials (email and password)
--   updating your preferences (e.g., source code viewer/editor settings,
-    default language)
-
-You can access the settings page through the “*Settings*” button right
-under your name in the left sidebar.
-
-
-## Student
-
-@todo: describe what it means to be a “student” and what are the
-student’s rights
-
-### How to join a group for my class?
-
-@todo: How to join a specific group
-
-### Which assignments do I have to solve? 
-
-@todo: Where the student can find the list of the assignment he is
-expected to solve, what is the first and second deadline.
-
-### Where can I see details of my classes’ group?
-
-@todo: Where can the user see groups description and details, what
-information is available.
-
-### How to submit a solution of an assignment?
-
-@todo: How does a student submit his solution through the web app
-
-### Where are the results of my solutions?
-
-@todo: When the results are ready and what the results mean and what to
-do about them, when the user is convinced, that his solution is correct
-although the results say different
-
-### How can I discuss my solution with my teacher/group’s supervisor directly through the web application?
-
-@todo: Describe the comments thread behavior (public/private comments),
-who else can see the comments, how notifications work (*not implemented
-yet*!).
-
-
-## Group supervisor
-
-@todo: describe what it means to be a “supervisor” of a group and what
-are the supervisors rights
-
-### How do I become a supervisor of a group?
-
-@todo: How does a user become a supervisor of a group?
-
-### How to add or remove a student to my group?
-
-@todo: How to add a specific student to a given group
-
-### How do I assign an exercise to my students?
-
-@todo: Describe how to access the database of the exercises and what are
-the possibilities of assignment setup – availability, deadlines, points,
-score configuration, limits
-
-### How do I configure the limits of an assignment and how to choose appropriate limits?
-
-@todo: Describe the form and explain the concept of reference solutions.
-How to evaluate the reference solutions for the exercise right now (to
-get the up-to-date information).
-
-### How can I assign some exercises only to some students of the group?
-
-@todo: Describe how to achieve this using subgroups
-
-### How can I see my students’ solutions?
-
-@todo Describe where all the students’ solutions for a given assignment
-can be found, where to look for all solutions of a given student, how to
-see results of a specific student’s solution’s evaluation result.
-
-### Can I assign points to my students’ solutions manually instead of depending on automatic scoring?
-
-@todo If and how to change the score of a solution – assignment
-settings, setting points, bonus points, accepting a solution (*not
-implemented yet!*). Describe how the student and supervisor will still
-be able to see the percentage received from the automatic scoring, but
-the awarded points will be overridden.
-
-### How can I discuss student’s solution with him/her directly through the web application?
-
-@todo: Describe the comments thread behavior (public/private comments),
-who else can see the comments -- same as from the student perspective
-
-
-## Group administrator
-
-@todo: who is this?
-
-### How do I add another supervisor to my group?
-
-@todo: who can add another supervisor, what would be the rights of the
-second supervisor
-
-### How do I create a subgroup of my group?
-
-@todo: What it means to create a subgroup and how to do it.
-
-
-## Superadministrator
-
-Superadmin is user with the most priviledges and as such superadmin should be
-quite unique role. Ideally there should be only one of this kind, used with
-special caution and adequate security. With this stated it is obvious that
-superadmin can perform any action the API is capable of.
-
-### Users management
-
-There are only few roles to which users can belong in ReCodEx. Basically there
-are only three: _student_, _supervisor_, and _superadmin_. Base role is student
-which is assigned to every registered user. Roles are stored in database
-alongside other information about user. One user always has only one role at the
-time. At first startup of ReCodEx administrator should create his account and
-then change role in database by hand. After that manual intervention into
-database should never be needed.
-
-There is a little catch in groups and instances management. Groups can have
-admins and supervisors. This setting is valid only per one particular group and
-has to be separated from basic role system. This implies that supervisor in one
-group can be student in another and simultaneously have global supervisor role.
-Changing role from student to supervisor and back is done automatically by
-application and should not be managed by hand in database! Previously stated
-information can be applied to instances as well, but instances can only have
-admins.
-
-Roles description:
-
-- Student -- Default role which is used for newly created accounts. Student can
-  join or leave public groups and submit solutions of assigned exercises.
-- Supervisor -- Inherits all permissions from student role. Can manage groups to
-  which he/she belongs to. Supervisor can also view and change groups details,
-  manage assigned exercises, view students in group and their solutions for
-  assigned exercises. On top of that supervisor can create/delete groups too,
-  but only as subgroup of groups he/she belongs to.
-- Superadmin -- Inherits all permissions from supervisor role. Most powerful
-  user in ReCodEx who should be able to do everything which is provided by
-  application.
-
-
-## Writing job configuration
-
-To run and evaluate an exercise the backend needs to know the steps how to do
-that. This is different for each environment (operation system, programming
-language, etc.), so each of the environments needs to have separate
-configuration.
-
-Backend works with a powerful, but quite low level description of simple
-connected tasks written in YAML syntax. More about the syntax and general task
-overview can be found on [separate
-page](https://github.com/ReCodEx/wiki/wiki/Assignments). One of the planned
-features was user friendly configuration editor, but due to tight deadline and
-team composition it did not make it to the first release. However, writing
-configuration in the basic format will be always available and allows users to 
-use the full expressive power of the system.
-
-This section walks through creation of job configuration for _hello world_
-exercise. The goal is to compile file _source.c_ and check if it prints `Hello
-World!` to the standard output. This is the only test case, let's call it
-**A**.
-
-The problem can be split into several tasks:
-
-- compile _source.c_ into _helloworld_ with `/usr/bin/gcc`
-- run _helloworld_ and save standard output into _out.txt_
-- fetch predefined output (suppose it is already uploaded to fileserver) with
-  hash `a0b65939670bc2c010f4d5d6a0b3e4e4590fb92b` to _reference.txt_
-- compare _out.txt_ and _reference.txt_ by `/usr/bin/diff`
-
-The absolute path of tools can be obtained from system administrator. However,
-`/usr/bin/gcc` is location, where the GCC binary is available almost everywhere,
-so location of some tools can be (professionally) guessed.
-
-First, write header of the job to the configuration file. 
-
-```{.yml}
-submission:
-    job-id: hello-word-job
-    hw-groups:
-        - group1
-```
-
-Basically it means, that the job _hello-world-job_ needs to be run on workers
-that belong to the `group_1` hardware group . Reference files are downloaded 
-from the default location configured in API (such as 
-`http://localhost:9999/exercises`) if not stated explicitly otherwise. Job 
-execution log will not be saved to result archive.
-
-Next the tasks have to be constructed under _tasks_ section. In this demo job,
-every task depends only on previous one. The first task has input file
-_source.c_ (if submitted by user) already available in working directory, so
-just call the GCC. Compilation is run in sandbox as any other external program
-and should have relaxed time and memory limits. In this scenario, worker
-defaults are used. If compilation fails, the whole job is immediately terminated
-(because the _fatal-failure_ bit is set). Because _bound-directories_ option in 
-sandbox limits section is mostly shared between all tasks, it can be set in 
-worker configuration instead of job configuration (suppose this for following 
-tasks). For configuration of workers please contact your administrator.
-
-```{.yml}
-- task-id: "compilation"
-  type: "initiation"
-  fatal-failure: true
-  cmd:
-      bin: "/usr/bin/gcc"
-      args:
-          - "source.c"
-          - "-o"
-          - "helloworld"
-  sandbox:
-      name: "isolate"
-      limits:
-          - hw-group-id: group1
-            chdir: ${EVAL_DIR}
-            bound-directories:
-                - src: ${SOURCE_DIR}
-                  dst: ${EVAL_DIR}
-                  mode: RW
-```
-
-The compiled program is executed with time and memory limit set and the standard
-output is redirected to a file. This task depends on _compilation_ task, because
-the program cannot be executed without being compiled first. It is important to
-mark this task with _execution_ type, so exceeded limits will be reported in
-frontend.
-
-Time and memory limits set directly for a task have higher priority than worker
-defaults. One important constraint is, that these limits cannot exceed limits
-set by workers. Worker defaults are present as a safety measure so that a 
-malformed job configuration cannot block the worker forever. Worker default 
-limits should be reasonably high, like a gigabyte of memory and several hours of 
-execution time. For exact numbers please contact your administrator.
-
-It is important to know that if the output of a program (both standard and 
-error) is redirected to a file, the sandbox disk quotas apply to that file, as 
-well as the files created directly by the program. In case the outputs are 
-ignored, they are redirected to `/dev/null`, which means there is no limit on 
-the output length (as long as the printing fits in the time limit).
-
-```{.yml}
-- task-id: "execution_1"
-  test-id: "A"
-  type: "execution"
-  dependencies:
-      - compilation
-  cmd:
-      bin: "helloworld"
-  sandbox:
-      name: "isolate"
-      stdout: ${EVAL_DIR}/out.txt
-      limits:
-          - hw-group-id: group1
-            chdir: ${EVAL_DIR}
-            time: 0.5
-            memory: 8192
-```
-
-Fetch sample solution from file server. Base URL of file server is in the header 
-of the job configuration, so only the name of required file (its `sha1sum` in 
-our case) is necessary.
-
-```{.yml}
-- task-id: "fetch_solution_1"
-  test-id: "A"
-  dependencies:
-      - execution
-  cmd:
-      bin: "fetch"
-      args:
-          - "a0b65939670bc2c010f4d5d6a0b3e4e4590fb92b"
-          - "${SOURCE_DIR}/reference.txt"
-```
-
-Comparison of results is quite straightforward. It is important to set the task
-type to _evaluation_, so that the return code is set to 0 if the program is
-correct and 1 otherwise. We do not set our own limits, so the default limits are
-used.
-
-```{.yml}
-- task-id: "judge_1"
-  test-id: "A"
-  type: "evaluation"
-  dependencies:
-      - fetch_solution_1
-  cmd:
-      bin: "/usr/bin/diff"
-      args:
-          - "out.txt"
-          - "reference.txt"
-  sandbox:
-      name: "isolate"
-      limits:
-          - hw-group-id: group1
-            chdir: ${EVAL_DIR} 
-```
 <!---
 // vim: set formatoptions=tqn flp+=\\\|^\\*\\s* textwidth=80 colorcolumn=+1:
 -->
