@@ -1806,10 +1806,10 @@ have to expand the sidebar with a button next to the “*ReCodEx*” title
 
 ### Forgotten password
 
-If you can’t remember your password and you don’t use CAS UK
+If you cannot remember your password and you do not use CAS UK
 authentication, then you can reset your password. You will find a link
-saying “*You cannot remember what your password was? Reset your
-password.*” under the sign in form. After you click on this link, you
+saying “Cannot remember what your password was? Reset your
+password.” under the sign in form. After you click on this link, you
 will be asked to submit your email address. An email with a link
 containing a special token will be sent to the address you fill in. We
 make sure that the person who requested password resetting is really
