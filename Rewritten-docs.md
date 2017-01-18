@@ -2246,7 +2246,7 @@ time and memory limits of assignments. Values of used time and memory for each
 solution are displayed in yellow boxes under forms for setting assignment limits
 as described earlier.
 
-However, there is curretly no user interface to upload and evaluate reference
+However, there is currently no user interface to upload and evaluate reference
 solutions. It is possible to use direct REST API calls, but it is not very user
 However, there is currently no user interface to upload and evaluate reference
 solutions. It is possible to use direct REST API calls, but it is not much user
