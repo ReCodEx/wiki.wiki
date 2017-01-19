@@ -70,45 +70,9 @@ forwarded to the frontend. The same goes for external failures. Jobs that fail
 internally cannot be reassigned, because the "new" broker does not know their 
 headers -- they are reported as failed immediately.
 
-## Installation
-
-### Dependencies
-
-Broker has similar basic dependencies as worker, for recapitulation:
-
-- ZeroMQ in version at least 4.0, packages `zeromq` and `zeromq-devel` (`libzmq3-dev` on Debian)
-- YAML-CPP library, `yaml-cpp` and `yaml-cpp-devel` (`libyaml-cpp0.5v5` and `libyaml-cpp-dev` on Debian)
-- libcurl library `libcurl-devel` (`libcurl4-gnutls-dev` on Debian)
-
-### Clone broker source code repository
-```
-$ git clone https://github.com/ReCodEx/broker.git
-$ git submodule update --init
-```
-
-### Install broker
-It is supposed that your current working directory is that one with clonned worker source codes.
-
-- Prepare environment running `mkdir build && cd build`
-- Build sources by `cmake ..` following by `make`
-- Build binary package by `make package` (may require root permissions).
-Note that `rpm` and `deb` packages are build in the same time. You may need to have `rpmbuild` command (usually as `rpmbuild` or `rpm` package) or edit CPACK_GENERATOR variable _CMakeLists.txt_ file in root of source code tree.
-- Install generated package through your package manager (`yum`, `dnf`, `dpkg`).
-
-_Note:_ If you do not want to generate binary packages, you can just install the project with `make install` (as root). But installation through your distribution's package manager is preferred way to keep your system clean and manageable in long term horizon.
-
 
 ## Configuration and usage
 Following text describes how to set up and run broker program. It is supposed to have required binaries installed. Also, using systemd is recommended for best user experience, but it is not required. Almost all modern Linux distributions are using systemd now.
-
-Installation of broker program does following step to your computer:
-
-- create config file `/etc/recodex/broker/config.yml`
-- create _systemd_ unit file `/etc/systemd/system/recodex-broker.service`
-- put main binary to `/usr/bin/recodex-broker`
-- create system user and group `recodex` with nologin shell (if not existing)
-- create log directory `/var/log/recodex`
-- set ownership of config (`/etc/recodex`) and log (`/var/log/recodex`) directories to `recodex` user and group
 
 ### Default broker configuration
 
@@ -165,26 +129,4 @@ logger:
     max-size: 1048576  # 1 MB; max size of file before log rotation
     rotations: 3  # number of rotations kept
 ```
-
-### Running broker
-
-Running broker is very similar to the worker setup. There is also provided systemd unit file for convenient usage. There is only one broker per whole ReCodEx solution, so there is no need for systemd templates.
-
-- Running broker can be done by following command:
-```
-# systemctl start recodex-broker.service
-```
-Check with
-```
-# systemctl status recodex-broker.service
-```
-if the broker is running. You should see "active (running)" message.
-
-- Broker can be stopped or restarted accordigly using `systemctl stop` and `systemctl restart` commands.
-- If you want to run broker after system startup, run:
-```
-# systemctl enable recodex-broker.service
-```
-
-For further information about using systemd please refer to systemd documentation.
 

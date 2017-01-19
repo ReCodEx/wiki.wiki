@@ -11,18 +11,6 @@ Monitor is needed one per broker, that is one per separate ReCodEx instance. Als
 
 Monitor is written in Python, tested versions are 3.4 and 3.5. This language was chosen because it is already in project requirements (fileserver) and there are great libraries for ZeroMQ, WebSockets and asynchronous operations. This library saves system resources and provides us great amount of processed messages. Also, coding in Python was pretty simple and saves us time for improving the other parts of ReCodEx.
 
-For monitor functionality there are some required packages. All of them are listed in _requirements.txt_ file in the repository and can be installed by `pip` package manager as
-```
-$ pip install -r requirements.txt
-```
-
-**Description of dependencies:**
-
-- zmq -- binding to ZeroMQ framework
-- websockets -- framework for communication over WebSockets
-- asyncio -- library for fast asynchronous operations
-- pyyaml -- parsing YAML configuration files
-- argparse -- parsing command line arguments
 
 ### Message flow
 
@@ -40,33 +28,6 @@ There can be multiple receivers to one channel id. Each one has separate _asynci
 
 Messages from client's queue are sent through corresponding WebSocket connection via main event loop as soon as possible. This approach with separate queue per connection is easy to implement and guarantees reliability and order of message delivery.
 
-
-## Installation
-
-Installation will provide you following files:
-
-- `/usr/bin/recodex-monitor` -- simple startup script located in PATH
-- `/etc/recodex/monitor/config.yml` -- configuration file
-- `/etc/systemd/system/recodex-monitor.service` -- systemd startup script
-- code files will be installed in location depending on your system settings, mostly into `/usr/lib/python3.5/site-packages/monitor/` or similar
-
-Systemd script runs monitor binary as specific _recodex_ user, so in `postinst` script user and group of this name are created. Also, ownership of configuration file will be granted to that user.
-
-- RPM distributions can make and install binary package. This can be done like this:
-	- run command
-	```
-	$ python3 setup.py bdist_rpm --post-install ./install/postints
-	```
-	to generate binary `.rpm` package or download precompiled one from releases tab of monitor GitHub repository (it is architecture independent package)
-	- install package using
-	```
-	# yum install ./dist/recodex-monitor-<version>-1.noarch.rpm
-	```
-- Other Linux distributions can install cleaner straight
-	```
-	$ python3 setup.py install --install-scripts /usr/bin
-	# ./install/postinst
-	```
 
 ## Configuration and usage
 
@@ -105,29 +66,5 @@ logger:
     max-size: 1048576  # 1 MB
     rotations: 3
 ...
-```
-
-### Usage
-
-Preferred way to start monitor as a service is via systemd as the other parts of ReCodEx solution.
-
-- Running monitor is fairly simple:
-```
-# systemctl start recodex-monitor.service
-```
-- Current state can be obtained by
-```
-# systemctl status recodex-monitor.service
-```
-You should see green **Active (running)**.
-- Setting up monitor to be started on system startup:
-```
-# systemctl enable recodex-monitor.service
-```
-
-Alternatively monitor can be started directly from command line. 
-Note that this command will not start monitor as a daemon.
-```
-$ recodex-monitor -c /etc/recodex/monitor/config.yml
 ```
 

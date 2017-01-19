@@ -88,14 +88,6 @@ both our internal login service and CAS.
 An advantage of this approach is being able control the authentication process
 completely instead of just receiving session data through a global variable.
 
-## Installation
-
-The web API requires a PHP runtime version at least 7. Which one depends on actual configuration, there is a choice between _mod_php_ inside Apache, _php-fpm_ with Apache or Nginx proxy or running it as standalone uWSGI script. It is common that there are some PHP extensions, that have to be installed on the system. Namely ZeroMQ binding (`php-zmq` package or similar), MySQL module (`php-mysqlnd` package) and ldap extension module for CAS authentication (`php-ldap` package). Make sure that the extensions are loaded in your `php.ini` file (`/etc/php.ini` or files in `/etc/php.d/`).
-
-The API depends on some other projects and libraries. For managing them [Composer](https://getcomposer.org/) is used. It can be installed from system repositories or downloaded from the website, where detailed instructions are as well. Composer reads `composer.json` file in the project root and installs dependencies to the `vendor/` subdirectory. To do that, run:
-```
-$ composer install
-```
 
 ## Configuration and usage
 
@@ -222,37 +214,4 @@ doctrine:
   host: localhost
   dbname: "recodex-api"
 ```
-
-### Database preparation
-
-When the API is installed and configured (_doctrine_ section is sufficient here) the database schema can be generated. There is a prepared command to do that from command line:
-
-```
-$ php www/index.php orm:schema-tool:update --force
-```
-
-With API comes some initial values, for example default user roles with proper permissions. To fill your database with these values there is another command line command:
-
-```
-$ php www/index.php db:fill
-```
-
-Check the outputs of both commands for errors. If there are any, try to clean temporary API cache in `temp/cache/` directory and repeat the action.
-
-
-### Webserver configuration
-
-The simplest way to get started is to start the built-in PHP server in the root directory of your project:
-
-```
-$ php -S localhost:4000 -t www
-```
-
-Then visit `http://localhost:4000` in your browser to see the welcome page of API project.
-
-For Apache or Nginx, setup a virtual host to point to the `www/` directory of the project and you should be ready to go. It is **critical** that whole `app/`, `log/` and `temp/` directories are not accessible directly via a web browser (see [security warning](https://nette.org/security-warning)). Also it is **highly recommended** to set up a HTTPS certificate for public access to the API.
-
-### Troubleshooting
-
-In case of any issues first remove the Nette cache directory `temp/cache/` and try again. This solves most of the errors. If it does not help, examine API logs from `log/` directory of the API source or logs of your webserver.
 
