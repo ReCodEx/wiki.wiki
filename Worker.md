@@ -82,92 +82,6 @@ Isolate is executed in separate Linux process created by `fork` and `exec` syste
 Sandbox in general has to be command line application taking parameters with arguments, standard input or file. Outputs should be written to file or standard output. There are no other requirements, worker design is very versatile and can be adapted to different needs.
 
 
-## Installation
-
-### Dependencies
-
-Worker specific requirements are written in this section. It covers only basic requirements, additional runtimes or tools may be needed depending on type of use. The package names are for CentOS if not specified otherwise. 
-
-- ZeroMQ in version at least 4.0, packages `zeromq` and `zeromq-devel` (`libzmq3-dev` on Debian)
-- YAML-CPP library, `yaml-cpp` and `yaml-cpp-devel` (`libyaml-cpp0.5v5` and `libyaml-cpp-dev` on Debian)
-- libcurl library `libcurl-devel` (`libcurl4-gnutls-dev` on Debian)
-- libarchive library as optional dependency. Installing will speed up build process, otherwise libarchive is built from source during installation. Package name is `libarchive` and `libarchive-devel` (`libarchive-dev` on Debian)
-
-**Install Isolate from source**
-
-First, we need to compile sandbox Isolate from source and install it. Current worker is tested against version 1.3, so this version needs to be checked out. Assume that we keep source code in `/opt/src` dir. For building man page you need to have package `asciidoc` installed.
-```
-$ cd /opt/src
-$ git clone https://github.com/ioi/isolate.git
-$ cd isolate
-$ git checkout v1.3
-$ make
-# make install && make install-doc
-```
-For proper work Isolate depends on several advanced features of the Linux kernel. Make sure that your kernel is compiled with `CONFIG_PID_NS`, `CONFIG_IPC_NS`, `CONFIG_NET_NS`, `CONFIG_CPUSETS`, `CONFIG_CGROUP_CPUACCT`, `CONFIG_MEMCG`. If your machine has swap enabled, also check `CONFIG_MEMCG_SWAP`. With which flags was your kernel compiled with can be found in `/boot` directory, file `config-` and version of your kernel. Red Hat based distributions should have these enabled by default, for Debian you you may want to add the parameters `cgroup_enable=memory swapaccount=1` to the kernel command-line, which can be set by adding value `GRUB_CMDLINE_LINUX_DEFAULT` to `/etc/default/grub` file.
-
-For better reproducibility of results, some kernel parameters can be tweaked:
-
-- Disable address space randomization. Create file `/etc/sysctl.d/10-recodex.conf` with content `kernel.randomize_va_space=0`. Changes will take effect after restart or run `sysctl kernel.randomize_va_space=0` command.
-- Disable dynamic CPU frequency scaling. This requires setting the cpufreq scaling governor to _performance_.
-
-### Clone worker source code repository
-```
-$ git clone https://github.com/ReCodEx/worker.git
-$ git submodule update --init
-```
-
-### Install worker on Linux
-It is supposed that your current working directory is that one with clonned worker source codes.
-
-- Prepare environment running `mkdir build && cd build`
-- Build sources by `cmake ..` following by `make`
-- Build binary package by `make package` (may require root permissions).
-Note that `rpm` and `deb` packages are build in the same time. You may need to have `rpmbuild` command (usually as `rpmbuild` or `rpm` package) or edit CPACK_GENERATOR variable in _CMakeLists.txt_ file in root of source code tree.
-- Install generated package through your package manager (`yum`, `dnf`, `dpkg`).
-
-The worker installation process is composed of following steps:
-
-- create config file `/etc/recodex/worker/config-1.yml`
-- create systemd unit file `/etc/systemd/system/recodex-worker@.service`
-- put main binary to `/usr/bin/recodex-worker`
-- put judges binaries to `/usr/bin/` directory
-- create system user and group `recodex` with `/sbin/nologin` shell (if not already existing)
-- create log directory `/var/log/recodex`
-- set ownership of config (`/etc/recodex`) and log (`/var/log/recodex`) directories to `recodex` user and group
-
-_Note:_ If you do not want to generate binary packages, you can just install the project with `make install` (as root). But installation through your distribution's package manager is preferred way to keep your system clean and manageable in long term horizon.
-
-### Install worker on Windows
-From beginning we are determined to support Windows operating system on which some of the workers may run (especially for projects in C# programming language). Support for Windows is quite hard and time consuming and there were several problems during the development. To ensure capability of compilation on Windows we set up CI for Windows named [Appveyor](http://www.appveyor.com/). However installation should be easy due to provided installation script.
-
-There are only two additional dependencies needed, **Windows 7 and higher** and **Visual Studio 2015+**. Provided simple installation batch script should do all the work on Windows machine. Officially only VS2015 and 32-bit compilation is supported, because of hardcoded compile options in installation script. If different VS or different platform is needed, the script should be changed to appropriate values, which is simple and straightforward.
-
-Mentioned script is placed in *install* directory alongside supportive scripts for UNIX systems and is named *win-build.cmd*. Provided script will do almost all the work connected with building and dependency resolving (using **NuGet** package manager and `msbuild` building system). Script should be run under 32-bit version of _Developer Command Prompt for VS2015_ and from *install* directory.
-
-Building and installing of worker is then quite simple, script has command line parameters which can be used to specify what will be done:
-
-- *-build* -- It is the default options if none specified. Builds worker and its tests, all is saved in *build* folder and subfolders.
-- *-clean* -- Cleanup of downloaded NuGet packages and built application/libraries.
-- *-test* -- Build worker and run tests on compiled test cases.
-- *-package* -- Generation of clickable installation using cpack and [NSIS](http://nsis.sourceforge.net/) (has to be installed on machine to get this to work).
-
-```
-install> win-build.cmd  # same as: win-build.cmd -build
-install> win-build.cmd -clean
-install> win-build.cmd -test
-install> win-build.cmd -package
-```
-
-All build binaries and cmake temporary files can be found in *build* folder, 
-classically there will be subfolder *Release* which will contain compiled 
-application with all needed dlls. Once if clickable installation binary is 
-created, it can be found in *build* folder under name 
-*recodex-worker-VERSION-win32.exe*. Sample screenshot can be found on following picture.
-
-![NSIS Installation](https://github.com/ReCodEx/wiki/blob/master/images/nsis_installation.png)
-
-
 ## Configuration and usage
 
 Following text describes how to set up and run **worker** program. It is supposed to have required binaries installed. Also, using systemd is recommended for best user experience, but it is not required. Almost all modern Linux distributions are using systemd nowadays.
@@ -247,44 +161,6 @@ limits:
           mode: RW,NOEXEC
 ```
 
-### Running the worker
-
-A systemd unit file is distributed with the worker to simplify its launch. It 
-integrates worker nicely into your Linux system and allows you to run it 
-automatically on system startup. It is possible to have more than one worker on 
-every server, so the provided unit file is templated. Each instance of the 
-worker unit has a unique string identifier, which is used for managing that 
-instance through systemd. By default, only one worker instance is ready to use 
-after installation and its ID is "1".
-
-- Starting worker with id "1" can be done this way:
-```
-# systemctl start recodex-worker@1.service
-```
-Check with
-```
-# systemctl status recodex-worker@1.service
-```
-if the worker is running. You should see "active (running)" message.
-
-- Worker can be stopped or restarted accordigly using `systemctl stop` and `systemctl restart` commands.
-- If you want to run worker after system startup, run:
-```
-# systemctl enable recodex-worker@1.service
-```
-For further information about using systemd please refer to systemd documentation.
-
-### Adding new worker
-
-To add a new worker you need to do a few steps:
-
-- Make up an unique string ID.
-- Copy default configuration file `/etc/recodex/worker/config-1.yml` to the same directory and name it `config-<your_unique_ID>.yml`
-- Edit that config file to fit your needs. Note that you must at least change _worker-id_ and _logger file_ values to be unique.
-- Run new instance using
-```
-# systemctl start recodex-worker@<your_unique_ID>.service
-```
 
 
 ## Sandboxes
@@ -335,38 +211,6 @@ There is a bit of catch with cleaner service, to work properly, server filesyste
 
 Another possibility seems to be to update last modified timestamp when accessing the file. This timestamp is used in most major filesystems, so there are less issues with compatibility than last access timestamp. The modified timestamp then must be updated by workers at each access, for example using `touch` command or similar. Final decision on better of these ways will be made after practical experience of running production system.
 
-### Installation
-
-To install and use the cleaner, it is necessary to have Python3 with package manager `pip` installed.
-
-- Dependencies of cleaner has to be installed:
-```
-$ pip install -r requirements.txt
-```
-- RPM distributions can make and install binary package. This can be done like this:
-```
-$ python setup.py bdist_rpm --post-install ./cleaner/install/postinst
-# yum install ./dist/recodex-cleaner-<version>-1.noarch.rpm
-```
-- Other Linux distributions can install cleaner straight
-```
-$ python setup.py install --install-scripts /usr/bin
-# ./cleaner/install/postinst
-```
-- For Windows installation do following:
-	- start `cmd` with administrator permissions
-	- run installation with
-	```
-	> python setup.py install --install-scripts \
-	  "C:\Program Files\ReCodEx\cleaner"
-	```
-	where path specified with `--install-scripts` can be changed
-	- copy configuration file alongside with installed executable using
-	```
-	> copy install\config.yml \
-	  "C:\Program Files\ReCodEx\cleaner\config.yml"
-	```
-
 ### Configuration and usage
 
 #### Configuration items
@@ -377,27 +221,5 @@ $ python setup.py install --install-scripts /usr/bin
 ```{.yml}
 cache-dir: "/tmp"
 file-age: "3600"  # in seconds
-```
-
-#### Usage
-As stated before cleaner should be cronned, on linux systems this can be done by built in `cron` service or if there is `systemd` present cleaner itself provides `*.timer` file which can be used for cronning from `systemd`. On Windows systems internal scheduler should be used.
-
-- Running cleaner from command line is fairly simple:
-```
-$ recodex-cleaner -c /etc/recodex/cleaner
-```
-- Enable cleaner service using systemd:
-```
-$ systemctl start recodex-cleaner.timer
-```
-- Add cleaner to linux cron service using following configuration line: 
-```
-0 0 * * * /usr/bin/recodex-cleaner -c /etc/recodex/cleaner/config.yml
-```
-- Add cleaner to Windows cheduler service with following command:
-```
-> schtasks /create /sc daily /tn "ReCodEx Cleaner" /tr \
-  "\"C:\Program Files\ReCodEx\cleaner\recodex-cleaner.exe\" \
-  -c \"C:\Program Files\ReCodEx\cleaner\config.yml\""
 ```
 
