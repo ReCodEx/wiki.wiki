@@ -153,20 +153,3 @@ $ npm run exportStrings
 ```
 This will create *JSON* files with the exported strings for the *'en'* and *'cs'* locale. If you want to export strings for more languages, you must edit the `/manageTranslations.js` script. The exported strings are placed in the `/src/locales` directory.
 
-
-## Configurable items
-
-Description of configurable options. Bold are required values, optional ones are in italics.
-
-- **NODE_ENV** -- mode of the server
-- **API_BASE** -- base address of API server, including port and API version
-- **PORT** -- port where the app is listening
-- _WEBPACK_DEV_SERVER_PORT_ -- port for webpack dev server when running in development mode. Default one is 8081, this option might be useful when this port is necessary for some other service.
-
-#### Example configuration file
-```
-NODE_ENV=production
-API_BASE=https://recodex.projekty.ms.mff.cuni.cz:4000/v1
-PORT=8080
-```
-
