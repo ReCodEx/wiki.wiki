@@ -436,7 +436,7 @@ in italics.
 
 ### Example configuration file
 
-```{.yml}
+```{.ini}
 NODE_ENV=production
 API_BASE=https://recodex.projekty.ms.mff.cuni.cz:4000/v1
 PORT=8080
