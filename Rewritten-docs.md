@@ -1647,33 +1647,75 @@ modern web applications.
 
 #### Used technologies
 
-We examined several frameworks which are commonly used to speed up the development of a web application. There are several open source options available with a large number of tools, tutorials, and libraries. From the many options there are two main frameworks worth considering:
+We examined several frameworks which are commonly used to speed up the
+development of a web application. There are several open source options
+available with a large number of tools, tutorials, and libraries. From the many
+options there are two main frameworks worth considering:
 
-- **Angular 2** - it is a new framework which was developed by Google. This framework is very complex and provides the developer with many tools which make creating a website very straigtforward. The code can be written in pure JavaScript (ES5) or using the TypeScript language which is then transpiled into JavaScript. Creating a web application in Angular 2 is based on creating and composing components. The previous version of Angular is not compatible with this new version.
-
-- **React and Redux** - [React](https://facebook.github.io/react) is a fast library for rendering of the user interface developed by Facebook. It is based on components composition as well. A React application is usually written in EcmaScript 6 and the JSX syntax for defining the component tree. This code is usually transpiled to JavaScript (ES5) using some kind of a transpiler like Babel. [Redux](http://redux.js.org/) is a library for managing the state of the application and it implements a modification of the so-called Flux architecture introduced by Facebook. React and Redux are being used for a longer time than Angular 2 and both are still actively developed. There are many open-source components and addons available for both React and Redux.
+- **Angular 2** - it is a new framework which was developed by Google. This
+  framework is very complex and provides the developer with many tools which
+  make creating a website very straigtforward. The code can be written in pure
+  JavaScript (ES5) or using the TypeScript language which is then transpiled
+  into JavaScript. Creating a web application in Angular 2 is based on creating
+  and composing components. The previous version of Angular is not compatible
+  with this new version.
+- **React and Redux** - [React](https://facebook.github.io/react) is a fast
+  library for rendering of the user interface developed by Facebook. It is based
+  on components composition as well. A React application is usually written in
+  EcmaScript 6 and the JSX syntax for defining the component tree. This code is
+  usually transpiled to JavaScript (ES5) using some kind of a transpiler like
+  Babel. [Redux](http://redux.js.org/) is a library for managing the state of
+  the application and it implements a modification of the so-called Flux
+  architecture introduced by Facebook. React and Redux are being used for a
+  longer time than Angular 2 and both are still actively developed. There are
+  many open-source components and addons available for both React and Redux.
 
 We decided to use React and Redux over Angular 2 for several reasons:
 
-- there is a large community arround these libraries and there is a large number of tutorials, libraries, and other resources available online
-- many of the web frontend developers are familiar with React and Redux and contributing to the project should be easy for them
-- Angular 2 was still not finished at the time we started developing the web application
-- we had previous experience with React and Redux and Angular 2 did not bring any significant improvements and features over React so it would not be worth learning the paradigms of a new framework
+- there is a large community arround these libraries and there is a large number
+  of tutorials, libraries, and other resources available online
+- many of the web frontend developers are familiar with React and Redux and
+  contributing to the project should be easy for them
+- Angular 2 was still not finished at the time we started developing the web
+  application
+- we had previous experience with React and Redux and Angular 2 did not bring
+  any significant improvements and features over React so it would not be worth
+  learning the paradigms of a new framework
 
 #### User interface design
 
-There is no artist on the team so we had to come up with an idea how to create a visually appealing application with this handicap. User interfaces created by programmers are notoriously ugly and unintuitive. Luckily we found the [AdminLTE](https://almsaeedstudio.com/) theme by Abdullah Almsaeed which is built on top of the [Bootstrap framework](http://getbootstrap.com/) by Twitter.
+There is no artist on the team so we had to come up with an idea how to create a
+visually appealing application with this handicap. User interfaces created by
+programmers are notoriously ugly and unintuitive. Luckily we found the
+[AdminLTE](https://almsaeedstudio.com/) theme by Abdullah Almsaeed which is
+built on top of the [Bootstrap framework](http://getbootstrap.com/) by Twitter.
 
-This is a great combination because there is an open-source implementation of the Bootstrap components for React and with the stylesheets from AdminLTE the application looks good and is distingushable form the many websites using the Bootstrap framework with very little work.
+This is a great combination because there is an open-source implementation of
+the Bootstrap components for React and with the stylesheets from AdminLTE the
+application looks good and is distingushable form the many websites using the
+Bootstrap framework with very little work.
 
 #### WebApp architecture
 
-The whole project is written using the next generation of JavaScript referred to as *ECMAScript 6* (also known as *ES6*, *ES.next*, or *Harmony*). Since not all of the features introduced in this standard are implemented in today's modern web browsers (like classes and the spread operator) and hardly any are implemented in the older versions of the web browsers which are currently still in use, the source code is transpiled into the older standard *ES5* using [Babel.js](https://babeljs.io/) transpiler and bundled into a single script file using the [webpack](https://webpack.github.io/) moudle bundler. The need for a transpiler also arises from the usage of the *JSX* syntax for declaring React components. To read more about these these tools and their usage please refer to the [installation documentation](#Installation). The whole bundling process takes place at deployment and is not repeated afterwards when running in production.
+The whole project is written using the next generation of JavaScript referred to
+as *ECMAScript 6* (also known as *ES6*, *ES.next*, or *Harmony*). Since not all
+of the features introduced in this standard are implemented in today's modern
+web browsers (like classes and the spread operator) and hardly any are
+implemented in the older versions of the web browsers which are currently still
+in use, the source code is transpiled into the older standard *ES5* using
+[Babel.js](https://babeljs.io/) transpiler and bundled into a single script file
+using the [webpack](https://webpack.github.io/) moudle bundler. The need for a
+transpiler also arises from the usage of the *JSX* syntax for declaring React
+components. To read more about these these tools and their usage please refer to
+the [installation documentation](#Installation). The whole bundling process
+takes place at deployment and is not repeated afterwards when running in
+production.
 
 ##### State management
 
 @todo: Describe how Redux works
 @todo: Describe where which part of the state is persisted (logged in user) and how
+
 
 # User documentation
 
@@ -2544,6 +2586,134 @@ Whole backend is not just one service/component, it is quite complex system on i
 
 @todo: describe the inner parts of the Backend (and refer to the Wiki
 for the technical description of the components)
+
+### Tasks
+
+Task is an atomic piece of work executed by worker. There are two basic types of
+tasks:
+
+- **Execute external process** (optionally inside Isolate). External processes
+  are meant for compilation, testing, or execution of external judges. Linux
+  default is mandatory usage of isolate sandbox, this option is present because
+  of Windows, where is currently no sandbox available.
+- **Perform internal operation**. Internal operations comprise commands, which
+  are typically related to file/directory maintenance and other evaluation
+  management stuff. Few important examples:
+	- Create/delete/move/rename file/directory
+	- (un)zip/tar/gzip/bzip file(s)
+	- fetch a file from the file repository (either from worker cache or
+	  download it by HTTP GET).
+
+Even though the internal operations may be handled by external executables
+(`mv`, `tar`, `pkzip`, `wget`, ...), it might be better to keep them inside the
+worker as it would simplify these operations and their portability among
+platforms. Furthermore, it is quite easy to implement them using common
+libraries (e.g., _zlib_, _curl_).
+
+A task may be marked as essential; in such case, failure will immediately cause
+termination of the whole job. Nice example usage is task with program
+compilation. Without success it is obvious, that the job is broken and every
+test will fail.
+
+#### Internal tasks
+
+- **Archivate task** can be used for pack and compress a directory. Calling
+  command is `archivate`. Requires two arguments:
+	- path and name of the directory to be archived
+	- path and name of the target archive. Only `.zip` format is supported.
+- **Extract task** is opposite to archivate task. It can extract different types
+  of archives. Supported formats are the same as supports `libarchive` library
+  (see [libarchive wiki](https://github.com/libarchive/libarchive/wiki)), mainly
+  `zip`, `tar`, `tar.gz`, `tar.bz2` and `7zip`. Please note, that system
+  administrator may not install all packages needed, so some formats may not
+  work. Please, consult your system administrator for more information. Archives
+  could contain only regular files or directories (ie. no symlinks, block and
+  character devices sockets or pipes allowed). Calling command is `extract` and
+  requires two arguments:
+	- path and name of the archive to extract
+	- directory, where the archive will be extracted
+- **Fetch task** will give you a file. It can be downloaded from remote file
+   server or just copied from local cache if available. Calling comand is
+   `fetch` with two arguments:
+	- name of the requested file without path (file sources are set up in worker
+	  configuratin file)
+	- path and name on the destination. Providing a different destination name
+	  can be used for easy rename.
+- **Copy task** can copy files and directories. Detailed info can be found on
+   reference page of
+   [boost::filesystem::copy](http://www.boost.org/doc/libs/1_60_0/libs/filesystem/doc/reference.html#copy).
+   Calling command is `cp` and require two arguments:
+	- path and name of source target
+	- path and name of destination targer
+- **Make directory task** can create arbitrary number of directories. Calling
+   command is `mkdir` and requires at least one argument. For each provided
+   argument will be called
+   [boost::filesystem::create_directories](http://www.boost.org/doc/libs/1_60_0/libs/filesystem/doc/reference.html#create_directories)
+   command.
+- **Rename task** will rename files and directories. Detailed bahavior can be
+   found on reference page of
+   [boost::filesystem::rename](http://www.boost.org/doc/libs/1_60_0/libs/filesystem/doc/reference.html#rename).
+   Calling command is `rename` and require two arguments:
+	- path and name of source target
+	- path and name of destination target
+- **Remove task** is for deleting files and directories. Calling command is `rm`
+   and require at least one argument. For each provided one will be called
+   [boost::filesystem::remove_all](http://www.boost.org/doc/libs/1_60_0/libs/filesystem/doc/reference.html#remove_all)
+   command.
+
+
+#### External tasks
+
+External tasks are arbitrary executables, typically ran inside isolate (with
+given parameters) and the worker waits until they finish. The exit code
+determines, whether the task succeeded (0) or failed (anything else).
+
+- **stdin** -- can be configured to read from existing file or from `/dev/null`.
+- **stdout** and **stderr** -- can be individually redirected to a file or
+  discarded. If this output options are specified, than it is possible to upload
+  output files with results by copying them into result directory.
+- **limits** -- task has time and memory limits; if these limits are exceeded,
+  the task is failed.
+
+The task results (exit code, time, and memory consumption, etc.) are saved into
+result yaml file and sent back to frontend application to address which was
+specified on input.
+
+
+#### Judges
+
+Judges are treated as normal external commands, so there is no special task type
+for them. Binaries are installed alongside with worker executable in standard
+directories (on both Linux and Windows systems).
+
+Judges should be used for comparision of outputted files from execution tasks
+and sample outputs fetched from fileserver. Results of this comparision should
+be at least information if files are same or not. Extension for this is
+percentual results based on correctness of given files. All of the judges
+results have to be printed to standard output.
+
+All packed judges are adopted from old Codex with only very small modifications.
+ReCodEx judges base directory is in `${JUDGES_DIR}` variable, which can be used
+in job config file.
+
+##### Judges interface
+
+For future extensibility is critical that judges have some shared interface of
+calling and return values.
+
+- Parameters: There are two mandatory positional parameters which has to be
+  files for comparision
+- Results:
+    - _comparison OK_
+        - exitcode: 0
+        - stdout: there is one line with double value which should be set to 1.0
+    - _comparison BAD_
+        - exitcode: 1
+		- stdout: there is one line with double value which should be percentage
+		  of correctness of quality of two given files
+	- _error during execution_
+		- exitcode: 2
+		- stderr: there should be description of error
 
 ### Broker
 
