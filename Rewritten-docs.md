@@ -2710,7 +2710,7 @@ will block unencrypted connection and will not show the progress to the users.
 
 ### Message flow
 
-![Message flow inside montior](https://raw.githubusercontent.com/ReCodEx/wiki/master/images/Monitor_arch.png)
+![Message flow inside monitor](https://raw.githubusercontent.com/ReCodEx/wiki/master/images/Monitor_arch.png)
 
 Monitor runs in 2 threads. _Thread 1_ is the main thread, which initializes all
 components (logger for example), starts the other thread and runs the ZeroMQ
