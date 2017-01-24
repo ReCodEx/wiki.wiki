@@ -2629,7 +2629,40 @@ used.
 
 ## Fileserver
 
-@todo: stores particular data from frontend and backend, hashing, HTTP API
+Fileserver component provides shared storage between frontend and backend. It is
+writtend in Python 3 using Flask web framework. Fileserver stores files in
+configurable filesystem directory, provides file deduplication and HTTP access.
+To keep the stored data safe, fileserver is not visible from public internet.
+
+### File deduplication
+
+File deduplication is designed as storing files under the hashes of their
+content. This procedure is done completely inside fileserver. Plain files are
+uploaded into fileserver, hashed, saved and the new filename returned back to
+the uploader.
+
+SHA1 is used as hashing function, because it is fast to compute and provides
+better collision safety than MD5 hashing function. Files with the same hash are
+treated as the same, no additional checks for collisions are performed. However,
+it is really unlikely to find one.
+
+### Storage structure
+
+Fileserver stores its data in following structure:
+
+- `./submissions/<id>/` -- folder that contains files submitted by users 
+  (student's solutions to assignments). `<id>` is an identifier received from 
+  the REST API.
+- `./submission_archives/<id>.zip` -- ZIP archives of all submissions. These are 
+  created automatically when a submission is uploaded. `<id>` is an identifier 
+  of the corresponding submission.
+- `./tasks/<subkey>/<key>` -- supplementary task files (e.g. test inputs and
+  outputs). `<key>` is a hash of the file content (`sha1` is used) and
+  `<subkey>` is its first letter (this is an attempt to prevent creating a flat
+  directory structure).
+- `./results/<id>.zip` -- ZIP archive of results for submission with `<id>`
+  identifier.
+
 
 ## Worker
 
