@@ -1921,7 +1921,7 @@ sign. In the second column there is a list of assigned exercises with its
 deadlines. If you want to quickly get to the groups page you might want to use
 provided "Show group's detail" button.
 
-### Join Group and Start Solving Assignments
+### Join Group
 
 To be able to submit solutions you have to be a member of the right group. Each
 instance has its own group hierarchy, so you can choose only those within your
@@ -1945,6 +1945,8 @@ is the "Student's dashboard" section. This section contains the list of assignme
 the list of fellow students. If the supervisors of the group allowed students to see the
 statistic of their fellow students then there will also be the number of
 points each of the students has gained so far.
+
+### Start Solving Assignments
 
 In the "Assignments" box on the group detail page there is a list of assigned
 exercises which students are supposed to solve. The assignments are displayed
@@ -1975,6 +1977,8 @@ During the execution ReCodEx backend might send evaluation progress state to
 your browser which will be displayed in another dialog window. When the whole
 execution is finished then a "See the results" button will appear and you can
 look at the results of your solution.
+
+### View Results of Submission
 
 On the results detail page there are a lot of information. Apart from assignment
 description, which is not connected to your results, there is also the solution
