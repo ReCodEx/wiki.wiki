@@ -2747,7 +2747,7 @@ separate directory structure which is removed after finishing the job.
 
 The files are stored in local filesystem of the worker computer in a
 configurable location. The job is not restricted to use only specified
-directories (tasks can do whatever is allowed on the target system), but it is
+directories (tasks can do anything that is allowed by the system), but it is
 advised not to write outside them. In addition, sandboxed tasks are usually
 restricted to use only a specific (evaluation) directory.
 
