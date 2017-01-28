@@ -3186,7 +3186,7 @@ object and the action object and it creates a new state. This process is very ea
 reason about and is also very easy to test using unit tests. Please read the
 [redux documentation](http://redux.js.org/) for detailed information about the library.
 
-![Redux state handling schema](https://camo.githubusercontent.com/af8803571294fe373a54d039be8f9709f15a2ad4/687474703a2f2f6d616b6569746f70656e2e636f6d2f7374617469632f696d616765732f72656475785f666c6f7763686172742e706e67)
+![Redux state handling schema](https://github.com/ReCodEx/wiki/raw/master/images/redux.png)
 
 ##### Redux Middleware
 
