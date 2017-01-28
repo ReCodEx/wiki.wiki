@@ -5,7 +5,6 @@
 * [[Home]]
 
 ## Separated pages
-* [[FAQ]]
 * [[Logo]]
 * [[Database schema]]
 
