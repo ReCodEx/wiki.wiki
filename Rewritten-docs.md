@@ -1010,9 +1010,70 @@ existing parsers for most of the programming languages and it is easy enough to
 learn and understand. Another choice which make sense is JSON but at the end
 YAML seemed to be better.
 
+Job configuration as it was implemented and designed is described in 'Job
+configuration' appendix where list of all task types is present alongside with
+whole configuration structure and much more.
+
+#### Task Types
+
+From the low-level point of view there are only two types of tasks in the job.
+First ones are doing some internal operation which should work on all platforms
+or operating systems same way. Second type of tasks are external ones which are
+executing external binary.
+
+Internal tasks should handle at least these operations:
+
+- *fetch* -- fetch single file from fileserver
+- *copy* -- copy file between directories
+- *remove* -- remove single file or folder
+- *extract* -- extract files from downloaded archive
+
+These internal operations are essential but many more can be eventually
+implemented.
+
+External tasks executing external binary should be optionally runnable in
+sandbox. But for security sake there is no reason to execute them outside of
+sandbox. So all external tasks are executed within sandbox which should be
+general and configurable. Configuration options for sandboxes will be called
+limits and there can be specified for example time or memory limits.
+
 #### Configuration File Content
 
-@todo: discuss what should be in configuration: limits, dependencies, priorities... whatever
+Content of configuration file can be divided in two parts, first concerns about
+job in general and its metadata, second one relates to tasks and their
+specification.
+
+There is not much to express in general job metadata. There can be
+identification of job and some general options, like enable/disable logging. But
+really necessary item is address of fileserver from where supplementary files
+should be downloaded. This option is crucial because there can be more
+fileservers and worker have no other way how to figure out where the files might
+be.
+
+More interesting situation is about metadata of tasks. From the initial analysis
+of evaluation unit and its structure there can be derived at least these
+generally needed items:
+
+- *task identification* -- identificator used at least for specifying
+  dependencies
+- *type* -- as described before, one of: 'initiation', 'execution', 'evaluation'
+  or 'inner'
+- *priority* -- priority can additionally control execution flow in task graph
+- *dependencies* -- necessary item for constructing hierarchy of tasks into DAG
+- *execution command* -- command which should be executed withing this tasks
+  with possible parameters parameters
+
+Previous list of items is applicable both for internal and external tasks.
+Internal tasks do not need any more items but external do. Additional items are
+exclusively related to sandboxing and limitation:
+
+- *sandbox name* -- there should be possibility to have multiple sandboxes, so
+  identification of the right one is needed
+- *limits* -- hardware and software resources limitations
+    - *time limit* -- limits time of execution
+    - *memory limit* -- maximum memory which can be consumed by external program
+    - *I/O operations* -- limitation concerning disk operations
+    - *restrict filesystem* -- restrict or enable access to directories
 
 #### Supplementary Files
 
@@ -1442,8 +1503,9 @@ also not a problem, file is firstly downloaded to working folder and after that
 copied to cache.
 
 And even if something else unexpectedly fails and because of that fetch task
-will fail during execution, even that should be fine as mentioned previsously.
-This should be the last salvation in case everything else goes wrong.
+will fail during execution, even that should be fine as mentioned previously.
+Reassigning of job should be the last salvation in case everything else goes
+wrong.
 
 ### Monitor
 
@@ -2931,7 +2993,7 @@ and then ends. This means that the cleaner has to be run repeatedly, for example
 using cron, systemd timer or Windows task scheduler. For proper function of the
 cleaner a suitable cronning interval has to be used. It is recommended to use
 24 hour interval which is sufficient enough for intended usage. The value is set
-in hte configuration file of the cleaner.
+in the configuration file of the cleaner.
 
 ## REST API
 
