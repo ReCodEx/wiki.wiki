@@ -28,7 +28,7 @@ List of usable variables in a job configuration:
 - **JOB_ID** -- identification of this job
 - **SOURCE_DIR** -- directory where source codes of the job are stored
 - **EVAL_DIR** -- evaluation directory which should point inside the sandbox.
-  Note, that some existing directory must be bound inside sanbox under
+  Note, that some existing directory must be bound inside sandbox under
   **EVAL_DIR** name using _bound-directories_ directive inside limits section.
 - **RESULT_DIR** -- results from the job can be copied here, but only with
   internal copy task
@@ -82,10 +82,10 @@ test will fail anyway.
 	- path and name of the archive to extract
 	- directory, where the archive will be extracted
 - **Fetch task** will get a file. It can be downloaded from remote fileserver or
-   just copied from local cache if available. Calling comand is `fetch` with two
-   arguments:
+   just copied from local cache if available. Calling command is `fetch` with
+   two arguments:
 	- name of the requested file without path (file sources are set up in worker
-	  configuratin file)
+	  configuration file)
 	- path and name on the destination. Providing a different destination name
 	  can be used for easy rename.
 - **Copy task** can copy files and directories. Detailed info can be found on
@@ -93,7 +93,7 @@ test will fail anyway.
   [boost::filesystem::copy](http://www.boost.org/doc/libs/1_60_0/libs/filesystem/doc/reference.html#copy).
   Calling command is `cp` and require two arguments:
 	- path and name of source target
-	- path and name of destination targer
+	- path and name of destination target
 - **Make directory task** can create arbitrary number of directories. Calling
   command is `mkdir` and requires at least one argument. For each provided
   argument will be called
@@ -160,8 +160,8 @@ in the job config file.
 	```
 	Usage: recodex-judge-filter [inputFile [outputFile]]
 	```
-	- if `outputFile` is ommited, std. output is used instead.
-	- if both files are ommited, application uses std. input and output.
+	- if `outputFile` is omitted, std. output is used instead.
+	- if both files are omitted, application uses std. input and output.
 
 - **recodex-judge-shuffle** is for judging results with semantics of a set,
   where ordering is not important. Two files are compared with no regards for
@@ -170,8 +170,8 @@ in the job config file.
 	Usage: recodex-judge-shuffle [-[n][i][r]] <file1> <file2>
 	```
 	- `-n` ignore newlines (newline is considered only a whitespace)
-	- `-i` ignore items order on the row (tokens on each row may be permutated)
-	- `-r` ignore order of rows (rows may be permutated); this option has no
+	- `-i` ignore items order on the row (tokens on each row may be permuted)
+	- `-r` ignore order of rows (rows may be permuted); this option has no
 	  effect when `-n` is used
 
 ## Configuration items
@@ -200,7 +200,7 @@ in the job config file.
 	- _type_ -- type of the task, can be omitted, default value is _inner_ --
 	  possible values are: _inner_, _initiation_, _execution_, _evaluation_.
 	  Each logical test must contain 0 or more _initiation_ tasks, at least one
-	  task of type _execution_ (time and memory limits exceeded are presentet to
+	  task of type _execution_ (time and memory limits exceeded are presented to
 	  user) and exactly one of type _evaluation_ (typicaly judge). _Inner_ task
 	  type is mainly for internal tasks, but can be used for external tasks,
 	  which are not part of any test.
@@ -208,11 +208,11 @@ in the job config file.
 	  defined task is automatically external
 		- **name** -- name of used sandbox
 		- _stdin_ -- file to which standard input will be redirected, can be
-		  omitted; job variables can be used, usualy `${EVAL_DIR}`
+		  omitted; job variables can be used, usually `${EVAL_DIR}`
 		- _stdout_ -- file to which standard output will be redirected, can be
-		  omitted; job variables can be used, usualy `${EVAL_DIR}`
+		  omitted; job variables can be used, usually `${EVAL_DIR}`
 		- _stderr_ -- file to which error output will be redirected, can be
-		  omitted; job variables can be used, usualy `${EVAL_DIR}`
+		  omitted; job variables can be used, usually `${EVAL_DIR}`
 		- _limits_ -- list of limits which can be passed to sandbox, can be
 		  omitted, in that case defaults will be used
 			- **hw-group-id** -- determines specific limits for specific
@@ -236,7 +236,7 @@ in the job config file.
 			  configuration. Contains 3 suboptions: **src** -- source pointing
 			  to actual system directory (absolute path), **dst** -- destination
 			  inside sandbox which can have its own filesystem binding (absolute
-			  path inside sanboxed directory structure) and **mode** --
+			  path inside sandboxed directory structure) and **mode** --
 			  determines connection mode of specified directory, one of values:
 			  RW (allow read-write access), NOEXEC (disallow execution of
 			  binaries), FS (mount device-less filesystem like `/proc`), MAYBE

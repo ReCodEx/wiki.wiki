@@ -16,8 +16,8 @@ of the particular worker instance.
 ### Configuration items
 
 - **worker-id** -- unique identification of worker at one server. This id is
-  used by _isolate_ sanbox on linux systems, so make sure to meet isolate's
-  requirements (default is number from 1 to 999).
+  used by _isolate_ sandbox on linux systems, so make sure to meet requirements
+  of the isolate (default is number from 1 to 999).
 - _worker-description_ -- human readable description of this worker
 - **broker-uri** -- URI of the broker (hostname, IP address, including port,
   ...)
@@ -26,7 +26,7 @@ of the particular worker instance.
 - _max-broker-liveness_ -- specifies how many pings in a row can broker miss
   without making the worker dead.
 - _headers_ -- map of headers specifies worker's capabilities
-	- _env_ -- list of enviromental variables which are sent to broker in init
+	- _env_ -- list of environmental variables which are sent to broker in init
 	  command
 	- _threads_ -- information about available threads for this worker
 - **hwgroup** -- hardware group of this worker. Hardware group must specify
@@ -211,11 +211,11 @@ It is in YAML format as all of the other configurations.
 Description of configurable items, bold ones are required, italics ones are
 optional.
 
-- _websocket_uri_ -- URI where is the endpoint of websocket connection. Must be
+- _websocket_uri_ -- URI where is the endpoint of WebSocket connection. Must be
   visible to the clients (directly or through public proxy)
 	- string representation of IP address or a hostname
 	- port number
-- _zeromq_uri_ -- URI where is the endpoint of zeromq connection from broker.
+- _zeromq_uri_ -- URI where is the endpoint of ZeroMQ connection from broker.
   Could be hidden from public internet.
 	- string representation of IP address or a hostname
 	- port number
