@@ -7,7 +7,7 @@
 * [[Analysis]]
 * [[User Documentation]]
 * [[Implementation]]
-* [[Conclustion]]
+* [[Conclusion]]
 
 ### Appendices
 * [[Installation]]
