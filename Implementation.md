@@ -1187,8 +1187,8 @@ discarded.
 #### Commands from Broker to Monitor:
 
 - **progress** -- notification about progress with job evaluation. This
-  communication is only redirected as is from worker, more info can be found in
-  "Broker - Worker Communication" chapter above.
+  communication is usually redirected as is from worker, more info can be found
+  in "Broker - Worker Communication" chapter above.
 
 
 ### Broker - REST API Communication
