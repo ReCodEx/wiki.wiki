@@ -10,6 +10,7 @@
 - [[Installation]]
 - [[System Configuration]]
 - [[Job Configuration]]
+- [[Exercise Configuration]]
 - [[Database]]
 
 ### Separate Pages
