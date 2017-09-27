@@ -15,6 +15,7 @@
 
 ### Separate Pages
 
+- [[FAQ]]
 - [[Database Schema]]
 - [[Logo]]
 - [[RuntimeEnvironments]]
