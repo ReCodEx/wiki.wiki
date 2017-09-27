@@ -16,8 +16,10 @@
 * [[Database]]
 
 ## Separated pages
+* [[FAQ]]
 * [[Logo]]
 * [[Database schema]]
+* [[RuntimeEnvironments]]
 
 ## Documentation
 * [API documentation](http://recodex.github.io/api-doc)
