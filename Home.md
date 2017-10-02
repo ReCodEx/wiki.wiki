@@ -22,8 +22,9 @@
 * [[RuntimeEnvironments]]
 
 ## Documentation
-* [API documentation](http://recodex.github.io/api-doc)
-* Programmer documentation
+* [[User documentation]]
+* [API Documentation](http://recodex.github.io/api-doc)
+* Programmer Documentation
   * [Worker](http://recodex.github.io/worker/)
   * [Broker](http://recodex.github.io/broker/)
   * [Monitor](http://recodex.github.io/monitor/)
