@@ -1,1 +1,1 @@
-# FAQ
+**This page will hold the answers for Frequently Asked Questions.**
