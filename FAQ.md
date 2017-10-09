@@ -1,8 +1,6 @@
 **This page will hold the answers for Frequently Asked Questions.**
 
-## Broser Issues
-
-My browser get stuck, is not responding, ...
+## Browser Issues
 
 First, make sure you are using a modern web browser, preferably Mozilla Firefox or Google Chrome. Although our objective is to support all modern browsers, rapid development prevents us doing extensive testing across many platforms; hence, we stick with the mentioned two browsers now.
 
