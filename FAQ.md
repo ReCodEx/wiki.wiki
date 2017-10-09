@@ -10,7 +10,7 @@ Login mechanism of the system is prepared for this option. The only prerequisite
 
 ### I registered using CAS account but I want to use also local one
 
-This feature is currently not supported.
+This feature is currently not supported directly. If need be, we can create associated local credentials manually.
 
 ## As a supervisor I want to see more detailed logs of user submission
 
