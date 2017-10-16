@@ -20,6 +20,7 @@
 * [[Logo]]
 * [[Database schema]]
 * [[RuntimeEnvironments]]
+* [[Exit Code Mappings]]
 
 ## Documentation
 * [[User documentation]]
