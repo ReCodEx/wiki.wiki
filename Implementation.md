@@ -295,7 +295,8 @@ To allow passing these additional values an extended judge interface can be
 implemented:
 
 - Parameters: There are two mandatory positional parameters which have to be
-  files for comparison
+  files for comparison, first one is expected output, second one result from
+  tested program
 - Results:
     - _comparison OK_
 		- exitcode: 0
