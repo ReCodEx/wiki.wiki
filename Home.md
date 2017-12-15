@@ -16,11 +16,11 @@
 * [[RuntimeEnvironments]]
 * [[Exit Code Mappings]]
 
-## Contents
+## Older Parts of Documentation
+Some parts may need revision.
 * [[Home]]
 * [[Introduction]]
 * [[Analysis]]
-* [[User Documentation]]
 * [[Implementation]]
 * [[Conclusion]]
 
