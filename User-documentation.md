@@ -1,5 +1,7 @@
 # User Documentation
 
+* [[Exercise Creation|User Documentation Exercise Creation]]
+
 **This documentation is currently obsolete and in much need of revisions. Please stand by for updates...**
 
 **If you are a ReCodEx user and you wish to contribute, please, let us know...**
