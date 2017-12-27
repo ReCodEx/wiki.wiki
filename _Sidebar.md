@@ -16,6 +16,7 @@
 ### Separate Pages
 
 - [[FAQ]]
+- [[Changelog]]
 - [[Database Schema]]
 - [[Logo]]
 - [[RuntimeEnvironments]]
