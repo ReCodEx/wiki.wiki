@@ -12,6 +12,7 @@
 
 ## Separated pages
 * [[FAQ]]
+* [[Changelog]]
 * [[Logo]]
 * [[RuntimeEnvironments]]
 * [[Exit Code Mappings]]
