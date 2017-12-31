@@ -6,11 +6,11 @@
 
 | Component | Version |
 | --- | --- |
-| web-app | v1.4.2 |
-| api | v1.4.2 |
+| web-app | v1.4.3 |
+| api | v1.4.3 |
 | worker | v1.2.1 |
 | broker | v1.2.0 |
-| fileserver | v1.2.0 |
+| fileserver | v1.2.1 |
 | monitor | v1.0.0 |
 
 ## 19.12.2017
