@@ -3,6 +3,10 @@
 ## 29.12.2017
 
 * TODO
+### Fileserver
+
+- Removed dependency on Flask-Inject and Flask-Script
+- Updated Flask
 
 | Component | Version |
 | --- | --- |
