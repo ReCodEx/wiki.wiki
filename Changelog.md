@@ -17,7 +17,8 @@
 
 ## 19.12.2017
 
-* TODO
+* Proper synchronization of assignments which copies all needed items
+* Various UX impromevents
 
 | Component | Version |
 | --- | --- |
