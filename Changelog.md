@@ -1,12 +1,10 @@
 # Changelog
 
-## 29.12.2017
+## 2.1.2018
 
+* Added comment statistics to assignment solution list view
+* Pascal will now accept multiple files
 * TODO
-### Fileserver
-
-- Removed dependency on Flask-Inject and Flask-Script
-- Updated Flask
 
 | Component | Version |
 | --- | --- |
