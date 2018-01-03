@@ -14,12 +14,12 @@
 
 | Component | Version |
 | --- | --- |
-| web-app | v1.4.3 |
-| api | v1.4.3 |
-| worker | v1.2.1 |
-| broker | v1.2.0 |
-| fileserver | v1.2.1 |
-| monitor | v1.0.0 |
+| [web-app](https://github.com/ReCodEx/web-app/releases) | v1.4.3 |
+| [api](https://github.com/ReCodEx/api/releases) | v1.4.3 |
+| [worker](https://github.com/ReCodEx/worker/releases) | v1.2.1 |
+| [broker](https://github.com/ReCodEx/broker/releases) | v1.2.0 |
+| [fileserver](https://github.com/ReCodEx/fileserver/releases) | v1.2.1 |
+| [monitor](https://github.com/ReCodEx/monitor/releases) | v1.0.0 |
 
 ## 19.12.2017
 
