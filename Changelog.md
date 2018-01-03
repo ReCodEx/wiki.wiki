@@ -4,7 +4,7 @@
 
 * Added comment statistics to assignment solution list view
 * **Pascal** will now accept multiple files
-* dded new file/folder existance check after compilation of user solutions (Useful for instance for **FPC** which sometimes does not output proper binary file even if told to)
+* Added new file/folder existance check after compilation of user solutions (Useful for instance for **FPC** which sometimes does not output proper binary file even if told to)
 * New loading screen to make sure the javascript bundle is loaded
 * Allow proper caching of bundle and static content in browser, which should bring better performance
 * Fix issue with **CAS** login on Android and sometimes desktop Firefox
