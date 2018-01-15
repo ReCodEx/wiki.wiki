@@ -19,7 +19,7 @@ The system's login mechanism is prepared for this option. The only prerequisite 
 
 ### I registered using a CAS account but I also want to use a local one
 
-This feature is currently not supported directly. If need be, we can create the associated local credentials manually.
+User can create local account in the profile **Settings** page. In here if you are registered using external account and not local one, you should see **Create local account** button. After clicking on it local login _without_ password will be created. Next thing you have to set your password to newly created local login (Current password leave blank).
 
 ## As a supervisor I want to see more detailed logs of user submissions
 
