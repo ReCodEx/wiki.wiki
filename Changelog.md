@@ -14,7 +14,7 @@ This change log tracks the releases on our [pilot server](https://recodex.mff.cu
 * Several modifications in API and default pipelines, which are not apparent from webapp yet:
   - All compilation pipelines supports extra source files given by exercise author (so custom frameworks or boilerplates may be used in exercises)
   - Added cpu-time alongside wall-time in exercise limits and submission evaluation
-* Multiple bugs fixed and minor improvements implemented in the web application fronted
+* Multiple bugs fixed and minor improvements implemented in the web application frontend
 * Refactoring and consolidation of some parts of the frontend in preparation for the modifications of the API
 
 
