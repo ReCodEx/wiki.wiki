@@ -10,11 +10,14 @@ This change log tracks the releases on our [pilot server](https://recodex.mff.cu
 
 ## 16.1.2018
 
-* webapp - tbd
 * Several modifications in API and default pipelines, which are not apparent from webapp yet:
   - All compilation pipelines supports extra source files given by exercise author (so custom frameworks or boilerplates may be used in exercises)
   - Added cpu-time alongside wall-time in exercise limits and submission evaluation
   - Users registered externally are now able to create local account with appropriate endpoint
+
+* Multiple bugs fixed and minor improvements were implemented in the web application fronted.
+* Refactoring and consolidation of some parts of the frontend were done in preparation for the modifications of the API
+
 
 ## 3.1.2018
 
