@@ -1,4 +1,4 @@
-# Introduction
+# Introduction
 
 In general there are many different ways and opinions on how to teach people
 something new. However, most people agree that a hands-on experience is one of
