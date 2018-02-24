@@ -3,50 +3,6 @@
 This section describes configuration of ReCodEx components. Bold items in lists
 describing the values are mandatory, italic ones are optional.
 
-## Monitor
-
-Configuration file is located in directory `/etc/recodex/monitor/` by default.
-It is in YAML format as all of the other configurations.
-
-### Configuration items
-
-Description of configurable items, bold ones are required, italics ones are
-optional.
-
-- _websocket_uri_ -- URI where is the endpoint of WebSocket connection. Must be
-  visible to the clients (directly or through public proxy)
-	- string representation of IP address or a hostname
-	- port number
-- _zeromq_uri_ -- URI where is the endpoint of ZeroMQ connection from broker.
-  Could be hidden from public internet.
-	- string representation of IP address or a hostname
-	- port number
-- _logger_ -- settings of logging
-	- _file_ -- path with name of log file. Defaults to
-	  `/var/log/recodex/monitor.log`
-	- _level_ -- logging level, one of "debug", "info", "warning", "error" and
-	  "critical"
-	- _max-size_ -- maximum size of log file before rotation in bytes
-	- _rotations_ -- number of rotations kept
-
-### Example configuration file
-
-```{.yml}
----
-websocket_uri:
-    - "127.0.0.1"
-    - 4567
-zeromq_uri:
-    - "127.0.0.1"
-    - 7894
-logger:
-    file: "/var/log/recodex/monitor.log"
-    level: "debug"
-    max-size: 1048576  # 1 MB
-    rotations: 3
-...
-```
-
 ## REST API
 
 The API can be configured in `config.neon` and `config.local.neon` files in
