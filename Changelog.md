@@ -15,7 +15,7 @@ Older versions are at the bottom of this page.
 
 * Form for assigning exercise in multiple groups simultaneously was debugged and enabled.
 * External accounts (accounts mapped to SIS accounts) are prevented from changing their names.
-* 
+* Supervisors may delete submitted solutions of the students.
 
 ## 26.2.2018
 
