@@ -4,12 +4,18 @@ This change log tracks the releases on our [pilot server](https://recodex.mff.cu
 
 | Date | [web-app](https://github.com/ReCodEx/web-app/releases) | [api](https://github.com/ReCodEx/api/releases) | [worker](https://github.com/ReCodEx/worker/releases) | [broker](https://github.com/ReCodEx/broker/releases) | [fileserver](https://github.com/ReCodEx/fileserver/releases) | [monitor](https://github.com/ReCodEx/monitor/releases) |
 | --- |:---:|:---:|:---:|:---:|:---:|:---:|
+| 4.3.2018     |  v1.6.2  |  v1.6.2  |  v1.3.0  |  v1.2.0  |  v1.2.1  |  v1.0.0  |
 | 26.2.2018    |  v1.6.1  |  v1.6.1  |  v1.3.0  |  v1.2.0  |  v1.2.1  |  v1.0.0  |
 | 25.2.2018    |  v1.6.0  |  v1.6.0  |  v1.3.0  |  v1.2.0  |  v1.2.1  |  v1.0.0  |
 | 15.2.2018    |  v1.5.0  |  v1.5.0  |  v1.3.0  |  v1.2.0  |  v1.2.1  |  v1.0.0  |
-| 16.1.2018    |  v1.4.4  |  v1.4.4  |  v1.2.1  |  v1.2.0  |  v1.2.1  |  v1.0.0  |
-| 3.1.2018    |  v1.4.3  |  v1.4.3  |  v1.2.1  |  v1.2.0  |  v1.2.1  |  v1.0.0  |
-| 19.12.2017  |  v1.4.1  |  v1.4.1  |  v1.2.0  |  v1.2.0  |  v1.2.0  |  v1.0.0  |
+
+Older versions are at the bottom of this page.
+
+## 4.3.2018
+
+* Form for assigning exercise in multiple groups simultaneously was debugged and enabled.
+* External accounts (accounts mapped to SIS accounts) are prevented from changing their names.
+* 
 
 ## 26.2.2018
 
@@ -64,3 +70,10 @@ This change log tracks the releases on our [pilot server](https://recodex.mff.cu
 * Proper synchronization of assignments which copies all needed items
 * Various UX impromevents
 
+# Older Versions
+
+| Date | [web-app](https://github.com/ReCodEx/web-app/releases) | [api](https://github.com/ReCodEx/api/releases) | [worker](https://github.com/ReCodEx/worker/releases) | [broker](https://github.com/ReCodEx/broker/releases) | [fileserver](https://github.com/ReCodEx/fileserver/releases) | [monitor](https://github.com/ReCodEx/monitor/releases) |
+| --- |:---:|:---:|:---:|:---:|:---:|:---:|
+| 16.1.2018    |  v1.4.4  |  v1.4.4  |  v1.2.1  |  v1.2.0  |  v1.2.1  |  v1.0.0  |
+| 3.1.2018    |  v1.4.3  |  v1.4.3  |  v1.2.1  |  v1.2.0  |  v1.2.1  |  v1.0.0  |
+| 19.12.2017  |  v1.4.1  |  v1.4.1  |  v1.2.0  |  v1.2.0  |  v1.2.0  |  v1.0.0  |
