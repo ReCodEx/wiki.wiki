@@ -27,8 +27,5 @@ Some parts may need revision.
 
 ### Appendices
 * [[Installation]]
-* [[System Configuration]]
 * [[Job Configuration]]
 * [[Database]]
-
-
