@@ -6,7 +6,13 @@ HiLC is divided in several parts which takes care of different things. There are
 
 ## Compilation
 
-### Priorities
+Compilation is process which generates [[Job Configuration]] based on _Exercise Configuration_ described below.
+
+### Steps
+
+TODO
+
+### Priorities of Tasks
 
 * Compilation - 100
 * Execution - 90
