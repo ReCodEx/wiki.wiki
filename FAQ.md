@@ -35,7 +35,7 @@ In **C#** language there are none of the handy functions to operate with textual
 
 For some particular languages ReCodEx provides mappings of exit codes from internal runners to messages. Full tables of codes can be found on [separate page](https://github.com/ReCodEx/wiki/wiki/Exit-Code-Mappings).
 
-## How to Write Custom Judges
+## How to write Custom Judges
 
 ReCodEx provides a few initial judges programs. They are mostly adopted from
 CodEx and installed automatically with the worker component. Judging programs
