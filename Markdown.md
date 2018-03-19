@@ -10,7 +10,7 @@ A lot of cheatsheets or tutorials have been made on displaying Markdown features
 
 ## ReCodEx Specials
 
-ReCodEx might implement or include further features or extensions of Markdown which might be used.
+ReCodEx might implement or include further features or extensions of Markdown which might be used in all compatible input fields.
 
 ### Include Another Markdown Source
 
