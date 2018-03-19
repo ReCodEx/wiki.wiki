@@ -13,13 +13,13 @@
 ## Separated pages
 * [[FAQ]]
 * [[Changelog]]
+* [[Markdown]]
 * [[Logo]]
 * [[RuntimeEnvironments]]
 * [[Exit Code Mappings]]
 
 ## Older Parts of Documentation
 Some parts may need revision.
-* [[Home]]
 * [[Introduction]]
 * [[Analysis]]
 * [[Implementation]]
