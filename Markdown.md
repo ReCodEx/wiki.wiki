@@ -8,7 +8,7 @@ A lot of cheatsheets or tutorials have been made on displaying Markdown features
 * [https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet]()
 * [https://guides.github.com/features/mastering-markdown/]()
 
-## ReCodEx Specials
+## ReCodEx Flavoured Markdown
 
 ReCodEx might implement or include further features or extensions of Markdown which might be used in all compatible input fields.
 
