@@ -16,6 +16,7 @@
 
 - [[FAQ]]
 - [[Changelog]]
+- [[Markdown]]
 - [[Database Schema]]
 - [[Logo]]
 - [[RuntimeEnvironments]]
