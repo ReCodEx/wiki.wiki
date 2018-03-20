@@ -81,7 +81,7 @@ existing CAS UK account.
 If you decide to create a new local account using the "Create ReCodEx account”
 form, you will have to provide your details and choose a password for your
 account. Although ReCodEx allows using quite weak passwords, it is wise to use a
-bit stronger ones The actual strength is shown in progress bar near the password
+bit stronger ones. The actual strength is shown in progress bar near the password
 field during registration. You will later sign in using your email address as
 your username and the password you select.
 
