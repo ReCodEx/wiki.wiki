@@ -10,7 +10,36 @@ Compilation is process which generates [[Job Configuration]] based on _Exercise 
 
 ### Steps
 
+Follows list of steps which are needed when compiling _Exercise Configuration_ to _Job Configuration_. Further description of these steps will be provided in appropriate sections.
+
+* Pipelines Merger
+    * Variables Resolver
+* Boxes Sorter
+* Boxes Optimizer
+* Test Directories Resolver
+* Boxes Compiler
+
+#### Pipelines Merger
+
 TODO
+
+#### Variables Resolver
+
+TODO
+
+#### Boxes Sorter
+
+TODO
+
+#### Boxes Optimizer
+
+To be implemented...
+
+#### Test Directories Resolver
+
+TODO
+
+#### Boxes Compiler
 
 ### Priorities of Tasks
 
