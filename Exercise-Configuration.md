@@ -41,7 +41,7 @@ TODO
 
 #### Boxes Compiler
 
-### Priorities of Tasks
+**Priorities of Tasks:**
 
 * Compilation - 100
 * Execution - 90
