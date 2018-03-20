@@ -2,6 +2,9 @@
 
 **If you are a ReCodEx user and you wish to contribute, please, let us know...**
 
+| | Web-app Version | Release Date |
+| --- | --- | --- |
+| Corresponds to | v1.0.0 | 25.11.2016 |
 
 Users interact with the ReCodEx through the web application. It is required to
 use a modern web browser with good HTML5 and CSS3 support. Among others, cookies
