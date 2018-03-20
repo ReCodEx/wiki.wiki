@@ -2,7 +2,7 @@
 
 **If you are a ReCodEx user and you wish to contribute, please, let us know...**
 
-| | Web-app Version | Release Date |
+| | Web-app | Release Date |
 | --- | --- | --- |
 | Corresponds to | v1.0.0 | 25.11.2016 |
 
