@@ -65,11 +65,11 @@ implemented:
 		- stdout: at the beginning of the output, there is a double
                   value which should be quality percentage of the judged
                   file, after that white character as a delimiter can be
-                  present and furthermore some text which can be accessed
+                  present and furthermore some text which will be accessible
                   within web application
     - _comparison BAD_
 		- exitcode: 1
-		- stdout: might contain text which can be accessed within
+		- stdout: might contain text which will be accessible within
                   web application
 	- _error during execution_
 		- exitcode: 2
