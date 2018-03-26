@@ -15,7 +15,7 @@
 * [[Changelog]]
 * [[Markdown]]
 * [[Logo]]
-* [[RuntimeEnvironments]]
+* [[Runtime Environments]]
 * [[Exit Code Mappings]]
 
 ## Older Parts of Documentation
