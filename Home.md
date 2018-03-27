@@ -10,7 +10,7 @@
   * [Broker](http://recodex.github.io/broker/)
   * [Monitor](http://recodex.github.io/monitor/)
 
-## Separated pages
+## Separate pages
 * [[FAQ]]
 * [[Changelog]]
 * [[Markdown]]
