@@ -4,12 +4,21 @@ This change log tracks the releases on our [pilot server](https://recodex.mff.cu
 
 | Date | [web-app](https://github.com/ReCodEx/web-app/releases) | [api](https://github.com/ReCodEx/api/releases) | [worker](https://github.com/ReCodEx/worker/releases) | [broker](https://github.com/ReCodEx/broker/releases) | [fileserver](https://github.com/ReCodEx/fileserver/releases) | [monitor](https://github.com/ReCodEx/monitor/releases) |
 | --- |:---:|:---:|:---:|:---:|:---:|:---:|
+| 28.3.2018     |  v1.7.0  |  v1.7.0  |  v1.3.0  |  v1.2.0  |  v1.2.1  |  v1.0.0  |
 | 4.3.2018     |  v1.6.2  |  v1.6.2  |  v1.3.0  |  v1.2.0  |  v1.2.1  |  v1.0.0  |
 | 26.2.2018    |  v1.6.1  |  v1.6.1  |  v1.3.0  |  v1.2.0  |  v1.2.1  |  v1.0.0  |
 | 25.2.2018    |  v1.6.0  |  v1.6.0  |  v1.3.0  |  v1.2.0  |  v1.2.1  |  v1.0.0  |
-| 15.2.2018    |  v1.5.0  |  v1.5.0  |  v1.3.0  |  v1.2.0  |  v1.2.1  |  v1.0.0  |
 
 Older versions are at the bottom of this page.
+
+## 28.3.2018
+
+* Group page redesign - splitted into two pages (info and detail), cleaner design and much better performance
+* Assignments can restrict the set of runtime environments (as a subset of the RTEs of the exercise)
+* Pre-submit files validation with automated environment selection and entry point (bootstrap file) selection
+* Entry point selection also added to extra files in the exercise config form
+* Completed Czech translations
+* Bug fixes and performance optimizations
 
 ## 4.3.2018
 
@@ -74,6 +83,7 @@ Older versions are at the bottom of this page.
 
 | Date | [web-app](https://github.com/ReCodEx/web-app/releases) | [api](https://github.com/ReCodEx/api/releases) | [worker](https://github.com/ReCodEx/worker/releases) | [broker](https://github.com/ReCodEx/broker/releases) | [fileserver](https://github.com/ReCodEx/fileserver/releases) | [monitor](https://github.com/ReCodEx/monitor/releases) |
 | --- |:---:|:---:|:---:|:---:|:---:|:---:|
+| 15.2.2018    |  v1.5.0  |  v1.5.0  |  v1.3.0  |  v1.2.0  |  v1.2.1  |  v1.0.0  |
 | 16.1.2018    |  v1.4.4  |  v1.4.4  |  v1.2.1  |  v1.2.0  |  v1.2.1  |  v1.0.0  |
 | 3.1.2018    |  v1.4.3  |  v1.4.3  |  v1.2.1  |  v1.2.0  |  v1.2.1  |  v1.0.0  |
 | 19.12.2017  |  v1.4.1  |  v1.4.1  |  v1.2.0  |  v1.2.0  |  v1.2.0  |  v1.0.0  |
