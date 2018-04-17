@@ -4,11 +4,16 @@ This change log tracks the releases on our [pilot server](https://recodex.mff.cu
 
 | Date | [web-app](https://github.com/ReCodEx/web-app/releases) | [api](https://github.com/ReCodEx/api/releases) | [worker](https://github.com/ReCodEx/worker/releases) | [broker](https://github.com/ReCodEx/broker/releases) | [fileserver](https://github.com/ReCodEx/fileserver/releases) | [monitor](https://github.com/ReCodEx/monitor/releases) |
 | --- |:---:|:---:|:---:|:---:|:---:|:---:|
+| 17.4.2018     |  v1.7.2  |  v1.8.0  |  v1.4.0  |  v1.2.0  |  v1.2.1  |  v1.0.0  |
 | 14.4.2018     |  v1.7.1  |  v1.8.0  |  v1.4.0  |  v1.2.0  |  v1.2.1  |  v1.0.0  |
 | 28.3.2018     |  v1.7.0  |  v1.7.0  |  v1.3.0  |  v1.2.0  |  v1.2.1  |  v1.0.0  |
-| 4.3.2018     |  v1.6.2  |  v1.6.2  |  v1.3.0  |  v1.2.0  |  v1.2.1  |  v1.0.0  |
 
 Older versions are at the bottom of this page.
+
+## 17.4.2018
+
+* Switching to Font Awesome 5 icons
+* Bug fixes, forgotten UI issues
 
 ## 14.4.2018
 
@@ -95,6 +100,7 @@ Older versions are at the bottom of this page.
 
 | Date | [web-app](https://github.com/ReCodEx/web-app/releases) | [api](https://github.com/ReCodEx/api/releases) | [worker](https://github.com/ReCodEx/worker/releases) | [broker](https://github.com/ReCodEx/broker/releases) | [fileserver](https://github.com/ReCodEx/fileserver/releases) | [monitor](https://github.com/ReCodEx/monitor/releases) |
 | --- |:---:|:---:|:---:|:---:|:---:|:---:|
+| 4.3.2018     |  v1.6.2  |  v1.6.2  |  v1.3.0  |  v1.2.0  |  v1.2.1  |  v1.0.0  |
 | 26.2.2018    |  v1.6.1  |  v1.6.1  |  v1.3.0  |  v1.2.0  |  v1.2.1  |  v1.0.0  |
 | 25.2.2018    |  v1.6.0  |  v1.6.0  |  v1.3.0  |  v1.2.0  |  v1.2.1  |  v1.0.0  |
 | 15.2.2018    |  v1.5.0  |  v1.5.0  |  v1.3.0  |  v1.2.0  |  v1.2.1  |  v1.0.0  |
