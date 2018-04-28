@@ -16,6 +16,7 @@ Older versions are at the bottom of this page.
 * Introducing data-only exercises (the user submits only data which are validated by custom judge).
 * Improving Smart-Fill feature in test configuration form.
 * Gravatar optimizations -- user may disable/enable own gravatar and configure whether gravatars are visible to hir in general
+* Results table in Group Detail page is sortable by name and by total points now.
 * User may delete own submission comments.
 * Performance optimization of various SQL queries, functions, and visualization.
 * Displaying judge logs to supervisors.
