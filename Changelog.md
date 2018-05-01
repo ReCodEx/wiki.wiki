@@ -49,7 +49,7 @@ Older versions are at the bottom of this page.
 
 ## 28.3.2018
 
-* Group page redesign - splitted into two pages (info and detail), cleaner design and much better performance
+* Group page redesign -- splitted into two pages (info and detail), cleaner design and much better performance
 * Assignments can restrict the set of runtime environments (as a subset of the RTEs of the exercise)
 * Pre-submit files validation with automated environment selection and entry point (bootstrap file) selection
 * Entry point selection also added to extra files in the exercise config form
