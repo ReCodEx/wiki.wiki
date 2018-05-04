@@ -2,12 +2,12 @@
 
 This change log tracks the releases on our [pilot server](https://recodex.mff.cuni.cz/). Since ReCodEx is in fact composed of many components, we also provide a table of component version which work together in stable releases.
 
-| Date | [web-app](https://github.com/ReCodEx/web-app/releases) | [api](https://github.com/ReCodEx/api/releases) | [worker](https://github.com/ReCodEx/worker/releases) | [broker](https://github.com/ReCodEx/broker/releases) | [fileserver](https://github.com/ReCodEx/fileserver/releases) | [monitor](https://github.com/ReCodEx/monitor/releases) |
-| --- |:---:|:---:|:---:|:---:|:---:|:---:|
-| 1.5.2018      |  v1.8.1  |  v1.8.3  |  v1.4.1  |  v1.2.1  |  v1.2.1  |  v1.0.0  |
-| 29.4.2018     |  v1.8.0  |  v1.8.2  |  v1.4.1  |  v1.2.1  |  v1.2.1  |  v1.0.0  |
-| 20.4.2018     |  v1.7.2  |  v1.8.1  |  v1.4.0  |  v1.2.1  |  v1.2.1  |  v1.0.0  |
-| 17.4.2018     |  v1.7.2  |  v1.8.0  |  v1.4.0  |  v1.2.1  |  v1.2.1  |  v1.0.0  |
+| Date | [web-app](https://github.com/ReCodEx/web-app/releases) | [api](https://github.com/ReCodEx/api/releases) | [worker](https://github.com/ReCodEx/worker/releases) | [broker](https://github.com/ReCodEx/broker/releases) | [fileserver](https://github.com/ReCodEx/fileserver/releases) | [monitor](https://github.com/ReCodEx/monitor/releases) | [cleaner](https://github.com/ReCodEx/cleaner/releases) |
+| --- |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| 1.5.2018      |  v1.8.1  |  v1.8.3  |  v1.4.1  |  v1.2.1  |  v1.2.1  |  v1.0.0  |  ---  |
+| 29.4.2018     |  v1.8.0  |  v1.8.2  |  v1.4.1  |  v1.2.1  |  v1.2.1  |  v1.0.0  |  ---  |
+| 20.4.2018     |  v1.7.2  |  v1.8.1  |  v1.4.0  |  v1.2.1  |  v1.2.1  |  v1.0.0  |  ---  |
+| 17.4.2018     |  v1.7.2  |  v1.8.0  |  v1.4.0  |  v1.2.1  |  v1.2.1  |  v1.0.0  |  ---  |
 
 Older versions are at the bottom of this page.
 
@@ -123,14 +123,14 @@ Older versions are at the bottom of this page.
 
 # Older Versions
 
-| Date | [web-app](https://github.com/ReCodEx/web-app/releases) | [api](https://github.com/ReCodEx/api/releases) | [worker](https://github.com/ReCodEx/worker/releases) | [broker](https://github.com/ReCodEx/broker/releases) | [fileserver](https://github.com/ReCodEx/fileserver/releases) | [monitor](https://github.com/ReCodEx/monitor/releases) |
-| --- |:---:|:---:|:---:|:---:|:---:|:---:|
-| 14.4.2018     |  v1.7.1  |  v1.8.0  |  v1.4.0  |  v1.2.0  |  v1.2.1  |  v1.0.0  |
-| 28.3.2018     |  v1.7.0  |  v1.7.0  |  v1.3.0  |  v1.2.0  |  v1.2.1  |  v1.0.0  |
-| 4.3.2018      |  v1.6.2  |  v1.6.2  |  v1.3.0  |  v1.2.0  |  v1.2.1  |  v1.0.0  |
-| 26.2.2018     |  v1.6.1  |  v1.6.1  |  v1.3.0  |  v1.2.0  |  v1.2.1  |  v1.0.0  |
-| 25.2.2018     |  v1.6.0  |  v1.6.0  |  v1.3.0  |  v1.2.0  |  v1.2.1  |  v1.0.0  |
-| 15.2.2018     |  v1.5.0  |  v1.5.0  |  v1.3.0  |  v1.2.0  |  v1.2.1  |  v1.0.0  |
-| 16.1.2018     |  v1.4.4  |  v1.4.4  |  v1.2.1  |  v1.2.0  |  v1.2.1  |  v1.0.0  |
-| 3.1.2018      |  v1.4.3  |  v1.4.3  |  v1.2.1  |  v1.2.0  |  v1.2.1  |  v1.0.0  |
-| 19.12.2017    |  v1.4.1  |  v1.4.1  |  v1.2.0  |  v1.2.0  |  v1.2.0  |  v1.0.0  |
+| Date | [web-app](https://github.com/ReCodEx/web-app/releases) | [api](https://github.com/ReCodEx/api/releases) | [worker](https://github.com/ReCodEx/worker/releases) | [broker](https://github.com/ReCodEx/broker/releases) | [fileserver](https://github.com/ReCodEx/fileserver/releases) | [monitor](https://github.com/ReCodEx/monitor/releases) | [cleaner](https://github.com/ReCodEx/cleaner/releases) |
+| --- |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| 14.4.2018     |  v1.7.1  |  v1.8.0  |  v1.4.0  |  v1.2.0  |  v1.2.1  |  v1.0.0  |  ---  |
+| 28.3.2018     |  v1.7.0  |  v1.7.0  |  v1.3.0  |  v1.2.0  |  v1.2.1  |  v1.0.0  |  ---  |
+| 4.3.2018      |  v1.6.2  |  v1.6.2  |  v1.3.0  |  v1.2.0  |  v1.2.1  |  v1.0.0  |  ---  |
+| 26.2.2018     |  v1.6.1  |  v1.6.1  |  v1.3.0  |  v1.2.0  |  v1.2.1  |  v1.0.0  |  ---  |
+| 25.2.2018     |  v1.6.0  |  v1.6.0  |  v1.3.0  |  v1.2.0  |  v1.2.1  |  v1.0.0  |  ---  |
+| 15.2.2018     |  v1.5.0  |  v1.5.0  |  v1.3.0  |  v1.2.0  |  v1.2.1  |  v1.0.0  |  ---  |
+| 16.1.2018     |  v1.4.4  |  v1.4.4  |  v1.2.1  |  v1.2.0  |  v1.2.1  |  v1.0.0  |  ---  |
+| 3.1.2018      |  v1.4.3  |  v1.4.3  |  v1.2.1  |  v1.2.0  |  v1.2.1  |  v1.0.0  |  ---  |
+| 19.12.2017    |  v1.4.1  |  v1.4.1  |  v1.2.0  |  v1.2.0  |  v1.2.0  |  v1.0.0  |  ---  |
