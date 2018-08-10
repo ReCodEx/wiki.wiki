@@ -28,6 +28,7 @@ Older versions are at the bottom of this page.
 * Shadow assignments (similar to global bonus points in old CodEx) implemented in API.
 * New roles supervisor-student (those who both teach and study) and empowered-supervisor (more powerful teacher who would be able to create custom exercise configurations with private pipelines).
 * Users may have one local login at most. Improving checks and security regarding credentials creation.
+* New token judge employed to produce better logs for failed tests.
 
 ## 11.6.2018
 
