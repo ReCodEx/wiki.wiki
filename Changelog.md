@@ -4,12 +4,21 @@ This change log tracks the releases on our [pilot server](https://recodex.mff.cu
 
 | Date | [web-app](https://github.com/ReCodEx/web-app/releases) | [api](https://github.com/ReCodEx/api/releases) | [worker](https://github.com/ReCodEx/worker/releases) | [broker](https://github.com/ReCodEx/broker/releases) | [fileserver](https://github.com/ReCodEx/fileserver/releases) | [monitor](https://github.com/ReCodEx/monitor/releases) | [cleaner](https://github.com/ReCodEx/cleaner/releases) |
 | --- |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| 16.9.2018     |  v1.11.0 |  v1.11.0 |  v1.5.2  |  v1.2.2  |  v1.2.1  |  v1.0.0  |  v1.1.0  |
 | 19.8.2018     |  v1.10.1 |  v1.10.1 |  v1.5.2  |  v1.2.2  |  v1.2.1  |  v1.0.0  |  v1.1.0  |
 | 10.8.2018     |  v1.10.0 |  v1.10.0 |  v1.5.2  |  v1.2.2  |  v1.2.1  |  v1.0.0  |  v1.1.0  |
 | 11.6.2018     |  v1.9.0  |  v1.9.0  |  v1.5.0  |  v1.2.2  |  v1.2.1  |  v1.0.0  |  v1.1.0  |
-| 1.5.2018      |  v1.8.1  |  v1.8.3  |  v1.4.1  |  v1.2.1  |  v1.2.1  |  v1.0.0  |  ---  |
 
 Older versions are at the bottom of this page.
+
+## 16.9.2018
+
+* New exercise configuration page (visible to empowered supervisors and superadmins only, at the moment), which allows switching to advanced configuration and handle it. Advance exercise configuration offers pipeline selection, custom environment variables settings and manually set all the variables of the pipelines.
+* Group archiving and new page with archived groups added
+* Form that allows superadmin edit user's role on the user's settings page.
+* Internal performance optimizations, stopping pending AJAX requests when page changes
+* Various minor ux improvements.
+* Preparation for shadow assignments.
 
 ## 19.8.2018
 
@@ -168,6 +177,7 @@ Older versions are at the bottom of this page.
 
 | Date | [web-app](https://github.com/ReCodEx/web-app/releases) | [api](https://github.com/ReCodEx/api/releases) | [worker](https://github.com/ReCodEx/worker/releases) | [broker](https://github.com/ReCodEx/broker/releases) | [fileserver](https://github.com/ReCodEx/fileserver/releases) | [monitor](https://github.com/ReCodEx/monitor/releases) | [cleaner](https://github.com/ReCodEx/cleaner/releases) |
 | --- |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| 1.5.2018      |  v1.8.1  |  v1.8.3  |  v1.4.1  |  v1.2.1  |  v1.2.1  |  v1.0.0  |  ---  |
 | 29.4.2018     |  v1.8.0  |  v1.8.2  |  v1.4.1  |  v1.2.1  |  v1.2.1  |  v1.0.0  |  ---  |
 | 20.4.2018     |  v1.7.2  |  v1.8.1  |  v1.4.0  |  v1.2.1  |  v1.2.1  |  v1.0.0  |  ---  |
 | 17.4.2018     |  v1.7.2  |  v1.8.0  |  v1.4.0  |  v1.2.1  |  v1.2.1  |  v1.0.0  |  ---  |
