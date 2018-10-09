@@ -1,3 +1,10 @@
+# Výběr z dokumentace - stručné příručky
+* Kuchařka pro nové uživatele
+* Kuchařka pro studenty
+* Kuchařka pro vedoucí (cvičící)
+* Kuchařka pro adminy (garanti)
+* Kuchařka pro tvorbu úlohy
+
 # User Documentation - OUTDATED
 
 **If you are a ReCodEx user and you wish to contribute, please, let us know...**
