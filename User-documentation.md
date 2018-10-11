@@ -1,5 +1,5 @@
 # Výběr z dokumentace - stručné příručky
-* Kuchařka pro nové uživatele
+* [Kuchařka pro nové uživatele](http://www.ms.mff.cuni.cz/ReCodEx/NewUserDoc.pdf)
 * Kuchařka pro studenty
 * Kuchařka pro vedoucí (cvičící)
 * Kuchařka pro adminy (garanti)
