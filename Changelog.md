@@ -4,12 +4,21 @@ This change log tracks the releases on our [pilot server](https://recodex.mff.cu
 
 | Date | [web-app](https://github.com/ReCodEx/web-app/releases) | [api](https://github.com/ReCodEx/api/releases) | [worker](https://github.com/ReCodEx/worker/releases) | [broker](https://github.com/ReCodEx/broker/releases) | [fileserver](https://github.com/ReCodEx/fileserver/releases) | [monitor](https://github.com/ReCodEx/monitor/releases) | [cleaner](https://github.com/ReCodEx/cleaner/releases) |
 | --- |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| 26.11.2018    |  v1.12.4 |  v1.13.0 |  v1.5.3  |  v1.2.2  |  v1.2.1  |  v1.0.0  |  v1.1.0  |
 | 21.10.2018    |  v1.12.3 |  v1.12.3 |  v1.5.3  |  v1.2.2  |  v1.2.1  |  v1.0.0  |  v1.1.0  |
 | 14.10.2018    |  v1.12.2 |  v1.12.2 |  v1.5.3  |  v1.2.2  |  v1.2.1  |  v1.0.0  |  v1.1.0  |
 | 10.10.2018    |  v1.12.1 |  v1.12.1 |  v1.5.2  |  v1.2.2  |  v1.2.1  |  v1.0.0  |  v1.1.0  |
-| 1.10.2018     |  v1.12.0 |  v1.12.0 |  v1.5.2  |  v1.2.2  |  v1.2.1  |  v1.0.0  |  v1.1.0  |
 
 Older versions are at the bottom of this page.
+
+## 26.11.2018
+
+* Grand compilation optimization. The job config passed to the worker (which is compiled from the exercise configuration and actually submitted solution) is now much more optimized. Mainly, this means that the solution is not compiled multiple times unless really necessary.
+* Localized text redesigned in all forms.
+* Internal changes in configuration and build/deployment process of web app.
+* Partial implementation of Shadow assignments (not visible yet) in the web app.
+* Sending email notifications when new comment is added to solution.
+* General notifications implemented in API (not in web app yet).
 
 ## 21.10.2018
 
@@ -210,6 +219,7 @@ Older versions are at the bottom of this page.
 
 | Date | [web-app](https://github.com/ReCodEx/web-app/releases) | [api](https://github.com/ReCodEx/api/releases) | [worker](https://github.com/ReCodEx/worker/releases) | [broker](https://github.com/ReCodEx/broker/releases) | [fileserver](https://github.com/ReCodEx/fileserver/releases) | [monitor](https://github.com/ReCodEx/monitor/releases) | [cleaner](https://github.com/ReCodEx/cleaner/releases) |
 | --- |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| 1.10.2018     |  v1.12.0 |  v1.12.0 |  v1.5.2  |  v1.2.2  |  v1.2.1  |  v1.0.0  |  v1.1.0  |
 | 16.9.2018     |  v1.11.0 |  v1.11.0 |  v1.5.2  |  v1.2.2  |  v1.2.1  |  v1.0.0  |  v1.1.0  |
 | 19.8.2018     |  v1.10.1 |  v1.10.1 |  v1.5.2  |  v1.2.2  |  v1.2.1  |  v1.0.0  |  v1.1.0  |
 | 10.8.2018     |  v1.10.0 |  v1.10.0 |  v1.5.2  |  v1.2.2  |  v1.2.1  |  v1.0.0  |  v1.1.0  |
