@@ -4,8 +4,8 @@ This change log tracks the releases on our [pilot server](https://recodex.mff.cu
 
 | Date | [web-app](https://github.com/ReCodEx/web-app/releases) | [api](https://github.com/ReCodEx/api/releases) | [worker](https://github.com/ReCodEx/worker/releases) | [broker](https://github.com/ReCodEx/broker/releases) | [fileserver](https://github.com/ReCodEx/fileserver/releases) | [monitor](https://github.com/ReCodEx/monitor/releases) | [cleaner](https://github.com/ReCodEx/cleaner/releases) |
 | --- |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| 26.11.2018    |  v1.12.4 |  v1.13.0 |  v1.5.3  |  v1.2.2  |  v1.2.1  |  v1.0.0  |  v1.1.0  |
-| 21.10.2018    |  v1.12.3 |  v1.12.3 |  v1.5.3  |  v1.2.2  |  v1.2.1  |  v1.0.0  |  v1.1.0  |
+| 26.11.2018    |  v1.12.4 |  v1.13.0 |  v1.6.0  |  v1.2.2  |  v1.2.1  |  v1.0.0  |  v1.1.0  |
+| 21.10.2018    |  v1.12.3 |  v1.12.3 |  v1.5.4  |  v1.2.2  |  v1.2.1  |  v1.0.0  |  v1.1.0  |
 | 14.10.2018    |  v1.12.2 |  v1.12.2 |  v1.5.3  |  v1.2.2  |  v1.2.1  |  v1.0.0  |  v1.1.0  |
 | 10.10.2018    |  v1.12.1 |  v1.12.1 |  v1.5.2  |  v1.2.2  |  v1.2.1  |  v1.0.0  |  v1.1.0  |
 
