@@ -192,12 +192,6 @@ environments:
   - cpp11
 tests:
   "Test 1":
-    pipelines:
-      - name: pipeline1
-        variables:
-          - name: varA
-            type: string
-            value: valA
     environments:
       java8:
         pipelines:
@@ -208,12 +202,6 @@ tests:
                 value: valJava
       cpp11: []
   "Test 2":
-    pipelines:
-      - name: pipeline2
-        variables:
-          - name: varB
-            type: file
-            value: valB
     environments:
       cpp11:
         pipelines:
