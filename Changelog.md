@@ -13,7 +13,14 @@ Older versions are at the bottom of this page.
 
 ## 12.12.2018
 
-* TODO
+* Updated Java runner and Java exit code messages, fixed Java compilation
+* File tables finally show "Download All" buttons
+* More strict submit checks: All files given must be used within evaluation
+* Improved Python wrapper, Python compilation removed (so runtime errors can be reported correctly)
+* Added switch in user settings for solution comments notification emails
+* Allowing teachers to resubmit any ref. solution they can see
+* Improvements of emails that notify about approaching assignment deadlines
+* Many bug fixes and tweaks
 
 ## 26.11.2018
 
