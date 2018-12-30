@@ -7,11 +7,3 @@ A lot of cheatsheets and tutorials have been made on displaying Markdown feature
 * [http://commonmark.org/help/]()
 * [https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet]()
 * [https://guides.github.com/features/mastering-markdown/]()
-
-## ReCodEx Flavored Markdown
-
-ReCodEx might implement or include further features or extensions of Markdown which might be used in all compatible input fields.
-
-### Include Another Markdown Source
-
-_Under Construction_
