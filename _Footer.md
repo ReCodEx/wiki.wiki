@@ -1,3 +1,5 @@
 
 ***
-ReCodEx Team, MFF UK, Prague
+**ReCodEx Team**  
+MFF UK  
+_Prague_
