@@ -28,4 +28,5 @@ Some parts may need revision.
 ### Appendices
 * [[Installation]]
 * [[Job Configuration]]
+* [[Exercise Configuration]]
 * [[Database]]
