@@ -4,12 +4,17 @@ This change log tracks the releases on our [pilot server](https://recodex.mff.cu
 
 | Date | [web-app](https://github.com/ReCodEx/web-app/releases) | [api](https://github.com/ReCodEx/api/releases) | [worker](https://github.com/ReCodEx/worker/releases) | [broker](https://github.com/ReCodEx/broker/releases) | [fileserver](https://github.com/ReCodEx/fileserver/releases) | [monitor](https://github.com/ReCodEx/monitor/releases) | [cleaner](https://github.com/ReCodEx/cleaner/releases) |
 | --- |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| 2.1.2019      |  v1.13.0 |  v1.13.3 |  v1.6.0  |  v1.2.2  |  v1.2.1  |  v1.0.0  |  v1.1.0  |
 | 12.12.2018    |  v1.12.5 |  v1.13.1 |  v1.6.0  |  v1.2.2  |  v1.2.1  |  v1.0.0  |  v1.1.0  |
 | 26.11.2018    |  v1.12.4 |  v1.13.0 |  v1.6.0  |  v1.2.2  |  v1.2.1  |  v1.0.0  |  v1.1.0  |
 | 21.10.2018    |  v1.12.3 |  v1.12.3 |  v1.5.4  |  v1.2.2  |  v1.2.1  |  v1.0.0  |  v1.1.0  |
-| 14.10.2018    |  v1.12.2 |  v1.12.2 |  v1.5.3  |  v1.2.2  |  v1.2.1  |  v1.0.0  |  v1.1.0  |
 
 Older versions are at the bottom of this page.
+
+## 2.1.2019
+
+* Shadow assignments finally completed.
+* Multiple bugs fixed.
 
 ## 12.12.2018
 
@@ -230,6 +235,7 @@ Older versions are at the bottom of this page.
 
 | Date | [web-app](https://github.com/ReCodEx/web-app/releases) | [api](https://github.com/ReCodEx/api/releases) | [worker](https://github.com/ReCodEx/worker/releases) | [broker](https://github.com/ReCodEx/broker/releases) | [fileserver](https://github.com/ReCodEx/fileserver/releases) | [monitor](https://github.com/ReCodEx/monitor/releases) | [cleaner](https://github.com/ReCodEx/cleaner/releases) |
 | --- |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| 14.10.2018    |  v1.12.2 |  v1.12.2 |  v1.5.3  |  v1.2.2  |  v1.2.1  |  v1.0.0  |  v1.1.0  |
 | 10.10.2018    |  v1.12.1 |  v1.12.1 |  v1.5.2  |  v1.2.2  |  v1.2.1  |  v1.0.0  |  v1.1.0  |
 | 1.10.2018     |  v1.12.0 |  v1.12.0 |  v1.5.2  |  v1.2.2  |  v1.2.1  |  v1.0.0  |  v1.1.0  |
 | 16.9.2018     |  v1.11.0 |  v1.11.0 |  v1.5.2  |  v1.2.2  |  v1.2.1  |  v1.0.0  |  v1.1.0  |
