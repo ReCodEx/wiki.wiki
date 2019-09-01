@@ -1,7 +1,6 @@
 # Runtime Environments
 
-This page contains notes about using various runtime environments inside Isolate 
-sandboxes.
+This page contains notes about using various runtime environments in ReCodEx as well as their internal usage inside Isolate sandbox.
 
 ## Python
 
