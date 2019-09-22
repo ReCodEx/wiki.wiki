@@ -11,7 +11,7 @@ This change log tracks the releases on our [pilot server](https://recodex.mff.cu
 
 Older versions are at the bottom of this page.
 
-## 21.9.2019
+## 21.9.2019 (ON HOLD!)
 * Adding Go and Rust programming languages.
 * Superadmin may change any user password without verifying old password.
 * Updating email templates to support localized email subjects.
