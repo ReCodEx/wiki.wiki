@@ -4,12 +4,12 @@ This page contains notes about using various runtime environments in ReCodEx as 
 
 ## Python
 
+We use a wrapper script that translates exceptions to error codes. This script can be found in the [utils](https://github.com/ReCodEx/utils/blob/master/runners/py/runner.py) repository.
+
 Due to a [Python bug](http://bugs.python.org/issue10496), the interpreter 
 requires the `$HOME` variable to be set to something. Otherwise, it tries to 
 look up the UID used by Isolate in `/etc/passwd` and fails. Setting `HOME=/box` 
 seems to work.
-
-We use a wrapper script that translates exceptions to error codes. This script can be found in the [utils](https://github.com/ReCodEx/utils/blob/master/runners/py/runner.py) repository.
 
 ## Java
 
