@@ -1,9 +1,10 @@
 # Výběr z dokumentace - stručné příručky
-* [Kuchařka pro nové uživatele](http://www.ms.mff.cuni.cz/ReCodEx/NewUserDoc.pdf)
-* [Kuchařka pro studenty](http://www.ms.mff.cuni.cz/ReCodEx/StudentDoc.pdf)
-* [Kuchařka pro vedoucí (cvičící)](http://www.ms.mff.cuni.cz/ReCodEx/SupervisorDoc.pdf)
-* Kuchařka pro adminy (garanty předmětu, přednášející)
-* Kuchařka pro tvorbu úlohy
+* [Příručka pro nové uživatele](http://www.ms.mff.cuni.cz/ReCodEx/NewUserDoc.pdf)
+* [Guide for new users](http://www.ms.mff.cuni.cz/ReCodEx/NewUserDocEng.pdf)
+* [Příručka pro studenty](http://www.ms.mff.cuni.cz/ReCodEx/StudentDoc.pdf)
+* [Příručka pro vedoucí (cvičící)](http://www.ms.mff.cuni.cz/ReCodEx/SupervisorDoc.pdf)
+* Příručka pro adminy (garanty předmětu, přednášející)
+* Příručka pro tvorbu úlohy
 
 # User Documentation - OUTDATED
 
