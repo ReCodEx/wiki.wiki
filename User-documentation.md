@@ -1,6 +1,6 @@
 # Výběr z dokumentace - stručné příručky
 * [Příručka pro nové uživatele](http://www.ms.mff.cuni.cz/ReCodEx/NewUserDoc.pdf) / [Guide for new users](http://www.ms.mff.cuni.cz/ReCodEx/NewUserDocEng.pdf)
-* [Příručka pro studenty](http://www.ms.mff.cuni.cz/ReCodEx/StudentDoc.pdf)
+* [Příručka pro studenty](http://www.ms.mff.cuni.cz/ReCodEx/StudentDoc.pdf) / [Guide for students](http://www.ms.mff.cuni.cz/ReCodEx/StudentDocEng.pdf)
 * [Příručka pro vedoucí (cvičící)](http://www.ms.mff.cuni.cz/ReCodEx/SupervisorDoc.pdf)
 * Příručka pro adminy (garanty předmětu, přednášející)
 * Příručka pro tvorbu úlohy
