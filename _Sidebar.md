@@ -1,19 +1,5 @@
 - [[Home]]
-- [[Introduction]]
-- [[Analysis]]
 - [[User Documentation]]
-- [[Implementation]]
-- [[Conclusion]]
-
-### Appendices
-
-- [[Installation]]
-- [[Job Configuration]]
-- [[Exercise Configuration]]
-- [[Database]]
-
-### Separate Pages
-
 - [[FAQ]]
 - [[Changelog]]
 - [[Markdown]]
@@ -21,3 +7,10 @@
 - [[Logo]]
 - [[Runtime Environments]]
 - [[Exit Code Mappings]]
+
+### Appendices
+
+- [[Installation]]
+- [[Job Configuration]]
+- [[Exercise Configuration]]
+- [[Database]]
