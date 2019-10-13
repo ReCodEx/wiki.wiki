@@ -95,10 +95,14 @@ See [judge templates page](https://github.com/ReCodEx/utils/tree/master/judge_te
 
 Current state on pilot server (MFF) workers:
 
-* Free Pascal Compiler v3.0.2
-* GCC v9.2
-* Java OpenJDK v11.0.1
-* Mono (C#) v5.16
+* C/C++ (GCC v9.2)
+* Go lang (v1.11.5)
+* Haskell (GHC v8.6.1) 
+* Java (OpenJDK v13)
+* JavaScript (Node.js v9.11.2)
+* C# (Mono v5.20)
+* Pascal (FPC v3.0.2)
+* PHP (v7.2.22)
+* Prolog (SWI v8.0.1)
 * Python v3.6
-* PHP v7.2.11
-* Node.js v9.11.2
+* Rust (v 1.37.0)
