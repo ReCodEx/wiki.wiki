@@ -99,7 +99,7 @@ Current state on pilot server (MFF) workers:
 * Go lang (v1.11.5)
 * Haskell (GHC v8.6.1) 
 * Java (OpenJDK v13)
-* JavaScript (Node.js v9.11.2)
+* JavaScript (Node.js v10.16.3)
 * C# (Mono v5.20)
 * Pascal (FPC v3.0.2)
 * PHP (v7.2.22)
