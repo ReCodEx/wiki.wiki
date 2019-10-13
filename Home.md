@@ -3,7 +3,7 @@
 
 ## Documentation
 * [[User documentation]]
-* [API Documentation](https://recodex.github.io/api/)
+* [API Documentation](https://recodex.github.io/api/) (OBSOLETE!)
 * [[Database schema]]
 * Programmer Documentation
   * [Worker](http://recodex.github.io/worker/)
