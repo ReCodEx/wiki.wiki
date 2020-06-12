@@ -46,6 +46,8 @@ For practical reasons, we have decided to implement one optimization. Value lite
 
 #### Example
 
+The following example should yield the same score as the weighted score config presented above.
+
 ```
 type: div
 children:
