@@ -64,6 +64,6 @@ children:
           - type: test-result
             test: "Test 02"
       - type: test-result
-        test: "Test 02"
-  - 5.0
+        test: "Test 03"
+  - 6.0
 ```
