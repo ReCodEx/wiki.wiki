@@ -14,6 +14,8 @@ Older versions are at the bottom of this page.
 ## 22.11.2020
 * Total overhaul of file storage subsytem (file management integrated into core-api, fileserver no longer needed).
 * Several important bugs fixed in web app frontend.
+* Seting up RPM packaging for core-api component.
+* Making bison exec path configurable in pipeline.
 
 ## 19.9.2020
 * Migrating from Mono to .NET Core 3.1.
