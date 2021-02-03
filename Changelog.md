@@ -19,6 +19,7 @@ Older versions are at the bottom of this page.
 - New Arduino environment support
 - Various ux improvements, added missing labels and comments
 - Many bugs fixed (especially a nasty one in SSR)
+- Two security issues resolved in worker (symlinks exploit and correct application of disk quotas)
 
 ## 7.12.2020
 * Judge logs are collected separately (stdout, stderr), exercise may switch between merged/split logs, assignment can select visibility of split logs individually.
