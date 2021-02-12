@@ -1,5 +1,3 @@
-# Changelog 2019
-
 ## 30.11.2019
 * User settings (notifications) updated, new notification added.
 * Filters for tags and environments added to exercise lists.
