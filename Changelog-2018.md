@@ -1,5 +1,3 @@
-# Changelog 2018
-
 ## 12.12.2018
 
 * Updated Java runner and Java exit code messages, fixed Java compilation
