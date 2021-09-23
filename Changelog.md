@@ -1,7 +1,7 @@
 This change log tracks the releases on our [pilot server](https://recodex.mff.cuni.cz/). Since ReCodEx is in fact composed of many components, we also provide a table of component version which work together in stable releases.
 
 | Date | [web-app](https://github.com/ReCodEx/web-app/releases) | [core-api](https://github.com/ReCodEx/api/releases) | [worker](https://github.com/ReCodEx/worker/releases) | [broker](https://github.com/ReCodEx/broker/releases) | [monitor](https://github.com/ReCodEx/monitor/releases) | [cleaner](https://github.com/ReCodEx/cleaner/releases) |
-| --- |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| --- |:---:|:---:|:---:|:---:|:---:|:---:|
 | 27.3.2021     |  v1.26.0 |  v1.26.0 |  v1.7.2  |  v1.3.0  |  v1.0.0  |  v1.1.0  |
 | 3.3.2021      |  v1.25.1 |  v1.25.1 |  v1.7.2  |  v1.3.0  |  v1.0.0  |  v1.1.0  |
 | 3.2.2021      |  v1.25.0 |  v1.25.0 |  v1.7.2  |  v1.3.0  |  v1.0.0  |  v1.1.0  |
