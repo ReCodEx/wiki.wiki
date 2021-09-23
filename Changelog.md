@@ -1,13 +1,15 @@
 This change log tracks the releases on our [pilot server](https://recodex.mff.cuni.cz/). Since ReCodEx is in fact composed of many components, we also provide a table of component version which work together in stable releases.
 
-| Date | [web-app](https://github.com/ReCodEx/web-app/releases) | [core-api](https://github.com/ReCodEx/api/releases) | [worker](https://github.com/ReCodEx/worker/releases) | [broker](https://github.com/ReCodEx/broker/releases) | [fileserver](https://github.com/ReCodEx/fileserver/releases) | [monitor](https://github.com/ReCodEx/monitor/releases) | [cleaner](https://github.com/ReCodEx/cleaner/releases) |
+| Date | [web-app](https://github.com/ReCodEx/web-app/releases) | [core-api](https://github.com/ReCodEx/api/releases) | [worker](https://github.com/ReCodEx/worker/releases) | [broker](https://github.com/ReCodEx/broker/releases) | [monitor](https://github.com/ReCodEx/monitor/releases) | [cleaner](https://github.com/ReCodEx/cleaner/releases) |
 | --- |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| 27.3.2021     |  v1.26.0 |  v1.26.0 |  v1.7.2  |  v1.3.0  |  ------  |  v1.0.0  |  v1.1.0  |
-| 3.3.2021      |  v1.25.1 |  v1.25.1 |  v1.7.2  |  v1.3.0  |  ------  |  v1.0.0  |  v1.1.0  |
-| 3.2.2021      |  v1.25.0 |  v1.25.0 |  v1.7.2  |  v1.3.0  |  ------  |  v1.0.0  |  v1.1.0  |
+| 27.3.2021     |  v1.26.0 |  v1.26.0 |  v1.7.2  |  v1.3.0  |  v1.0.0  |  v1.1.0  |
+| 3.3.2021      |  v1.25.1 |  v1.25.1 |  v1.7.2  |  v1.3.0  |  v1.0.0  |  v1.1.0  |
+| 3.2.2021      |  v1.25.0 |  v1.25.0 |  v1.7.2  |  v1.3.0  |  v1.0.0  |  v1.1.0  |
 
-## TBA
-> Major release 2.0
+## TBA - Major release 2.0
+
+> Major version change denotes a larger leap forward and marks a milestone in development. However, we are not strictly bound with semantic versioning here. Furthermore, the development does not stop here, we still have long road ahead...
+
 The major release and migration change is summarized in [[Major Release: ReCodEx 2.0|a separate page]].
 
 ## 27.3.2021
