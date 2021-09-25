@@ -10,7 +10,7 @@ This change log tracks the releases on our [pilot server](https://recodex.mff.cu
 
 > Major version change denotes a larger leap forward and marks a milestone in development. However, we are not strictly bound with semantic versioning here. Furthermore, the development does not stop here, we still have long road ahead...
 
-The major release and migration change is summarized in [[Major Release: ReCodEx 2.0|a separate page]].
+The major release and migration change is summarized on [[a separate page|Major Release: ReCodEx 2.0]].
 
 ## 27.3.2021
 - CAS/LDAP registration and authentication delegated to external authentication adapter-application.
