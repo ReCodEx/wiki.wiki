@@ -2,6 +2,7 @@ This change log tracks the releases on our [pilot server](https://recodex.mff.cu
 
 | Date | [web-app](https://github.com/ReCodEx/web-app/releases) | [core-api](https://github.com/ReCodEx/api/releases) | [worker](https://github.com/ReCodEx/worker/releases) | [broker](https://github.com/ReCodEx/broker/releases) | [monitor](https://github.com/ReCodEx/monitor/releases) | [cleaner](https://github.com/ReCodEx/cleaner/releases) |
 | --- |:---:|:---:|:---:|:---:|:---:|:---:|
+| 10.10.2021    |  v2.0.2  |  v2.0.2  |  v1.7.3  |  v1.3.0  |  v1.0.0  |  v1.1.0  |
 | 3.10.2021     |  v2.0.1  |  v2.0.1  |  v1.7.3  |  v1.3.0  |  v1.0.0  |  v1.1.0  |
 | 26.9.2021     |  v2.0.0  |  v2.0.0  |  v1.7.3  |  v1.3.0  |  v1.0.0  |  v1.1.0  |
 | 27.3.2021     |  v1.26.0 |  v1.26.0 |  v1.7.2  |  v1.3.0  |  v1.0.0  |  v1.1.0  |
@@ -9,10 +10,15 @@ This change log tracks the releases on our [pilot server](https://recodex.mff.cu
 | 3.2.2021      |  v1.25.0 |  v1.25.0 |  v1.7.2  |  v1.3.0  |  v1.0.0  |  v1.1.0  |
 
 
+## 10.10.2021
+- Fixing bugs
+- Improving UI and UX
+- Preventing users with not validated mails from receiving notifications
+
 ## 3.10.2021
 - Fixing bugs and addressing early feedback from users on the last major update.
 
-## 26.9.2021 - Major release 2.0
+## 26.9.2021 - **Major release 2.0**
 
 > Major version change denotes a larger leap forward and marks a milestone in development. However, we are not strictly bound with semantic versioning here. Furthermore, the development does not stop here, we still have long road ahead...
 
