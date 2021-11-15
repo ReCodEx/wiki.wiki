@@ -2,6 +2,7 @@ This change log tracks the releases on our [pilot server](https://recodex.mff.cu
 
 | Date | [web-app](https://github.com/ReCodEx/web-app/releases) | [core-api](https://github.com/ReCodEx/api/releases) | [worker](https://github.com/ReCodEx/worker/releases) | [broker](https://github.com/ReCodEx/broker/releases) | [monitor](https://github.com/ReCodEx/monitor/releases) | [cleaner](https://github.com/ReCodEx/cleaner/releases) |
 | --- |:---:|:---:|:---:|:---:|:---:|:---:|
+| 14.11.2021    |  v2.1.0  |  v2.1.0  |  v1.7.3  |  v1.3.0  |  v1.0.0  |  v1.1.0  |
 | 10.10.2021    |  v2.0.2  |  v2.0.2  |  v1.7.3  |  v1.3.0  |  v1.0.0  |  v1.1.0  |
 | 3.10.2021     |  v2.0.1  |  v2.0.1  |  v1.7.3  |  v1.3.0  |  v1.0.0  |  v1.1.0  |
 | 26.9.2021     |  v2.0.0  |  v2.0.0  |  v1.7.3  |  v1.3.0  |  v1.0.0  |  v1.1.0  |
@@ -9,6 +10,12 @@ This change log tracks the releases on our [pilot server](https://recodex.mff.cu
 | 3.3.2021      |  v1.25.1 |  v1.25.1 |  v1.7.2  |  v1.3.0  |  v1.0.0  |  v1.1.0  |
 | 3.2.2021      |  v1.25.0 |  v1.25.0 |  v1.7.2  |  v1.3.0  |  v1.0.0  |  v1.1.0  |
 
+## 14.11.2021
+- Adding deadline to shadow assignments.
+- Group tree views refactored and improved.
+- New form for awarding shadow assignment points to multiple students simultaneously added.
+- New scheduled async job that notifies users about new assignments which have exact date from which they are visible.
+- Various bug fixes and ux improvements
 
 ## 10.10.2021
 - Fixing bugs
