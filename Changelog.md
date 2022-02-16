@@ -17,7 +17,6 @@ This change log tracks the releases on our [pilot server](https://recodex.mff.cu
 ## 17.2.2022
 - Showing accepted status in results table.
 - Making the logged-in student easily found himself/herself in the results table.
-- Package dependencies updated.
 - Fixing bugs and minor appearance improvements.
 
 ## 11.2.2022
