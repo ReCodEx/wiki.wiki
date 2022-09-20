@@ -83,6 +83,7 @@ The major release and migration change is summarized on [[a separate page|Major 
 
 # Older Versions
 
+* [[Changelog 2021]]
 * [[Changelog 2020]]
 * [[Changelog 2019]]
 * [[Changelog 2018]]
