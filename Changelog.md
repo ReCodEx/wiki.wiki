@@ -7,7 +7,7 @@ This change log tracks the releases on our [pilot server](https://recodex.mff.cu
 | 17.2.2022     |  v2.2.1  |  v2.2.1  |  v1.7.4  |  v1.3.0  |  v1.0.0  |  v1.1.0  |
 | 11.2.2022     |  v2.2.0  |  v2.2.0  |  v1.7.4  |  v1.3.0  |  v1.0.0  |  v1.1.0  |
 
-## 20.9.2022 - PENDING (work in progress!)
+## 20.9.2022
 
 - User may set up an iCal export link (resolving issue #393)
 - Reimplementing source code viewers
