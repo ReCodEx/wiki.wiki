@@ -12,6 +12,8 @@ This change log tracks the releases on our [pilot server](https://recodex.mff.cu
 
 - Code reviews implemented. Supervisors now may create reviews and comment the source codes directly.
 
+> Db migration is needed.
+> New CLI command `notifications:pending-reviews` added (should be called periodically, preferably every night)  
 
 ## 20.9.2022
 
