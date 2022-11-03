@@ -1,9 +1,9 @@
 # ReCodEx
-**ReCodEx** is complex programmer testing solution, primary targeted to technical universities. It is highly customizable and based on modern technologies.
+**ReCodEx** is a complex programmer testing solution, primarily targeted to technical universities. It is highly customizable and based on modern technologies.
 
 ## Documentation
 * [[User documentation]]
-* [API Documentation](https://recodex.github.io/api/) (OBSOLETE!)
+* ~~API Documentation~~ (currently not maintained, use [ReCodEx CLI](https://github.com/ReCodEx/cli) for basic scripting)
 * Programmer Documentation
   * [Worker](http://recodex.github.io/worker/)
   * [Broker](http://recodex.github.io/broker/)
