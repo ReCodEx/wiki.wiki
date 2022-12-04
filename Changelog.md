@@ -1,7 +1,8 @@
-This change log tracks the releases on our [pilot server](https://recodex.mff.cuni.cz/). Since ReCodEx is in fact composed of many components, we also provide a table of component version which work together in stable releases.
+This change log tracks the releases on our [pilot server](https://recodex.mff.cuni.cz/). Since ReCodEx is composed of many components, we also provide a table of component versions that work together in stable releases.
 
 | Date | [web-app](https://github.com/ReCodEx/web-app/releases) | [core-api](https://github.com/ReCodEx/api/releases) | [worker](https://github.com/ReCodEx/worker/releases) | [broker](https://github.com/ReCodEx/broker/releases) | [monitor](https://github.com/ReCodEx/monitor/releases) | [cleaner](https://github.com/ReCodEx/cleaner/releases) |
 | --- |:---:|:---:|:---:|:---:|:---:|:---:|
+| 5.12.2022     |  v2.5.2  |  v2.5.2  |  v1.7.4  |  v1.4.0  |  v1.0.0  |  v1.1.0  |
 | 3.11.2022     |  v2.5.1  |  v2.5.1  |  v1.7.4  |  v1.3.0  |  v1.0.0  |  v1.1.0  |
 | 30.10.2022    |  v2.5.0  |  v2.5.0  |  v1.7.4  |  v1.3.0  |  v1.0.0  |  v1.1.0  |
 | 20.9.2022     |  v2.4.0  |  v2.4.0  |  v1.7.4  |  v1.3.0  |  v1.0.0  |  v1.1.0  |
@@ -9,13 +10,18 @@ This change log tracks the releases on our [pilot server](https://recodex.mff.cu
 | 17.2.2022     |  v2.2.1  |  v2.2.1  |  v1.7.4  |  v1.3.0  |  v1.0.0  |  v1.1.0  |
 | 11.2.2022     |  v2.2.0  |  v2.2.0  |  v1.7.4  |  v1.3.0  |  v1.0.0  |  v1.1.0  |
 
+## 5.12.2022
+- Adding collective update functions for exercise assignments (e.g., syncing multiple assignments with the exercise at once).
+- UX improvements, bug fixes.
+- Single-queue manager added and set as default in the broker (should provide a better load balancing).
+
 ## 3.11.2022
 - Replacing toggle endpoint with setter endpoint for privacy flag of comments.
 - Fixing bugs.
 
 ## 30.10.2022
 
-- Code reviews implemented. Supervisors now may create reviews and comment the source codes directly.
+- Code reviews implemented. Supervisors may now create reviews and comment the source codes directly.
 
 > Db migration is needed.
 > New CLI command `notifications:pending-reviews` added (should be called periodically, preferably every night)  
