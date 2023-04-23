@@ -71,6 +71,7 @@ bin/console runtimes:fixConfigVariables cxx-gcc-linux
 
 # Older Versions
 
+* [[Changelog 2022]]
 * [[Changelog 2021]]
 * [[Changelog 2020]]
 * [[Changelog 2019]]
