@@ -2,8 +2,17 @@ This change log tracks the releases on our [pilot server](https://recodex.mff.cu
 
 | Date | [web-app](https://github.com/ReCodEx/web-app/releases) | [core-api](https://github.com/ReCodEx/api/releases) | [worker](https://github.com/ReCodEx/worker/releases) | [broker](https://github.com/ReCodEx/broker/releases) | [monitor](https://github.com/ReCodEx/monitor/releases) | [cleaner](https://github.com/ReCodEx/cleaner/releases) |
 | --- |:---:|:---:|:---:|:---:|:---:|:---:|
+| 22.8.2023   |  v2.8.0  |  v2.8.0  |  v1.8.0  |  v1.4.0  |  v1.1.1  |  v1.2.0  |
 | 7.8.2023    |  v2.7.0  |  v2.7.0  |  v1.7.4  |  v1.4.0  |  v1.0.1  |  v1.2.0  |
 | 23.4.2023   |  v2.6.0  |  v2.6.0  |  v1.7.4  |  v1.4.0  |  v1.0.1  |  v1.2.0  |
+
+## 22.8.2023
+- Adding admins of exercises (associated maintainers who have the same privileges as the author) and allowing changing the author of an exercise.
+- Adding archived states to exercises (similar but not directly related to archived groups), updating exercise visualization (archived exercises are not listed by default).
+- Adding visibility property to reference solutions (private, public, promoted). Current solutions are migrated to be public, but new solutions will be private (breaking BC!).
+- Minor ux improvements.
+- Boost filesystem dependency removed from worker (replaced with `std::filesystem`).
+- Monitor updated to be compatible with Python 3.11.
 
 ## 7.8.2023
 - Updating yarn and composer packages (migration to React 18 and React Router 6, API switched to PHP 8.2).
