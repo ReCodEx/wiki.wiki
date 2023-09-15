@@ -1,8 +1,11 @@
 This tutorial describes a complete installation and configuration of ReCodEx on
 [CentOS](https://www.centos.org/) 8 system as it was conducted in August 2020. Details of this description
 may vary for other systems (RPM packages are released for CentOS and Fedora
-only) and possibly also change in the future. *Recent remark:* we have switched
-our servers to [AlmaLinux](https://almalinux.org/), a CentOS successor.
+only) and possibly also change in the future.
+
+*Recent remark:* we have switched our servers to [AlmaLinux](https://almalinux.org/), a CentOS successor, and successfully upgraded to major 9.
+However, RHEL changed the policies for releasing their sources, so Alma may not be completely compatible with RHEL in the future.
+We are still considering our options for the long term, in the short term, Alma should be supported (we keep building RPM packages). 
 
 We are trying to make this tutorial for linux noobs, but some admin skills are
 still required.
@@ -28,13 +31,13 @@ use ACLs unless you explicitly disable them. However, if you are using more
 obscure FS, make sure ACLs are in place (ReCodEx will work without ACLs, but
 all recodex-core CLI commands would have to be executed under `apache` user).
 
-After minimal installation of CentOS 8 compatible system like Alma or Rocky (with enabled EPEL and Power Tools repos)
+After minimal installation of CentOS 9 compatible system like Alma or Rocky (with enabled EPEL and Power Tools/CRB repos)
 install the following: 
 * Apache 2.4 (httpd service), configure it, install SSL certificates, and open
   firewall for HTTPS
 * MariaDB (10.3 or newer); it is also recommended to secure the DB properly
   (set root password etc.) 
-* PHP 8.1 (older versions are no longer supported)
+* PHP 8.2 (PHP 8.1 should also work, not tested anymore)
 * Node.js 18.x
 
 A few tips for installing the database:
@@ -52,8 +55,8 @@ GRANT ALL PRIVILEGES ON `recodex`.* TO 'recodex'@'localhost';
 
 Configuring the PHP repository:
 ```
-# dnf install dnf-utils http://rpms.remirepo.net/enterprise/remi-release-8.rpm
-# dnf module enable php:remi-8.1
+# dnf install dnf-utils http://rpms.remirepo.net/enterprise/remi-release-9.rpm
+# dnf module enable php:remi-8.2
 ```
 
 Installing Node.js:
@@ -417,7 +420,7 @@ Furthermore, we recommend turning off hyperthreading or multithreading feature.
 The best option is when a sandbox occupies one socket alone, but that
 might be a waste if you are using CPU dies with many cores (consider that when
 planning the purchase of your hardware). 
- 
+
 
 ### Cleaner configuration
 
@@ -455,6 +458,10 @@ Simply install the GCC compiler.
 ```
 dnf -y install gcc gcc-c++
 ```
+Or (in case you need latest version), compile GCC from sources. Since we usually use the latter approach (as we want to have the latest version),
+we have created unified path, where the GCC bins and libs should be located. After installing, create a symlink `	/usr/local/recodex-gcc` referring to the GCC directory. The compiler is invoked as `/usr/local/recodex-gcc/bin/gcc` (or `.../g++`). Also do not forget to add `/usr/local/recodex-gcc/lib64` into `LD_LIBRARY_PATH` in worker configuration.
+
+If you wish to use packaged GCC, you need to alter configuration (`compiler-exec-path`) of GCC and G++ compilation pipelines.
 
 #### C# and .NET Core
 
@@ -615,7 +622,7 @@ you have already done this).
 
 ```
 # dnf install dnf-utils http://rpms.remirepo.net/enterprise/remi-release-8.rpm
-# dnf module enable php:remi-8.1
+# dnf module enable php:remi-8.2
 # dnf install php-cli
 ```
 
@@ -639,17 +646,15 @@ extension is either disabled or allows the exit code override for the API module
 
 #### Prolog
 
-Unfortunately, SWI Prolog has to be compiled manually. Do not forget to have
-EPEL 8 and PowerTools repositories enabled.
+Unfortunately, SWI Prolog has to be compiled manually. Do not forget to have EPEL and PowerTools/CRB repositories enabled.
 
 Install dependencies:
 ```
-# dnf -y install \
-  gcc \
-  gcc-c++ \
-  cmake3 \
+# dnf install \
+  cmake \
   ninja-build \
   libunwind \
+  gperftools-devel \
   freetype-devel \
   gmp-devel \
   java-1.8.0-openjdk-devel \
@@ -678,12 +683,11 @@ Install dependencies:
   libyaml-devel
 ```
 
-Download SWI-Prolog 8.0.1. and compile it (it is recommended to do this in
-dedicated directory as regular user):
+Download SWI-Prolog and compile it (it is recommended to do this in dedicated directory as regular user):
 ```
-$ wget http://www.swi-prolog.org/download/stable/src/swipl-8.0.1.tar.gz
-$ tar xvf ./swipl-8.0.1.tar.gz
-$ cd ./swipl-8.0.1
+$ wget http://www.swi-prolog.org/download/stable/src/swipl-9.0.4.tar.gz
+$ tar xvf ./swipl-9.0.4.tar.gz
+$ cd ./swipl-9.0.4
 $ mkdir build
 $ cd ./build
 $ cmake3 ..
@@ -720,8 +724,8 @@ and upload the `runner.py` file.
 
 Then we need to install and configure workers:
 ```
-# dnf install python38
-# python3.8 -m venv /var/recodex-worker-python-venv
+# dnf install python3.11
+# python3.11 -m venv /var/recodex-worker-python-venv
 ```
 
 Add the following variables to `environ-variable` list:
