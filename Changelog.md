@@ -2,10 +2,16 @@ This change log tracks the releases on our [pilot server](https://recodex.mff.cu
 
 | Date | [web-app](https://github.com/ReCodEx/web-app/releases) | [core-api](https://github.com/ReCodEx/api/releases) | [worker](https://github.com/ReCodEx/worker/releases) | [broker](https://github.com/ReCodEx/broker/releases) | [monitor](https://github.com/ReCodEx/monitor/releases) | [cleaner](https://github.com/ReCodEx/cleaner/releases) |
 | --- |:---:|:---:|:---:|:---:|:---:|:---:|
+| 3.11.2023   |  v2.9.1  |  v2.9.1  |  v1.8.0  |  v1.4.0  |  v1.1.1  |  v1.2.0  |
 | 7.10.2023   |  v2.9.0  |  v2.9.0  |  v1.8.0  |  v1.4.0  |  v1.1.1  |  v1.2.0  |
 | 22.8.2023   |  v2.8.0  |  v2.8.0  |  v1.8.0  |  v1.4.0  |  v1.1.1  |  v1.2.0  |
 | 7.8.2023    |  v2.7.0  |  v2.7.0  |  v1.7.4  |  v1.4.0  |  v1.0.1  |  v1.2.0  |
 | 23.4.2023   |  v2.6.0  |  v2.6.0  |  v1.7.4  |  v1.4.0  |  v1.0.1  |  v1.2.0  |
+
+## 3.11.2023
+- Implementing submission lockout mode (in core-api configuration).
+- Adjusting ACLs.
+- Fixing bugs.
 
 ## 7.10.2023
 - Redesigning status icon for assignment solutions.
