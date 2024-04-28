@@ -763,6 +763,26 @@ configure the system to use latest java as default:
 # alternatives --config java
 ```
 
+#### SYCL
+
+We used Intel DPC++ compiler (with Intel OpenCL backend) in a CPU-only
+configuration: https://www.intel.com/content/www/us/en/docs/oneapi/installation-guide-linux/2024-1/yum-dnf-zypper.html#GUID-9209A521-A17E-4253-B6AD-73666AB9E90C
+
+After installing oneAPI (`dnf install intel-basekit`), which should be enough,
+one needs to properly adjust configuration of workers. Namely, the intel and
+config directories must be made available in the `bound-directories`:
+```yaml
+  - src: "/etc/OpenCL"
+    mode: "r"
+  - src: "/opt/intel"
+```
+
+And the `environ-variable`-s for path and libs path needs to be augmented:
+```yaml
+  LD_LIBRARY_PATH: /opt/intel/oneapi/compiler/latest/opt/oclfpga/host/linux64/lib:/opt/intel/oneapi/compiler/latest/opt/compiler/lib:/opt/intel/oneapi/compiler/latest/lib:/opt/intel/oneapi/tbb/latest/lib/intel64/gcc4.8:<whatever-was-in-ld-libraray-path-before>
+  PATH: /opt/intel/oneapi/compiler/latest/bin/compiler:/opt/intel/oneapi/compiler/latest/bin:<whatever-was-in-path-before>
+```
+
 
 ## Are we done?
 
