@@ -37,8 +37,8 @@ install the following:
   firewall for HTTPS
 * MariaDB (10.3 or newer); it is also recommended to secure the DB properly
   (set root password etc.) 
-* PHP 8.2 (PHP 8.1 should also work, not tested anymore)
-* Node.js 18.x
+* PHP 8.2+ (PHP 8.1 should also work, not tested anymore)
+* Node.js 20.x (18.x no longer supported, > 20.x not tested yet)
 
 A few tips for installing the database:
 ```
