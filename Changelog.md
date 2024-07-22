@@ -2,8 +2,17 @@ This change log tracks the releases on our [pilot server](https://recodex.mff.cu
 
 | Date | [web-app](https://github.com/ReCodEx/web-app/releases) | [core-api](https://github.com/ReCodEx/api/releases) | [worker](https://github.com/ReCodEx/worker/releases) | [broker](https://github.com/ReCodEx/broker/releases) | [monitor](https://github.com/ReCodEx/monitor/releases) | [cleaner](https://github.com/ReCodEx/cleaner/releases) |
 | --- |:---:|:---:|:---:|:---:|:---:|:---:|
+| 22.7.2024   |  v2.12.0 |  v2.12.0 |  v1.9.0  |  v1.4.0  |  v1.1.1  |  v1.2.0  |
 | 12.6.2024   |  v2.11.1 |  v2.11.1 |  v1.8.0  |  v1.4.0  |  v1.1.1  |  v1.2.0  |
 | 25.5.2024   |  v2.11.0 |  v2.11.0 |  v1.8.0  |  v1.4.0  |  v1.1.1  |  v1.2.0  |
+
+## 22.7.2024
+- Implementing support for configurable exit codes (which exit codes are considered successful in solution testing)
+- Adding execution goals for Maven
+- Removing obsolete Mono boxes, deprecating Node, PHP, and Python boxes (pipelines were updated to use more generic ScriptExecutionBox instead)
+- Promoting web-app project to full ESM
+- Implementing a flag for an assignment that permits the students to see absolute values of measured time and memory of their solutions (only in API at the moment)
+- Major upgrade of web-app and api-core pkg dependencies
 
 ## 12.6.2024
 - Adding edit dialog for the description of reference solutions
