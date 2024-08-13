@@ -2,9 +2,15 @@ This change log tracks the releases on our [pilot server](https://recodex.mff.cu
 
 | Date | [web-app](https://github.com/ReCodEx/web-app/releases) | [core-api](https://github.com/ReCodEx/api/releases) | [worker](https://github.com/ReCodEx/worker/releases) | [broker](https://github.com/ReCodEx/broker/releases) | [monitor](https://github.com/ReCodEx/monitor/releases) | [cleaner](https://github.com/ReCodEx/cleaner/releases) |
 | --- |:---:|:---:|:---:|:---:|:---:|:---:|
+| 13.8.2024   |  v2.13.0 |  v2.13.0 |  v1.9.0  |  v1.4.0  |  v1.1.1  |  v1.2.0  |
 | 22.7.2024   |  v2.12.0 |  v2.12.0 |  v1.9.0  |  v1.4.0  |  v1.1.1  |  v1.2.0  |
 | 12.6.2024   |  v2.11.1 |  v2.11.1 |  v1.8.0  |  v1.4.0  |  v1.1.1  |  v1.2.0  |
 | 25.5.2024   |  v2.11.0 |  v2.11.0 |  v1.8.0  |  v1.4.0  |  v1.1.1  |  v1.2.0  |
+
+## 13.8.2024
+- Adding a checkbox to the assignment edit form to show/hide absolute values for time and memory limits.
+- Adding a solution indicator that a student requests a review.
+- New notification emails (and corresponding user configuration options) for solution review requests and solution acceptance.
 
 ## 22.7.2024
 - Implementing support for configurable exit codes (which exit codes are considered successful in solution testing)
