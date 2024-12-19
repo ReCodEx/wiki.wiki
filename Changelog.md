@@ -10,6 +10,9 @@ This change log tracks the releases on our [pilot server](https://recodex.mff.cu
 | 12.6.2024   |  v2.11.**1** |  v2.11.**1** |  v1.8.0      |  v1.4.0  |  v1.1.1  |  v1.2.0  |
 | 25.5.2024   |  v2.**11.0** |  v2.**11.0** |  v1.8.0      |  v1.4.0  |  v1.1.1  |  v1.2.0  |
 
+## 19.12.2024
+- Web app hot-patch (`v2.14.0-2`), fixing AdminLTE appearance on narrow displays (header+sidebar).
+
 ## 15.12.2024
 - Migration to AdminLTE4 and Bootstrap 5.
 - Major upgrade of all dependencies.
