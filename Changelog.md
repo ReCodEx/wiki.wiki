@@ -15,6 +15,7 @@ This change log tracks the releases on our [pilot server](https://recodex.mff.cu
 - Adding support for ReCodEx 3rd-party extensions.
 - Adding support for additional external IDs.
 - Fixing appearance for narrow screens and sidebar handling.
+- Adding snippets for smarter copy-pasting (parts of) review comments.
 - Various UI/UX improvements.
 
 ## 19.12.2024
