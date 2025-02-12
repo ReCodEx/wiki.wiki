@@ -2,6 +2,7 @@ This change log tracks the releases on our [pilot server](https://recodex.mff.cu
 
 | Date | [web-app](https://github.com/ReCodEx/web-app/releases) | [core-api](https://github.com/ReCodEx/api/releases) | [worker](https://github.com/ReCodEx/worker/releases) | [broker](https://github.com/ReCodEx/broker/releases) | [monitor](https://github.com/ReCodEx/monitor/releases) | [cleaner](https://github.com/ReCodEx/cleaner/releases) |
 | --- |:---:|:---:|:---:|:---:|:---:|:---:|
+| 13.2.2025   |  v2.**15**.0 |  v2.**15**.0 |  v1.9.0      |  v1.4.0  |  v1.1.1  |  v1.2.0  |
 | 15.12.2024  |  v2.**14.0** |  v2.**14.0** |  v1.9.0      |  v1.4.0  |  v1.1.1  |  v1.2.0  |
 | 20.10.2024  |  v2.13.**2** |  v2.13.**2** |  v1.9.0      |  v1.4.0  |  v1.1.1  |  v1.2.0  |
 | 3.10.2024   |  v2.13.**1** |  v2.13.**1** |  v1.9.0      |  v1.4.0  |  v1.1.1  |  v1.2.0  |
@@ -9,6 +10,12 @@ This change log tracks the releases on our [pilot server](https://recodex.mff.cu
 | 22.7.2024   |  v2.**12.0** |  v2.**12.0** |  v1.**9**.0  |  v1.4.0  |  v1.1.1  |  v1.2.0  |
 | 12.6.2024   |  v2.11.**1** |  v2.11.**1** |  v1.8.0      |  v1.4.0  |  v1.1.1  |  v1.2.0  |
 | 25.5.2024   |  v2.**11.0** |  v2.**11.0** |  v1.8.0      |  v1.4.0  |  v1.1.1  |  v1.2.0  |
+
+## 13.3.2025
+- Adding support for ReCodEx 3rd-party extensions.
+- Adding support for additional external IDs.
+- Fixing appearance for narrow screens and sidebar handling.
+- Various UI/UX improvements.
 
 ## 19.12.2024
 - Web app hot-patch (`v2.14.0-2`), fixing AdminLTE appearance on narrow displays (header+sidebar).
