@@ -73,6 +73,7 @@ This change log tracks the releases on our [pilot server](https://recodex.mff.cu
 
 # Older Versions
 
+* [[Changelog 2024]]
 * [[Changelog 2023]]
 * [[Changelog 2022]]
 * [[Changelog 2021]]
