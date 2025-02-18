@@ -45,3 +45,15 @@
 - Implementing a secure mode for exams in groups (including user IP lock mode)
 - Improving security (logs, support for audits)
 
+## Compatibility Table
+
+| Date | [web-app](https://github.com/ReCodEx/web-app/releases) | [core-api](https://github.com/ReCodEx/api/releases) | [worker](https://github.com/ReCodEx/worker/releases) | [broker](https://github.com/ReCodEx/broker/releases) | [monitor](https://github.com/ReCodEx/monitor/releases) | [cleaner](https://github.com/ReCodEx/cleaner/releases) |
+| --- |:---:|:---:|:---:|:---:|:---:|:---:|
+| 15.12.2024  |  v2.**14.0** |  v2.**14.0** |  v1.9.0      |  v1.4.0  |  v1.1.1  |  v1.2.0  |
+| 20.10.2024  |  v2.13.**2** |  v2.13.**2** |  v1.9.0      |  v1.4.0  |  v1.1.1  |  v1.2.0  |
+| 3.10.2024   |  v2.13.**1** |  v2.13.**1** |  v1.9.0      |  v1.4.0  |  v1.1.1  |  v1.2.0  |
+| 13.8.2024   |  v2.**13**.0 |  v2.**13**.0 |  v1.9.0      |  v1.4.0  |  v1.1.1  |  v1.2.0  |
+| 22.7.2024   |  v2.**12.0** |  v2.**12.0** |  v1.**9**.0  |  v1.4.0  |  v1.1.1  |  v1.2.0  |
+| 12.6.2024   |  v2.11.**1** |  v2.11.**1** |  v1.8.0      |  v1.4.0  |  v1.1.1  |  v1.2.0  |
+| 25.5.2024   |  v2.**11.0** |  v2.**11.0** |  v1.8.0      |  v1.4.0  |  v1.1.1  |  v1.2.0  |
+
