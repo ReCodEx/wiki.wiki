@@ -1,5 +1,7 @@
 This change log tracks the releases on our [pilot server](https://recodex.mff.cuni.cz/). Since ReCodEx is composed of many components, we also provide a table of component versions that work together in stable releases.
 
+The [sis-web-app](https://github.com/ReCodEx/SIS-ext-webapp) and [sis-core](https://github.com/ReCodEx/SIS-ext-core) are modules of SIS-CodEx extension that is used for data integration with CUNI [SIS](https://is.cuni.cz/studium/index.php). Non-CUNI users may simply ignore these modules.
+
 | Date | [web-app](https://github.com/ReCodEx/web-app/releases) | [core-api](https://github.com/ReCodEx/api/releases) | [worker](https://github.com/ReCodEx/worker/releases) | [broker](https://github.com/ReCodEx/broker/releases) | [monitor](https://github.com/ReCodEx/monitor/releases) | [cleaner](https://github.com/ReCodEx/cleaner/releases) | [sis-web-app](https://github.com/ReCodEx/SIS-ext-webapp) | [sis-core](https://github.com/ReCodEx/SIS-ext-core) |
 | --- |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | 18.2.2025   |  v2.15.1     |  v2.15.0     |  v1.9.0      |  v1.4.0  |  v1.1.1  |  v1.2.0  | **v0.1.0** | **v0.1.0** |
