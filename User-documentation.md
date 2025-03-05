@@ -1,5 +1,8 @@
 # Documentation in PDF
 
+[[User documentation: Login|Login, registration, and user accounts]]
+
+---
 The following documents are mostly still valid, but we are in the process of replacing them with strictly Wiki-based pages.
 
 * [Příručka pro nové uživatele](http://www.ms.mff.cuni.cz/ReCodEx/NewUserDoc.pdf) / [Guide for new users](http://www.ms.mff.cuni.cz/ReCodEx/NewUserDocEng.pdf)
