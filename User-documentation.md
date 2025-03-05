@@ -1,6 +1,6 @@
 # Documentation in PDF
 
-[[User documentation: Login|Login, registration, and user accounts]]
+[[Login, registration, and user accounts|User documentation: Login]]
 
 ---
 The following documents are mostly still valid, but we are in the process of replacing them with strictly Wiki-based pages.
