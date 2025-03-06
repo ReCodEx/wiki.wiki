@@ -49,6 +49,8 @@ It is recommended to set the beginning time slightly later than the exam is expe
 
 ### Locking students
 
+When the exam begins, all students will see the following panel that informs them about the exam and allows them to lock themselves into the group.
+
 ![image](https://github.com/user-attachments/assets/251a94d3-2fa1-4833-846c-3a21e44f7fef)
 
 
