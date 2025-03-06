@@ -26,4 +26,6 @@ To prevent these scenarios, we need to ensure that,
 
 ReCodEx provides a secure *exam mode* in the groups which can be initiated for the duration of a test. This mode can be initiated in any group with assignments (i.e., not in an organizational group), even repeatedly; however, only one exam can be scheduled or in progress at a time.
 
-It is usually a good idea to set up a separate group for each test, so that only the test assignment and only the students attending that test term are present there; however, it can be arranged in a regular group used throughout the whole semester for home assignments as well. For the one-time exam groups, a special **Exam** flag can be set on the group Edit page.
+It is usually a good idea to set up a separate group for each test, so that only the test assignment and only the students attending that test term are present there; however, it can be arranged in a regular group used throughout the whole semester for home assignments as well. For the one-time exam groups, a special **Exam** flag can be set on the group Edit page (depicted below). The secure exam mode is not dependent on the **Exam** flag, the flag is merely an indicator that helps distinguish the groups apart.
+
+![image](https://github.com/user-attachments/assets/79f1ce69-c6a0-471c-a8e1-e8fffe4bba6e)
