@@ -8,6 +8,8 @@ Each user should have exactly one user account, which may have associated multip
 - Local registration allows anyone with a valid email address to create an account. The address is verified in the process as the ReCodEx sends the verification token (link) via email. This option is considered vulnerable and disabled by default.
 - External registration is embedded in the authentication process. A new account is created if the external authentication process is completed successfully.
 
+If the registration process fails, contact your course supervisor first. A supervisor can issue an invitation. If this option is not appropriate for some reason, contact the administrator of your ReCodEx instance.
+
 ### Other ways to get an account
 
 For special cases, when a user cannot be authenticated externally and local registration is disabled, a teacher may send a user *an invitation* (Group Students page > Add Student > Invite to Register). This requires the teacher to fill in basic user data and a link with a one-time token is sent to the provided email address. The link leads to a page where the new user can fill in the new password for the local account. After creation, the invited user is also instantly added into the group (as a student) from which the invitation was issued.
@@ -16,6 +18,6 @@ A user account can also be created (and modified) manually by superadmin.
 
 ### Expiration
 
-A user account or its logins does not expire in ReCodEx. However, ReCodEx supervisors may have policies for removing old accounts and ReCodEx provides CLI commands for this operation. If used, old accounts (that have not been used for some time) are first disabled. If they remain disabled for some time longer, they will be deleted. Recommended periods are 3 years before disabling, additional 2 years for deletion.
+A user account or its logins do not expire in ReCodEx. However, ReCodEx supervisors may have policies for removing old accounts and ReCodEx provides CLI commands for this operation. If used, old accounts (that have not been used for some time) are first disabled. If they remain disabled for some time longer, they will be deleted. Recommended periods are 3 years before disabling, additional 2 years for deletion.
 
 A supervisor may manually disable an account for other reasons (like malicious behavior of the user) or to re-enable it (e.g., if a previously inactive user wants to attend more courses).
