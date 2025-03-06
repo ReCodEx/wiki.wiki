@@ -23,6 +23,7 @@ To prevent these scenarios, we need to ensure that,
 1) Restrictions regarding which IP addresses/websites are accessible by the users are in place. If the users have access to the entire Internet, they may use various channels to communicate with their peers that could provide help, or seek the assistance of ChatGPT or similar tools.
 2) The student may not use internal shared resources (like shared network drives) which may be accessed by other students (so they can be used to share information). This includes their home drives if they are stored on a network, and another user can log outside the labs (using shared credentials) during the test.
 3) Hosting PCs have unique public IP addresses that do not change during the test so that we can use IP locks (accepting requests of a user from one address only) and duly log important user actions (from which PC they have been initiated).
+4) Hosting PCs have reasonably accurate and synchronized local clocks. The permissions are checked at the ReCodEx server (based on the server time), of course, but the UI changes its appearance based on the local time during an exam, and it might be confusing when an operation is enabled by UI and subsequently prevented at the server.
 
 ## Exam terms of a group
 
