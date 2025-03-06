@@ -1,10 +1,12 @@
 # THIS PAGE IS BEING PREPARED
 
+## About
+
 > Motivation: Let's make the examination in ReCodEx as secure as possible.
 
 Maintaining a secure environment during coding tests/exams is important for the fairness of grading. Unfortunately, working with ReCodEx gives students several opportunities for cheating, which are difficult to detect even if the activity of the students is monitored closely by the teacher.
 
-## Illicit scenarios
+### Illicit scenarios
 
 Security precautions implemented in ReCodEx specifically aim at scenarios where ReCodEx is used as a communication channel that enables ethically questionable behavior. Here are a few examples that are based on actual events detected by teachers:
 
@@ -16,7 +18,7 @@ To prevent these scenarios, we need to ensure that,
 - Student A can access ReCodEx only from the PC in the lab.
 - Students cannot log in to another account from the labs.
 
-## Assumptions about infrastructure
+### Assumptions about infrastructure
 
 1) Restrictions regarding which IP addresses/websites are accessible by the users are in place. If the users have access to the entire Internet, they may use various channels to communicate with their peers that could provide help, or seek the assistance of ChatGPT or similar tools.
 2) The student may not use internal shared resources (like shared network drives) which may be accessed by other students (so they can be used to share information). This includes their home drives if they are stored on a network, and another user can log outside the labs (using shared credentials) during the test.
@@ -29,3 +31,6 @@ ReCodEx provides a secure *exam mode* in the groups which can be initiated for t
 It is usually a good idea to set up a separate group for each test, so that only the test assignment and only the students attending that test term are present there; however, it can be arranged in a regular group used throughout the whole semester for home assignments as well. For the one-time exam groups, a special **Exam** flag can be set on the group Edit page (depicted below). The secure exam mode is not dependent on the **Exam** flag, the flag is merely an indicator that helps distinguish the groups apart.
 
 ![image](https://github.com/user-attachments/assets/7ccebeda-086e-4f8b-b899-ef0f105f1289)
+
+### Setting up an exam term
+
