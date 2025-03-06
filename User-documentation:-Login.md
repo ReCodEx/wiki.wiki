@@ -3,6 +3,12 @@ Each user should have exactly one user account, which may have associated multip
 - Local login uses an email address (the same one associated with the account) and a password.
 - External logins use external authentication services (like CAS or OAuth).
 
+ReCodEx uses JWT authentication tokens which are issued when the user is authenticated by one of the methods above. The token is stored both in cookies and local storage, so it is shared among the tabs/windows of your browser. However, multiple such tokens may exist for each user, so the user may stay logged in from multiple devices.
+
+A token (i.e., the user session) has an expiration time (set to 7 days by default). If a user uses the application regularly, the token is transparently renewed. However, not using the application for a few days may cause session expiration.
+
+The *logout* operation only removes the token from the current browser, thus explicitly terminating the session. Tokens (sessions) on other devices (in other browsers) remain unaffected. However, some security-sensitive operations (like changing local password) invalidate all existing tokens.
+
 ### Registration
 
 - Local registration allows anyone with a valid email address to create an account. The address is verified in the process as the ReCodEx sends the verification token (link) via email. This option is considered vulnerable and disabled by default.
@@ -23,3 +29,6 @@ A user account can also be created (and modified) manually by superadmin.
 A user account or its logins do not expire in ReCodEx. However, ReCodEx supervisors may have policies for removing old accounts and ReCodEx provides CLI commands for this operation. If used, old accounts (that have not been used for some time) are first disabled. If they remain disabled for some time longer, they will be deleted. Recommended periods are 3 years before disabling, additional 2 years for deletion.
 
 A supervisor may manually disable an account for other reasons (like malicious behavior of the user) or to re-enable it (e.g., if a previously inactive user wants to attend more courses).
+
+### API tokens
+
