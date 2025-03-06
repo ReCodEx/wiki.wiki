@@ -34,3 +34,7 @@ It is usually a good idea to set up a separate group for each test, so that only
 
 ### Setting up an exam term
 
+A new exam term can be scheduled (or started immediately) on the *Exam Terms* page. In any case, an explicit end of the exam must be set a priori, so that students who lock themselves into the secure mode during the exam have a well-defined time when the lock ends.
+
+![image](https://github.com/user-attachments/assets/0f7f4251-a64a-4171-b059-2a0bdba2f8a3)
+
