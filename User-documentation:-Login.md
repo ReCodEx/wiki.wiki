@@ -32,3 +32,4 @@ A supervisor may manually disable an account for other reasons (like malicious b
 
 ### API tokens
 
+An authenticated user may create additional JWT tokens in the UI (at the user Settings page > Generate Application Token panel). This may be practical for applications that require access to the ReCodEx API via a script or when using [ReCodEx CLI](https://github.com/ReCodEx/cli).
