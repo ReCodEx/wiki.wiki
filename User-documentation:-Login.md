@@ -8,6 +8,8 @@ Each user should have exactly one user account, which may have associated multip
 - Local registration allows anyone with a valid email address to create an account. The address is verified in the process as the ReCodEx sends the verification token (link) via email. This option is considered vulnerable and disabled by default.
 - External registration is embedded in the authentication process. A new account is created if the external authentication process is completed successfully.
 
+A user who registered via external registration can also create a local login (user Settings page > Create local account button). This may be prudent in case your external authentication service is less reliable (so that the user has an alternative means to authenticate to the system).
+
 If the registration process fails, contact your course supervisor first. A supervisor can issue an invitation. If this option is not appropriate for some reason, contact the administrator of your ReCodEx instance.
 
 ### Other ways to get an account
