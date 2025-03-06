@@ -46,3 +46,11 @@ When the exam is being scheduled, a *lock type* needs to be selected which defin
 It is recommended to set the beginning time slightly later than the exam is expected to start since it can be edited until the exam starts. For the convenience, there is also a *Start Now* button which changes the beginning to the current time. Once the exam is started, only its end time may be edited. Once the exam terminates, it can no longer be edited and all the locks are released.
 
 ![image](https://github.com/user-attachments/assets/c896552c-3320-45d9-9ca8-01254416048c)
+
+### Locking students
+
+
+### Handling exam assignments
+
+
+### Students monitoring and unlocking
