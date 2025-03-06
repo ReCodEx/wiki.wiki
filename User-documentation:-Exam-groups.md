@@ -22,8 +22,8 @@ To prevent these scenarios, we need to ensure that,
 2) The student may not use internal shared resources (like shared network drives) which may be accessed by other students (so they can be used to share information). This includes their home drives if they are stored on a network, and another user can log outside the labs (using shared credentials) during the test.
 3) Hosting PCs have unique public IP addresses that do not change during the test so that we can use IP locks (accepting requests of a user from one address only) and duly log important user actions (from which PC they have been initiated).
 
+## Exam terms of a group
 
+ReCodEx provides a secure *exam mode* in the groups which can be initiated for the duration of a test. This mode can be initiated in any group with assignments (i.e., not in an organizational group), even repeatedly; however, only one exam can be scheduled or in progress at a time.
 
-
-
-## ReCodEx security features
+It is usually a good idea to set up a separate group for each test, so that only the test assignment and only the students attending that test term are present there; however, it can be arranged in a regular group used throughout the whole semester for home assignments as well. For the one-time exam groups, a special **Exam** flag can be set on the group Edit page.
