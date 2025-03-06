@@ -34,7 +34,14 @@ It is usually a good idea to set up a separate group for each test, so that only
 
 ### Setting up an exam term
 
-A new exam term can be scheduled (or started immediately) on the *Exam Terms* page. In any case, an explicit end of the exam must be set a priori, so that students who lock themselves into the secure mode during the exam have a well-defined time when the lock ends.
+A new exam term can be scheduled (or started immediately) on the *Exam Terms* page. In any case, an explicit end of the exam must be set a priori, so that students who lock themselves into the secure mode during the exam have a well-defined time when the lock ends. 
 
 ![image](https://github.com/user-attachments/assets/0f7f4251-a64a-4171-b059-2a0bdba2f8a3)
 
+When the exam is being scheduled, a *lock type* needs to be selected which defines the level of access the locked students will have.
+- **Strict** lock will prevent students from accessing any other group once they have locked in.
+- **Regular** lock will permit the students to access other groups, but only in read-only mode.
+
+It is recommended to set the beginning time slightly later than the exam is expected to start since it can be edited until the exam starts. For the convenience, there is also a *Start Now* button which changes the beginning to the current time.
+
+![image](https://github.com/user-attachments/assets/c896552c-3320-45d9-9ca8-01254416048c)
