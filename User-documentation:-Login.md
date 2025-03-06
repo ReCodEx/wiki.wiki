@@ -1,7 +1,7 @@
 Each user should have exactly one user account, which may have associated multiple logins (credentials for authentication). The account must have a unique email address. An account may have at most one login for each authentication service/option available.
 
 - Local login uses an email address (the same one associated with the account) and a password.
-- External logins use external authentication services (like CAS or OAuth).
+- External logins use external authentication services (like [CAS](https://github.com/ReCodEx/cas-auth-ext) or OAuth).
 
 ReCodEx uses JWT authentication tokens which are issued when the user is authenticated by one of the methods above. The token is stored both in cookies and local storage, so it is shared among the tabs/windows of your browser. However, multiple such tokens may exist for each user, so the user may stay logged in from multiple devices.
 
