@@ -10,7 +10,7 @@ Course supervisors:
 - Group management
 - Assignments
 - Code reviews
-- Exam groups
+- [[Exam groups|User documentation: Exam groups]]
 
 Advanced topics:
 - Creating exercises
