@@ -1,6 +1,24 @@
 # Documentation in PDF
 
-[[Login, registration, and user accounts|User documentation: Login]]
+General topics:
+- [[Login, registration, and user accounts|User documentation: Login]]
+
+Students:
+- Submitting solutions
+
+Course supervisors:
+- Group management
+- Assignments
+- Code reviews
+- Exam groups
+
+Advanced topics:
+- Creating exercises
+- Plagiarism detection
+
+Administrators:
+- Pipelines
+- TODO
 
 ---
 The following documents are mostly still valid, but we are in the process of replacing them with strictly Wiki-based pages.
