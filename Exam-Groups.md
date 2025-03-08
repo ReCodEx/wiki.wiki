@@ -2,7 +2,7 @@
 
 > Let's make the examination in ReCodEx as secure as possible.
 
-Maintaining a secure environment during coding tests is important for the fairness of grading. Unfortunately, working with ReCodEx gives students several opportunities for cheating which are difficult to detect even if the activity of the students is monitored closely by the teacher.
+Maintaining a secure environment during coding tests is important for fair grading. Unfortunately, working with ReCodEx gives students several opportunities for cheating, which is difficult to detect even if the teacher monitors the students' activity closely.
 
 ## Illicit scenarios
 
