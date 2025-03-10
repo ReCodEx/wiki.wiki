@@ -1,4 +1,22 @@
 # THIS PAGE IS BEING PREPARED
+## TLDR Quick Start
+
+A quick refresher/checklist for those who are already familiar with exam groups (recommended steps to follow):
+
+**Before exam:**
+- Prepare a new group (or choose an existing group) where the exam will take place.
+- Plan the exam (it is recommended to set the time slightly later than the actual planned start since the exam may be started prematurely by a click of a button).
+- Assign the exam exercise, configure it (also add the exam flag), and make sure it will not be visible (at least till the exam begins).
+- Add students to the group (or provide other means, how the students can join the group on their own).
+
+**The exam:**
+- Starts at scheduled time, or can be started early by a button.
+- Make sure every student has locked in.
+- Make the assignment visible (unless it becomes visible automatically at the beginning of the test).
+- You can end the exam prematurely if all students have finished.
+
+**After the exam:**
+
 
 ## About
 
@@ -35,7 +53,7 @@ It is usually a good idea to set up a separate group for each test, so that only
 
 ### Setting up an exam term
 
-A new exam term can be scheduled (or started immediately) on the *Exam Terms* page. In any case, an explicit end of the exam must be set a priori, so that students who lock themselves into the secure mode during the exam have a well-defined time when the lock ends. 
+A new exam term can be scheduled (or started immediately) on the *Exam Terms* page. In any case, an explicit end of the exam must be set a priori, so that students who lock themselves into the secure mode during the exam have a well-defined time when the lock ends. Please note that an exam may not take longer than **24 hours**.
 
 ![image](https://github.com/user-attachments/assets/0f7f4251-a64a-4171-b059-2a0bdba2f8a3)
 
