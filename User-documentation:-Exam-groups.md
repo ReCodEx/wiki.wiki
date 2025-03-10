@@ -63,6 +63,6 @@ The exam mode also affects the visibility of exam assignments. An assignment can
 
 When the group is in the exam mode (when the exam period started and has not finished yet), all exam assignments are not visible to students unless they lock themselves in the group. Before (and possibly after) the exam period, the teacher must rely on other means to hide the assignment from the students (e.g., by setting the assignment to become visible at the same time the exam period begins).
 
-**A more secure** approach could be to simply change the visibility state, once the teacher has verified all the students have locked themselves in. This recommendation is based on an incident where two students collaborated sitting at adjacent workstations (one student was able to show the assignment to another student who was not yet locked in).
+**A more secure** approach could be to simply change the visibility state of the assignment, once the teacher has verified all the students have locked themselves in. This recommendation is based on an incident where two students collaborated sitting at adjacent workstations (one student was able to show the assignment to another student who was not yet locked in).
 
 ### Students monitoring and unlocking
