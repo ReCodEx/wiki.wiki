@@ -1,6 +1,6 @@
 # THIS PAGE IS BEING PREPARED
 
-> If you are here for the first time, pleas skip ahead to the *About* section.
+> If you are here for the first time, please skip ahead to the *About* section.
 
 ## TLDR Quick Start
 
