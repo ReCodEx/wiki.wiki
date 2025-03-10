@@ -49,10 +49,11 @@ It is recommended to set the beginning time slightly later than the exam is expe
 
 ### Locking students
 
-When the exam begins, all students will see the following panel that informs them about the exam and allows them to lock themselves into the group.
+When the exam begins, all students will see the following panel that informs them about the exam and allows them to lock themselves into the group. The student must initiate the locking action since the client IP needs to be recorded. Once locked, no HTTP requests from other IP addresses (for that particular user) will be allowed. Furthermore, the access to other groups will be restricted based on the *lock type* (*strict* lock will prevent the student from visiting other groups, *regular* lock will allow access to other groups in read-only mode).
 
 ![image](https://github.com/user-attachments/assets/251a94d3-2fa1-4833-846c-3a21e44f7fef)
 
+The lock will automatically expire with the end of the exam. Please note that this might slightly inconvenience the students that left the exam early and wish to attend other obligations in ReCodEx so it is prudent to inform the students about this in advance.
 
 ### Handling exam assignments
 
