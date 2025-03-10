@@ -53,9 +53,16 @@ When the exam begins, all students will see the following panel that informs the
 
 ![image](https://github.com/user-attachments/assets/251a94d3-2fa1-4833-846c-3a21e44f7fef)
 
-The lock will automatically expire with the end of the exam. Please note that this might slightly inconvenience the students that left the exam early and wish to attend other obligations in ReCodEx so it is prudent to inform the students about this in advance.
+The lock will automatically expire with the end of the exam. Please note that this might slightly inconvenience the students that left the exam early and wish to attend other obligations in ReCodEx, so it is prudent to inform the students about this in advance.
 
 ### Handling exam assignments
 
+The exam mode also affects the visibility of exam assignments. An assignment can be marked as *exam assignment* on the assignment's Edit page.
+
+![image](https://github.com/user-attachments/assets/d25c283a-78ce-4884-a49f-22f784363d66)
+
+When the group is in the exam mode (when the exam period started and has not finished yet), all exam assignments are not visible to students unless they lock themselves in the group. Before (and possibly after) the exam period, the teacher must rely on other means to hide the assignment from the students (e.g., by setting the assignment to become visible at the same time the exam period begins).
+
+**A more secure** approach could be to simply change the visibility state, once the teacher has verified all the students have locked themselves in. This recommendation is based on an incident where two students collaborated sitting at adjacent workstations (one student was able to show the assignment to another student who was not yet locked in).
 
 ### Students monitoring and unlocking
