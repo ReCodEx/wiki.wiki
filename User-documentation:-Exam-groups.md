@@ -6,20 +6,20 @@
 
 A quick refresher/checklist for those who are already familiar with exam groups (recommended steps to follow):
 
-**Before exam:**
+**Before the exam:**
 - Prepare a new group (or choose an existing group) where the exam will take place.
 - Plan the exam (it is recommended to set the time slightly later than the actual planned start since the exam may be started prematurely by a click of a button).
 - Assign the exam exercise, configure it (also add the exam flag), and make sure it will not be visible (at least till the exam begins).
-- Add students to the group (or provide other means, how the students can join the group on their own).
+- Add students to the group (or provide other means for the students to join the group on their own).
 
 **The exam:**
-- Starts at scheduled time, or can be started early by a button.
+- Starts at the scheduled time, or can be started early by a button.
 - Make sure every student has locked in.
 - Make the assignment visible (unless it becomes visible automatically at the beginning of the test).
 - You can end the exam prematurely if all students have finished.
 
 **After the exam:**
-
+- The assignment is still visible and accessible to students (they can even submit solutions). It is advisable to align the assignment deadline with the end of the exam so submissions made after the exam can be easily distinguished.
 
 ## About
 
@@ -33,7 +33,7 @@ Security precautions implemented in ReCodEx specifically aim at scenarios where 
 
 - Student A (attending a test) shares apriori ReCodEx credentials (local login) with student B. Student B logs into the ReCodEx using the identity of A, reads the test assignment, and submits a solution instead of A. Student A merely pretends some activity in ReCodEx not to raise suspicion.
 - Student A uses the comments thread or submission of text files of some assignment in the past to communicate with student B so that B can render unsanctioned help.
-- Student B shares ReCodEx credentials with A who is attending a test. Student A logs under his own identity (to see the assignment) as well as under the identity of B (in a separate anonymous browser tab). Student A communicates the assignment (e.g., via comments thread) to B, B solves the assignment and submits it as a solution for a different assignment in a different group (receiving 0%, which usually means it will not draw any attention). Student A downloads the solution of B to the local disk and then submits it as a solution for the test assignment.
+- Student B shares ReCodEx credentials with A who is attending a test. Student A logs under his own identity (to see the assignment) as well as under the identity of B (in a separate anonymous browser tab). Student A communicates the assignment (e.g., via comments thread) to B, and B solves the assignment and submits it as a solution for a different assignment in a different group (receiving 0%, which usually means it will not draw any attention). Student A downloads the solution of B to the local disk and then submits it as a solution for the test assignment.
 
 To prevent these scenarios, we need to ensure that,
 - Student A can access ReCodEx only from the PC in the lab.
@@ -50,7 +50,7 @@ To prevent these scenarios, we need to ensure that,
 
 ReCodEx provides a secure *exam mode* in the groups which can be initiated for the duration of a test. This mode can be initiated in any group with assignments (i.e., not in an organizational group), even repeatedly; however, only one exam can be scheduled or in progress at a time.
 
-It is usually a good idea to set up a separate group for each test, so that only the test assignment and only the students attending that test term are present there; however, it can be arranged in a regular group used throughout the whole semester for home assignments as well. For the one-time exam groups, a special **Exam** flag can be set on the group Edit page (depicted below). The secure exam mode is not dependent on the **Exam** flag, the flag is merely an indicator that helps distinguish the groups apart.
+It is usually a good idea to set up a separate group for each test so that only the test assignment and only the students attending that test term are present there; however, it can be arranged in a regular group (a group used throughout the whole semester for home assignments) as well. For the one-time exam groups, a special **Exam** flag can be set on the group Edit page (depicted below). The secure exam mode is not dependent on the **Exam** flag, the flag is merely an indicator that helps distinguish the groups apart.
 
 ![image](https://github.com/user-attachments/assets/7ccebeda-086e-4f8b-b899-ef0f105f1289)
 
