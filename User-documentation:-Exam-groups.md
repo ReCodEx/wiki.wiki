@@ -65,9 +65,16 @@ When the exam is being scheduled, a *lock type* needs to be selected which defin
 - **Strict** lock will prevent students from accessing any other group once they have locked in.
 - **Regular** lock will permit the students to access other groups, but only in read-only mode.
 
-It is recommended to set the beginning time slightly later than the exam is expected to start since it can be edited until the exam starts. For convenience, there is also a *Start Now* button which changes the beginning to the current time. Once the exam is started, only its end time may be edited. Once the exam terminates, it can no longer be edited and all the locks are released.
+It is recommended to set the beginning time slightly later than the exam is expected to start since it can be edited until the exam starts. For convenience, there is also a *Start Now* button which changes the beginning to the current time.
 
 ![image](https://github.com/user-attachments/assets/c896552c-3320-45d9-9ca8-01254416048c)
+
+Once the exam is started, only its end time may be edited. There is also a *Terminate Now* button that quickly adjusts the exam end time to the current time.
+
+![image](https://github.com/user-attachments/assets/01daaaac-c043-4d44-a0e1-713856cb673e)
+
+Once the exam terminates, it can no longer be edited and all the locks are released. Hence, it is usually practical to set the exam end time with sufficient margin, especially since the teacher can cut it short with a single button.
+
 
 ### Locking students
 
@@ -87,6 +94,12 @@ When the group is in the exam mode (when the exam period started and has not fin
 
 **A more secure** approach could be to simply change the visibility state of the assignment, once the teacher has verified all the students have locked themselves in. This recommendation is based on an incident where two students collaborated sitting at adjacent workstations (one student was able to show the assignment to another student who was not yet locked in).
 
-**Automatic deadline and appearance time adjustments:** If an exam assignment has its deadline set at the exact same time the exam period is scheduled to end, the deadline is automatically adjusted whenever the exam end time is changed (even if 
+**Automatic deadline and appearance time adjustments:** If an exam assignment has its deadline set at the exact same time the exam period is scheduled to end, the deadline is automatically adjusted whenever the exam end-time is changed (even if the *Terminate Now* button is used). Analogically, if the exam assignment is scheduled to become visible to the students at the exact time the exam is scheduled to start, the assignment appearance time is automatically adjusted whenever the exam begin-time is edited (even when the *Start Now* button is used).
+
 
 ### Students monitoring and unlocking
+
+![image](https://github.com/user-attachments/assets/384c0886-20cd-4786-9c48-bc38c5c71334)
+
+
+### History
