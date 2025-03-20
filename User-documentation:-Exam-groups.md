@@ -103,3 +103,6 @@ When the group is in the exam mode (when the exam period started and has not fin
 
 
 ### History
+
+![image](https://github.com/user-attachments/assets/2f6d1fe0-0352-4101-9a33-98d0e52cfd71)
+
