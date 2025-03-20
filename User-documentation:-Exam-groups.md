@@ -2,7 +2,7 @@
 
 > If you are here for the first time, please skip ahead to the *About* section.
 
-## TLDR Quick Start
+## TLDR Quick Start 🏃🏻‍➡️
 
 A quick refresher/checklist for those who are already familiar with exam groups (recommended steps to follow):
 
@@ -19,9 +19,10 @@ A quick refresher/checklist for those who are already familiar with exam groups 
 - You can end the exam prematurely if all students have finished.
 
 **After the exam:**
-- The assignment is still visible and accessible to students (they can even submit solutions). It is advisable to align the assignment deadline with the end of the exam so submissions made after the exam can be easily distinguished.
+- The assignment is still visible and accessible to students (they can even submit solutions). It is advisable to align the assignment deadline with the end of the exam so submissions made after the exam can be easily distinguished. An alternative is to hide the assignment from the students after the exam.
+- In cases of suspicious behavior during the test, the system logs can be examined. The logs record all actions (at the API level) of every user (including their IP addresses). However, logs can be accessed only by admins, so the teachers need to enlist their cooperation.
 
-## About
+## About 💡
 
 > Motivation: Let's make the examination in ReCodEx as secure as possible.
 
@@ -46,7 +47,7 @@ To prevent these scenarios, we need to ensure that,
 3) Hosting PCs have unique public IP addresses that do not change during the test so that we can use IP locks (accepting requests of a user from one address only) and duly log important user actions (from which PC they have been initiated).
 4) Hosting PCs have reasonably accurate and synchronized local clocks. The permissions are checked at the ReCodEx server (based on the server time), of course, but the UI changes its appearance based on the local time during an exam, and it might be confusing when an operation is enabled by UI and subsequently prevented at the server.
 
-## Exam terms of a group
+## Exam terms of a group ✍️
 
 ReCodEx provides a secure *exam mode* in the groups which can be initiated for the duration of a test. This mode can be initiated in any group with assignments (i.e., not in an organizational group), even repeatedly; however, only one exam can be scheduled or in progress at a time.
 
@@ -64,26 +65,28 @@ When the exam is being scheduled, a *lock type* needs to be selected which defin
 - **Strict** lock will prevent students from accessing any other group once they have locked in.
 - **Regular** lock will permit the students to access other groups, but only in read-only mode.
 
-It is recommended to set the beginning time slightly later than the exam is expected to start since it can be edited until the exam starts. For the convenience, there is also a *Start Now* button which changes the beginning to the current time. Once the exam is started, only its end time may be edited. Once the exam terminates, it can no longer be edited and all the locks are released.
+It is recommended to set the beginning time slightly later than the exam is expected to start since it can be edited until the exam starts. For convenience, there is also a *Start Now* button which changes the beginning to the current time. Once the exam is started, only its end time may be edited. Once the exam terminates, it can no longer be edited and all the locks are released.
 
 ![image](https://github.com/user-attachments/assets/c896552c-3320-45d9-9ca8-01254416048c)
 
 ### Locking students
 
-When the exam begins, all students will see the following panel that informs them about the exam and allows them to lock themselves into the group. The student must initiate the locking action since the client IP needs to be recorded. Once locked, no HTTP requests from other IP addresses (for that particular user) will be allowed. Furthermore, the access to other groups will be restricted based on the *lock type* (*strict* lock will prevent the student from visiting other groups, *regular* lock will allow access to other groups in read-only mode).
+When the exam begins, all students will see the following panel that informs them about the exam and allows them to lock themselves into the group. The student must initiate the locking action since the client IP needs to be recorded. Once locked, no HTTP requests from other IP addresses (for that particular user) will be allowed. Furthermore, access to other groups will be restricted based on the *lock type* (*strict* lock will prevent the student from visiting other groups, *regular* lock will allow access to other groups in read-only mode).
 
 ![image](https://github.com/user-attachments/assets/251a94d3-2fa1-4833-846c-3a21e44f7fef)
 
-The lock will automatically expire with the end of the exam. Please note that this might slightly inconvenience the students that left the exam early and wish to attend other obligations in ReCodEx, so it is prudent to inform the students about this in advance.
+The lock will automatically expire at the end of the exam. Please note that this might slightly inconvenience the students who (physically) left the exam early and wish to attend other obligations in ReCodEx, so it is prudent to inform the students about this in advance.
 
 ### Handling exam assignments
 
-The exam mode also affects the visibility of exam assignments. An assignment can be marked as *exam assignment* on the assignment's Edit page.
+The exam mode also affects the visibility of exam assignments. Assignment can be marked as an *exam assignment* on the assignment's Edit page.
 
 ![image](https://github.com/user-attachments/assets/d25c283a-78ce-4884-a49f-22f784363d66)
 
-When the group is in the exam mode (when the exam period started and has not finished yet), all exam assignments are not visible to students unless they lock themselves in the group. Before (and possibly after) the exam period, the teacher must rely on other means to hide the assignment from the students (e.g., by setting the assignment to become visible at the same time the exam period begins).
+When the group is in the exam mode (when the exam period started and has not finished yet), all exam assignments are **not** visible to students **until** they lock themselves in the group. Before (and possibly after) the exam period, the teacher must rely on usual means (assignment configuration) to hide the assignment from the students (e.g., by setting the assignment to become visible at the same time the exam period begins).
 
 **A more secure** approach could be to simply change the visibility state of the assignment, once the teacher has verified all the students have locked themselves in. This recommendation is based on an incident where two students collaborated sitting at adjacent workstations (one student was able to show the assignment to another student who was not yet locked in).
+
+**Automatic deadline and appearance time adjustments:** If an exam assignment has its deadline set at the exact same time the exam period is scheduled to end, the deadline is automatically adjusted whenever the exam end time is changed (even if 
 
 ### Students monitoring and unlocking
