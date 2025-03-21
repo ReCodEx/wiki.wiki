@@ -1,8 +1,5 @@
-# THIS PAGE IS BEING PREPARED
-
-> If you are here for the first time, please skip ahead to the *About* section.
-
 ## TLDR Quick Start 🏃🏻‍➡️
+> If you are here for the first time, please skip ahead to the *About* section.
 
 A quick refresher/checklist for those who are already familiar with exam groups (recommended steps to follow):
 
