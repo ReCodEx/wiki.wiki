@@ -99,12 +99,16 @@ When the group is in the exam mode (when the exam period started and has not fin
 
 ### Students monitoring and unlocking
 
-During the exam, all locked students appear on a list visible on the Exam Terms page.
+During the exam, all locked students appear on a list visible on the Exam Terms page. This can help the teacher monitor, who is already locked in.
 
 ![image](https://github.com/user-attachments/assets/384c0886-20cd-4786-9c48-bc38c5c71334)
 
+Also, the teacher may unlock any student in case of a problem (like hardware malfunction) when the student needs to change location (swap devices). This is meant for very rare situations and it should be emphasized that the security may be compromised during the transition (after the user is locked and before he/she gets locked from another computer).
 
 ### History
 
+All exam terms where **at least one student got locked** in the group are recorded in the history. The past exams are listed on the Exam Terms page.
+
 ![image](https://github.com/user-attachments/assets/2f6d1fe0-0352-4101-9a33-98d0e52cfd71)
 
+By selecting a detail of the exam term in history, the list of all locked students appears displaying times where each student has locked. Empowered users are also allowed to see the IP address from which the lock was made.
