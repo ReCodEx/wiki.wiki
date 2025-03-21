@@ -33,3 +33,11 @@ A supervisor may manually disable an account for other reasons (like malicious b
 ### API tokens
 
 An authenticated user may create additional JWT tokens in the UI (at the user Settings page > Generate Application Token panel). This may be practical for applications that require access to the ReCodEx API via a script or when using [ReCodEx CLI](https://github.com/ReCodEx/cli).
+
+![image](https://github.com/user-attachments/assets/2420d9d3-74e9-4842-bdd3-98ef5c29c127)
+
+The tokens use different scopes (level of access) that further restrict allowed operations
+- **Master** - full scope allowed by the user's role (the same level you are using in the web application)
+- **Read-only** - full scope for all reading operations (useful for loading data from ReCodEx)
+- **Plagiarism detection** - special scope used for 3rd party tools that perform similar detection on submitted solutions (allowed downloading the solutions and uploading similarity results)
+- **Reference solutions** - access to exercises (read-only) and reference solutions (RW) for external assessment of the exercises' quality (e.g., whether an exercise can be solved by LLM).
