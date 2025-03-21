@@ -86,7 +86,7 @@ The lock will automatically expire at the end of the exam. Please note that this
 
 ### Handling exam assignments
 
-The exam mode also affects the visibility of exam assignments. Assignment can be marked as an *exam assignment* on the assignment's Edit page.
+Exam mode also affects exam assignments' visibility. Assignment can be marked as an *exam assignment* on the assignment's Edit page. This helps to manage assignment visibility (details below), but it is not mandatory (non-exam assignments will work as expected).
 
 ![image](https://github.com/user-attachments/assets/d25c283a-78ce-4884-a49f-22f784363d66)
 
@@ -98,6 +98,8 @@ When the group is in the exam mode (when the exam period started and has not fin
 
 
 ### Students monitoring and unlocking
+
+During the exam, all locked students appear on a list visible on the Exam Terms page.
 
 ![image](https://github.com/user-attachments/assets/384c0886-20cd-4786-9c48-bc38c5c71334)
 
