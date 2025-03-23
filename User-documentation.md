@@ -9,7 +9,7 @@ Students:
 Course supervisors:
 - Group management
 - Assignments
-- Code reviews
+- [[Code reviews|User documentation: Code reviews]]
 - [[Exam groups|User documentation: Exam groups]]
 
 Advanced topics:
