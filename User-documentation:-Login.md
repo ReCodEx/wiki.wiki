@@ -8,7 +8,7 @@ Each user should have exactly one user account, which may have associated multip
 
 ![image](https://github.com/user-attachments/assets/e903fe28-530d-4665-9876-a9ec89836719)
 
-ReCodEx uses JWT authentication tokens which are issued when the user is authenticated by one of the methods above. The token is stored both in cookies and local storage, so it is shared among the tabs/windows of your browser. However, multiple such tokens may exist for each user, so the user may stay logged in from multiple devices.
+ReCodEx uses JWT authentication tokens issued when the user is authenticated by one of the methods above. The token is stored both in cookies and local storage, so it is shared among the tabs/windows of your browser. However, multiple such tokens may exist for each user, so the user may stay logged in from multiple devices.
 
 A token (i.e., the user session) has an expiration time (set to 7 days by default). If a user uses the application regularly, the token is transparently renewed.
 
@@ -19,11 +19,11 @@ The *logout* operation only removes the token from the current browser, thus exp
 - Local registration allows anyone with a valid email address to create an account. The address is verified in the process as the ReCodEx sends the verification token (link) via email. This option is considered vulnerable and disabled by default.
 - External registration is embedded in the authentication process. A new account is created if the external authentication process is completed successfully.
 
+If the registration process fails, contact your course supervisor first. A supervisor can issue an invitation. If this option is not appropriate for some reason, contact the administrator of your ReCodEx instance.
+
 A user who registered via external registration can also create a local login (user Settings page > Create local account button). This may be prudent in case your external authentication service is less reliable (so that the user has an alternative means to authenticate to the system).
 
 ![image](https://github.com/user-attachments/assets/bc8dc636-bd89-421c-9272-3701aa3e9ed9)
-
-If the registration process fails, contact your course supervisor first. A supervisor can issue an invitation. If this option is not appropriate for some reason, contact the administrator of your ReCodEx instance.
 
 ### Other ways to get an account
 
