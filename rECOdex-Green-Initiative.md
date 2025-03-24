@@ -21,13 +21,14 @@ This should help us lower our carbon footprint whilst keeping our most beloved s
 ## Earning power credits 🔋
 
 - Riding an exercise bike with a power generator (dynamo).
-- Bringing in batteries charged with either solar, wind, or hydroelectric power.
-- Planting new trees (preferably in locations occupied by beavers).
+![image](https://github.com/user-attachments/assets/a16d303f-b03b-4f2e-a6f4-da80b05d0306)
 
+- Bringing in batteries charged with either solar, wind, or hydroelectric power.
 ![image](https://github.com/user-attachments/assets/9fd08232-4c47-4e33-98cf-62173543b139)
 
+- Planting new trees (preferably in locations occupied by beavers).
+![image](https://github.com/user-attachments/assets/b15dcbd0-d47f-48fe-919b-30c5d24a0e4d)
 
 - Breathing less during coding (a suggestion made by the BDSMFF club).
 - Helping nature in other ways (e.g., providing for a family of beavers which are exceptionally useful since they build dams).
-
 ![image](https://github.com/user-attachments/assets/0b9a60ec-e7ee-40e5-b26f-90746359f7fe)
