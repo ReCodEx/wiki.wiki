@@ -39,3 +39,5 @@ This should help us lower our carbon footprint whilst keeping our most beloved s
 - Helping nature in other ways (e.g., providing for a family of beavers which are exceptionally useful since they build dams).
 
 ![image](https://github.com/user-attachments/assets/0b9a60ec-e7ee-40e5-b26f-90746359f7fe)
+
+We are preparing more credit-earning options with our recycling initiative, which puts the best garbage collection algorithms into practice.
