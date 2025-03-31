@@ -67,4 +67,8 @@ A good example of such a project would be providing for a family of beavers. Thi
 
 The number of 🔋 credits received will be assessed individually for each project.
 
-♻️ We are preparing more credit-earning options with our recycling initiative, which puts the best garbage collection algorithms into practice.
+The list of credit-earning possibilities will undoubtedly grow in the future. For instance, we are preparing more credit-earning options with our recycling initiative, which puts the best garbage collection algorithms into practice ♻️.
+
+## Conclusion
+
+Have a nice green 1<sup>st</sup> April and keep recycling!
