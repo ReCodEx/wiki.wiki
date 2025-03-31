@@ -21,6 +21,10 @@ There are multiple ways students can earn these power credits.
 
 #### Riding an exercise bike with a power generator (dynamo)
 
+A bike generator can produce about 100W of energy. By our calculations, 5 minutes of intensive pedaling should earn one 🔋 credit. This option may also be an ideal choice for students who are looking for meaningful exercise.
+
+In addition, we are currently negotiating the possibility of combining the credits from Deep learning and P.E. courses. Students, who pass all the Deep learning assignments and compensate their power credits by 80% (or more) using the bike-generator option will automatically receive one P.E. credit as well.
+
 ![image](https://github.com/user-attachments/assets/a16d303f-b03b-4f2e-a6f4-da80b05d0306)
 
 - Bringing in batteries charged with either solar, wind, or hydroelectric power.
