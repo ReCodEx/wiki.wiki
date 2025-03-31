@@ -1,4 +1,7 @@
 # 🌳 Announcing New Green Initiative 🌳
+<img align="right" width="192" height="192" src="https://github.com/user-attachments/assets/a16d303f-b03b-4f2e-a6f4-da80b05d0306">
+
+![rECOdex](https://github.com/user-attachments/assets/e7140dc9-04b6-481d-9723-728653fa7719)
 
 ReCodEx is already green (at least the UI is), but we will rename it to r**ECO**dex to make it greener!
 
