@@ -4,23 +4,22 @@ ReCodEx is already green (at least the UI is), but we will rename it to r**ECO**
 
 It has come to our attention that the servers running ReCodEx consume too much energy, most of it generated from dirty sources like coal. When switching to rECOdex, the backend servers evaluating the assignments will be running solely on electricity from green sources.
 
+This should help us lower our carbon footprint whilst keeping our most beloved software running 💚. Furthermore, this should motivate the students to debug their code more thoroughly.
+
 ## The PLAN
 
-To achieve this, each exercise will be marked with 🔋(battery) symbols which will indicate, how much power its evaluation costs. As a rough estimate
-- 🔋 are simple Programming I assignments in Python
-- 🔋🔋 are more elaborate assignments in C++
-- 🔋🔋🔋 is likely to cover assignments in C# or Parallel programming course
-- 🔋🔋🔋🔋🔋+ will be reserved for ML assignments (e.g., in Deep learning course).
+To achieve this, each exercise will be marked with 🔋(battery) symbols which will indicate, how much power its evaluation costs. The exact number of batteries will be assigned based on elaborate measurements but as a rough guideline:
+- 1x🔋 - simple Programming I assignments in Python
+- 2x🔋 - more elaborate assignments in C++
+- 3x🔋 - assignments in C# or Parallel programming course
+- 5x🔋 (possibly more) - ML assignments (e.g., in the Deep learning course)
 
 Each student will have to compensate for the energy used to evaluate his/her submissions by paying the prescribed amount of 🔋 from their credit.
 There are multiple ways students can earn these power credits.
 
-This should help us lower our carbon footprint whilst keeping our most beloved software running. Furthermore, this should motivate the students to debug their code more thoroughly.
-
-
 ## Earning power credits 🔋
 
-- Riding an exercise bike with a power generator (dynamo).
+#### Riding an exercise bike with a power generator (dynamo)
 
 ![image](https://github.com/user-attachments/assets/a16d303f-b03b-4f2e-a6f4-da80b05d0306)
 
