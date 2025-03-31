@@ -37,11 +37,13 @@ The energy does not have to be provided instantly. Students can collect green en
 One fully-charged regular car battery (12V, 75Ah) will roughly correspond to one 🔋 credit. The students will have to provide a certificate that they live in a household equipped with solar panels, wind turbines, a dam with water turbines, or a similar green power source.
 
 
-#### Planting new trees (preferably in locations occupied by beavers)
+#### Planting new trees 
 
 <img align="right" width="192" height="192" src="https://github.com/user-attachments/assets/b15dcbd0-d47f-48fe-919b-30c5d24a0e4d">
 
-Since our main objective is to lower the carbon footprint, students may choose alternative ways that do not directly provide the electrical power, but rather remove the existing carbon from the atmosphere. The most straightforward option is to plant new trees which are very effective in scrubbing CO<sub>2</sub>.
+Since our main objective is to lower the carbon footprint, students may choose alternative ways that do not directly provide the electrical power, but rather remove the existing carbon from the atmosphere. The most straightforward option is to plant new trees which are very effective in scrubbing CO<sub>2</sub>. One newly planted tree will earn one 🔋 credit.
+
+The trees should be planted in locations where needed the most, such as city centers (that lack ecological diversity), forests being renewed after fires or other natural disasters, or locations occupied by beavers (since beavers are useful and will appreciate this very much).
 
 #### Breathing less during coding 
 
