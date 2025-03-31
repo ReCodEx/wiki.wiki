@@ -43,12 +43,16 @@ One fully-charged regular car battery (12V, 75Ah) will roughly correspond to one
 
 Since our main objective is to lower the carbon footprint, students may choose alternative ways that do not directly provide the electrical power, but rather remove the existing carbon from the atmosphere. The most straightforward option is to plant new trees which are very effective in scrubbing CO<sub>2</sub>.
 
-- Breathing less during coding (a suggestion made by the BDSMFF club).
+#### Breathing less during coding 
 
 <img align="right" width="192" height="192" src="https://github.com/user-attachments/assets/dea58443-a22e-4997-880b-ab4eb02d34ed">
 
-- Helping nature in other ways (e.g., providing for a family of beavers which are exceptionally useful since they build dams).
+(a suggestion made by the BDSMFF club)
+
+#### Helping nature in other ways 
 
 <img align="right" width="192" height="192" src="https://github.com/user-attachments/assets/0b9a60ec-e7ee-40e5-b26f-90746359f7fe">
+
+(e.g., providing for a family of beavers which are exceptionally useful since they build dams).
 
 ♻️ We are preparing more credit-earning options with our recycling initiative, which puts the best garbage collection algorithms into practice.
