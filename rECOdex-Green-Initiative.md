@@ -39,8 +39,9 @@ One fully-charged regular car battery (12V, 75Ah) will roughly correspond to one
 
 #### Planting new trees (preferably in locations occupied by beavers)
 
-
 <img align="right" width="192" height="192" src="https://github.com/user-attachments/assets/b15dcbd0-d47f-48fe-919b-30c5d24a0e4d">
+
+Since our main objective is to lower the carbon footprint, students may choose alternative ways that do not directly provide the electrical power, but rather remove the existing carbon from the atmosphere. The most straightforward option is to plant new trees which are very effective in scrubbing CO<sub>2</sub>.
 
 - Breathing less during coding (a suggestion made by the BDSMFF club).
 
@@ -50,4 +51,4 @@ One fully-charged regular car battery (12V, 75Ah) will roughly correspond to one
 
 <img align="right" width="192" height="192" src="https://github.com/user-attachments/assets/0b9a60ec-e7ee-40e5-b26f-90746359f7fe">
 
-We are preparing more credit-earning options with our recycling initiative, which puts the best garbage collection algorithms into practice.
+♻️ We are preparing more credit-earning options with our recycling initiative, which puts the best garbage collection algorithms into practice.
