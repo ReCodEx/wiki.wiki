@@ -50,7 +50,12 @@ The trees should be planted in locations where needed the most, such as city cen
 
 <img align="right" width="192" height="192" src="https://github.com/user-attachments/assets/dea58443-a22e-4997-880b-ab4eb02d34ed">
 
-(a suggestion made by the BDSMFF club)
+Another approach to lowering the carbon footprint in another way is to lower CO<sub>2</sub> emissions during coding. Basically, the students will be required to breathe less when solving home assignments.
+
+Unfortunately, it is far more difficult to measure how efficient this method will be and we are still firmly entrenched in the experimental phase. Once all these details are resolved, the appropriate ratio between holding-the-breath time and 🔋 credits will be computed.
+
+This method was suggested by the BDSMFF club. Members of this club have volunteered to handle the necessary measurements.
+
 
 #### Helping nature in other ways 
 
