@@ -21,28 +21,33 @@ There are multiple ways students can earn these power credits.
 
 #### Riding an exercise bike with a power generator (dynamo)
 
-<img align="right" width="256" height="256" src="https://github.com/user-attachments/assets/a16d303f-b03b-4f2e-a6f4-da80b05d0306">
+<img align="right" width="192" height="192" src="https://github.com/user-attachments/assets/a16d303f-b03b-4f2e-a6f4-da80b05d0306">
 
 A bike generator can produce about 100W of energy. By our calculations, 5 minutes of intensive pedaling should earn one 🔋 credit. This option may also be an ideal choice for students who are looking for meaningful exercise.
 
 In addition, we are currently negotiating the possibility of combining the credits from Deep learning and P.E. courses. Students, who pass all the Deep learning assignments and compensate their power credits by 80% (or more) using the bike-generator option will automatically receive one P.E. credit as well.
 
-![image](https://github.com/user-attachments/assets/a16d303f-b03b-4f2e-a6f4-da80b05d0306)
 
-- Bringing in batteries charged with either solar, wind, or hydroelectric power.
+#### Bringing in batteries charged with either solar, wind, or hydroelectric power
 
-![image](https://github.com/user-attachments/assets/9fd08232-4c47-4e33-98cf-62173543b139)
+<img align="right" width="192" height="192" src="https://github.com/user-attachments/assets/9fd08232-4c47-4e33-98cf-62173543b139">
 
-- Planting new trees (preferably in locations occupied by beavers).
+The energy does not have to be provided instantly. Students can collect green energy in batteries and then transport the batteries to the server room. The batteries will be accepted in the server room at Mala Strana on designated days. The students will be required to pick up the drained batteries once they have been used.
 
-![image](https://github.com/user-attachments/assets/b15dcbd0-d47f-48fe-919b-30c5d24a0e4d)
+One fully-charged regular car battery (12V, 75Ah) will roughly correspond to one 🔋 credit. The students will have to provide a certificate that they live in a household equipped with solar panels, wind turbines, a dam with water turbines, or a similar green power source.
+
+
+#### Planting new trees (preferably in locations occupied by beavers)
+
+
+<img align="right" width="192" height="192" src="https://github.com/user-attachments/assets/b15dcbd0-d47f-48fe-919b-30c5d24a0e4d">
 
 - Breathing less during coding (a suggestion made by the BDSMFF club).
 
-![image](https://github.com/user-attachments/assets/dea58443-a22e-4997-880b-ab4eb02d34ed)
+<img align="right" width="192" height="192" src="https://github.com/user-attachments/assets/dea58443-a22e-4997-880b-ab4eb02d34ed">
 
 - Helping nature in other ways (e.g., providing for a family of beavers which are exceptionally useful since they build dams).
 
-![image](https://github.com/user-attachments/assets/0b9a60ec-e7ee-40e5-b26f-90746359f7fe)
+<img align="right" width="192" height="192" src="https://github.com/user-attachments/assets/0b9a60ec-e7ee-40e5-b26f-90746359f7fe">
 
 We are preparing more credit-earning options with our recycling initiative, which puts the best garbage collection algorithms into practice.
