@@ -50,17 +50,21 @@ The trees should be planted in locations where needed the most, such as city cen
 
 <img align="right" width="192" height="192" src="https://github.com/user-attachments/assets/dea58443-a22e-4997-880b-ab4eb02d34ed">
 
-Another approach to lowering the carbon footprint in another way is to lower CO<sub>2</sub> emissions during coding. Basically, the students will be required to breathe less when solving home assignments.
+Another approach to lowering the carbon footprint in another way is to lower personal CO<sub>2</sub> emissions during coding. Basically, the students will be required to breathe less when solving home assignments.
 
-Unfortunately, it is far more difficult to measure how efficient this method will be and we are still firmly entrenched in the experimental phase. Once all these details are resolved, the appropriate ratio between holding-the-breath time and 🔋 credits will be computed.
+Unfortunately, it is far more difficult to measure how effective this method will be and we are still firmly entrenched in the experimental phase. Once all these details are resolved, the appropriate ratio between holding-the-breath time and 🔋 credits will be computed.
 
-This method was suggested by the BDSMFF club. Members of this club have volunteered to handle the necessary measurements.
+This method was suggested by the BDSMFF club and members of this club have volunteered to handle the necessary measurements.
 
 
 #### Helping nature in other ways 
 
 <img align="right" width="192" height="192" src="https://github.com/user-attachments/assets/0b9a60ec-e7ee-40e5-b26f-90746359f7fe">
 
-(e.g., providing for a family of beavers which are exceptionally useful since they build dams).
+There are many other ways how to help save the planet. The students may propose their own environmental projects. These projects may not reduce the carbon footprint, but they can compensate in different areas like saving biodiversity or reducing pollution.
+
+A good example of such a project would be providing for a family of beavers. This would include improving their habitat, protecting them from predators, or nursing the beaverlings.
+
+The number of 🔋 credits received will be assessed individually for each project.
 
 ♻️ We are preparing more credit-earning options with our recycling initiative, which puts the best garbage collection algorithms into practice.
