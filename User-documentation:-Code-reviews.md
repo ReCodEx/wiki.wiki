@@ -31,11 +31,16 @@ Once the review is closed (by clicking the *Close Review* button), an email noti
 
 A closed review may be reverted to the open state by the *Reopen Review* button, and it can also be deleted (erase button). Any such action sends a notification to the student, and it might create confusion, so these actions should be used only in special cases and explained to the student (e.g., in the Comments and Notes chat).
 
+![image](https://github.com/user-attachments/assets/5f8ca1a6-77ad-4ce5-be64-b00c6f3b8317)
+
+
 ### Review requests
+
+If a solution has no (closed) review, a student may request it (using the *Request Review* button). This is usually done to indicate which of the submitted solutions is the one that is ready for inspection. The review request is only a flag of a solution entity that should draw the attention of the teacher. Furthermore, a teacher can see a list of all review requests on the *Dashboard* page.
+
+The request review flag may also be set by any group admin, but such action should be first discussed with the student. Both the student and the teacher may also remove the flag (*Cancel Review Request*). The flag is removed automatically once a review is created **and closed**.
 
 
 ## Comment snippets
 
 ## E-mail notifications
-
-## Requesting reviews
