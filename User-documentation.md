@@ -1,5 +1,6 @@
 General topics:
 - [[Login, registration, and user accounts|User documentation: Login]]
+- [[ReCodEx fundamentals and terminology|User documentation: ReCodEx fundamentals and terminology]]
 
 Students:
 - Submitting solutions
