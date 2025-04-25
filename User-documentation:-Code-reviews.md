@@ -41,6 +41,19 @@ If a solution has no (closed) review, a student may request it (using the *Reque
 The request review flag may also be set by any group admin, but such action should be first discussed with the student. Both the student and the teacher may also remove the flag (*Cancel Review Request*). The flag is removed automatically once a review is created **and closed**.
 
 
-## Comment snippets
+## Comment and comment snippets
+
+Comments are added and edited by a simple form that appears right below the commented line. The comments are written in Markdown syntax. The *Issue* checkbox at the bottom is used to switch between *regular comments* and *issues* (as explained above).
+
+![image](https://github.com/user-attachments/assets/1975a218-a299-4ba8-9756-7d555fd4b92b)
+
+Once a comment is saved, the edit form can be reopened by the edit icon (yellow) or removed by the delete icon (red) right next to the author's name.
+
+![image](https://github.com/user-attachments/assets/a393aa8b-983c-4b8d-9696-d5b9c7abcbd0)
+
+
+### Snippets
+
+
 
 ## E-mail notifications
