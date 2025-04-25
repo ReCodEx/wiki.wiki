@@ -54,6 +54,16 @@ Once a comment is saved, the edit form can be reopened by the edit icon (yellow)
 
 ### Snippets
 
+Reviewing many solutions to the same assignment often reveals similar mistakes made by the students. Therefore, it might be useful to prepare Markdown comment fragments that explain the problem, which can be easily pasted into the comment form.
 
+For this purpose, the system offers *Comment snippets*. A user may keep up to 10 snippets stored in slots labeled by digits (so each slot can be easily saved/loaded by a keyboard shortcut during typing). When the comment form is opened, the following shortcuts operate the snippets:
+- `Ctrl+Alt+[num]` takes the selected text in the form and saves it into a snippet slot denoted `[num]`. E.g., `Ctrl+Alt+2` saves snippet #2. If no text is selected in the form, the whole comment is stored (unless the form is empty).
+- `Ctrl+[num]` inserts snippet `[num]` at the current cursor location. The insertion works similarly to pasting (`Ctrl+V`), so multiple snippets can be easily inserted into one comment.
+
+The blue icon below the comment input opens a dialog where the snippet slots can be managed in more detail.
+
+TODO -- picture
+
+The snippets are stored in the browser's [`localStorage`](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage). That means the snippets are persistent within the internal memory of the browser (on the host computer). Currently, the snippets are not stored on the server side (but this option is kept as a possibility for future improvements).
 
 ## E-mail notifications
