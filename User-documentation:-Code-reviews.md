@@ -14,8 +14,8 @@ TODO -- illustration of solutions with review icons
 
 A solution's review may be in 3 different states:
 - No review
-- Open review (comments are visible to and editable by teachers; not visible to the student yet).
-- Closed review (all comments become visible to the student; teachers may still add/edit comments, but each edit triggers a notification).
+- Open review (issues/comments are visible to and editable by teachers; not visible to the student yet).
+- Closed review (all issues and comments become visible to the student; teachers may still add/edit comments, but each edit triggers a notification).
 
 Newly created (submitted) solutions have no reviews. The review may be created by the *Start Review* button. There is also a *Mark as Reviewed* button, which technically creates a new review and immediately closes it without any comments. In this case, the empty review is merely a marker that the solution was checked by the teacher, but there is no need for any feedback.
 
