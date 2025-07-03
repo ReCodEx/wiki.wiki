@@ -15,4 +15,7 @@ Groups form a tree-like hierarchy. Each group has exactly one parent, except for
 
 ![image](https://github.com/user-attachments/assets/07c32885-19eb-47d4-a106-d42f8ec3ad14)
 
+![image](https://github.com/user-attachments/assets/14e50098-6649-4a23-b5de-784f662fc47b)
+
+
 The 1st level group (note that the root group is not visualized here) corresponds to a *Programming* course. The second level represents a semester (which is practical, so we can archive the entire semester at once), and the two groups at the third level correspond to two lab groups (one being taught on Friday, the other on Wednesday).
