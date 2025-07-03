@@ -37,3 +37,15 @@ Exercises
 
 Shadow assignments
 
+
+## Assignments and Solutions
+- Assignment vs Exercise
+- Creating an assignment (configs)
+- Solving an assignment
+
+
+## Creating exercises
+
+
+## Pipelines
+
