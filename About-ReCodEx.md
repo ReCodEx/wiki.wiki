@@ -1,3 +1,10 @@
 # This page is being prepared...
 
 ReCodEx is an open-source system for automated evaluation of coding assignments. It is being developed at [School of Computer Science](https://cs.mff.cuni.cz), [Faculty of Mathematics and Physics](https://www.mff.cuni.cz), [Charles University](https://cuni.cz) in Prague (Czechia). Its main objective is to assist with practical coding classes, evaluating lab assignments, homework, and lab tests.
+
+ReCodEx is implemented as a distributed application with a web interface. Its [core module]() implements business logic, manages data, coordinates submission evaluation, handles security, and exposes a REST API for both the client and all other modules. The [web client]() is a single-page application implemented in React. An additional [CLI application]() is provided to simplify scripting. Communication between the core module and [backend workers]() (which are responsible for evaluating the submissions) is handled by [a ZeroMQ broker](), which is also responsible for queuing the evaluation jobs. To provide a direct connection between the broker and web clients, a separate [Monitor] module is associated with the broker, providing a WebSocket API for progress reporting (so the UI can visualize the evaluation in real-time). The data are stored in a MySQL database, except for the files (submissions, testing data, ...), which are stored on the file system.
+
+
+## Course organization
+
+
