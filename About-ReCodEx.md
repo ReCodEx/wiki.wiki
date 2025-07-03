@@ -13,9 +13,27 @@ The key organizational entity in ReCodEx is called **group**. A group has member
 
 Groups form a tree-like hierarchy. Each group has exactly one parent, except for the root group (which corresponds to an **instance**, the institution that uses ReCodEx). Besides regular groups, ReCodEx also supports **organizational** groups, which cannot have members or assignments. Organizational groups act like folders in a file system (parents for other groups), so they help in creating the overall hierarchy. An example of group hierarchy is depicted on the following figure:
 
-![image](https://github.com/user-attachments/assets/07c32885-19eb-47d4-a106-d42f8ec3ad14)
-
 ![image](https://github.com/user-attachments/assets/14e50098-6649-4a23-b5de-784f662fc47b)
 
-
 The 1st level group (note that the root group is not visualized here) corresponds to a *Programming* course. The second level represents a semester (which is practical, so we can archive the entire semester at once), and the two groups at the third level correspond to two lab groups (one being taught on Friday, the other on Wednesday).
+
+Once a group is no longer needed (e.g., after the semester), it can be set into **archived** mode. Archived groups (and all their transitive sub-groups) are not being displayed in regular listings, but they can be listed on the *Archive* page. Archived groups (and all other entities directly linked to them) are read-only.
+
+
+### Selecting a group
+
+In the UI, a user needs to select a group for most interactions (e.g., to list its assignments, its members, ...). This is usually done on the *Dashboard* or the *instance page*. However, since this is a frequent operation, a quick selection can be performed by clicking the top panel, where the selected group is also displayed.
+
+![image](https://github.com/user-attachments/assets/dd0a7b43-463f-4768-ac9b-cd5bb39dbc41)
+
+
+### Group administration
+
+Admins
+
+### Exercises
+
+Exercises
+
+Shadow assignments
+
