@@ -53,7 +53,7 @@ Apart from automated assessment, ReCodEx also integrates means for the teachers 
 
 ![image](https://github.com/user-attachments/assets/a393aa8b-983c-4b8d-9696-d5b9c7abcbd0)
 
-- shadow assignments
+Finally, the group has a way to provide additional points for accomplishments that reach beyond ReCodEx (like active participation in the class). For this purpose, a teacher may assign **shadow assignments** in a group. A shadow assignment has a specification and the teacher may assign points for it (manually) to individual students, but the students do not submit anything into the system (thus nothing is automatically evaluated).
 
 
 ## Exercises
@@ -62,7 +62,6 @@ Apart from automated assessment, ReCodEx also integrates means for the teachers 
 - Runtime environments
 - Tests
 - HWG + limits
-
 
 
 ## Pipelines
