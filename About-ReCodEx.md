@@ -33,14 +33,19 @@ Administrators are special in two ways -- their names are also displayed in the 
 
 The **assignments** are instances of **exercises**, where an exercise is like a template for evaluation (holding the specification, tests, and resource limits), and an assignment adds additional group-specific constraints (like max. amount of points, or deadlines for students). When created, an assignment holds a copy of all exercise data, so it is not affected when exercise changes. However, changes in the exercise are indicated, and the teacher may synchronize the data (overwrite the assignment data with new exercise data).
 
-Page *Group Assignments* shows a list of assignments for both teachers and students. An assignment is hidden from students when created and must be explicitly set to a visible state (or has its visibility scheduled from a given time). Assignments also have one or two deadlines that the students must meet if they wish to receive points. Students may submit after the deadline (and their submissions are evaluated), but no points are awarded for them. An example of assignments from Arduino classes are depicted in the following:
+Page *Group Assignments* shows a list of assignments for both teachers and students. An assignment is hidden from students when created and must be explicitly set to a visible state (or has its visibility scheduled from a given time). Assignments also have one or two deadlines that the students must meet if they wish to receive points. Students may submit after the deadline (and their submissions are evaluated), but no points are awarded for them. An example of assignments from Arduino classes is depicted in the following:
 
 ![image](https://github.com/user-attachments/assets/85abadf3-9732-49cd-9869-ca30df2d8bd2)
 
-Students can access the assignment specification (rendered Markdown) and submit their solutions by uploading source code (or data) files.
+Students can access the assignment specification (rendered Markdown) and submit their solutions by uploading source code (or data) files. The specification, assignment details, submit button, and list of past submissions are conveniently located on the *Assignment Detail* page:
 
-- assignments list and creation
-- solution process
+![image](https://github.com/user-attachments/assets/1defb167-61ee-4450-9073-701ae2931a99)
+
+Once a solution is submitted by a student, it is immediately enqueued for evaluation. Once the evaluation is completed, the solution is graded (assigned points), and the student can inspect the results. Most notably, the results table summarizes the outcomes of individual tests (judge results and consumed resources). In case of judge failures, the student can read the log from the judge to get more detailed information on why the solution is not working properly (so the user can fix the solution and resubmit again). An example of test results, where two of three tests have failed (the judge indicated wrong outputs).
+
+![image](https://github.com/user-attachments/assets/246f5f1f-b197-4412-a653-5e5cb5075489)
+
+
 - points and point table
 - solution inspection, code reviews
 - shadow assignments
