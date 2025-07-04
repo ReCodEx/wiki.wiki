@@ -25,10 +25,19 @@ Teachers, who need to access the group, have to be associated with a group as
 - **administrators** (users with full control),
 - **supervisors** (who can manage only the students, assignments, and solutions),
 - or **observers** (read-only access).
+
 Administrators are special in two ways -- their names are also displayed in the group listings, and administrator privileges are transitively applied on all sub-groups (unlike supervisors or observers). The teachers' affiliations can be managed on the *Group Info* page.
 
 
 ## Solving assignments
+
+The **assignments** are instances of **exercises**, where an exercise is like a template for evaluation (holding the specification, tests, and resource limits), and an assignment adds additional group-specific constraints (like max. amount of points, or deadlines for students). When created, an assignment holds a copy of all exercise data, so it is not affected when exercise changes. However, changes in the exercise are indicated, and the teacher may synchronize the data (overwrite the assignment data with new exercise data).
+
+Page *Group Assignments* shows a list of assignments for both teachers and students. An assignment is hidden from students when created and must be explicitly set to a visible state (or has its visibility scheduled from a given time). Assignments also have one or two deadlines that the students must meet if they wish to receive points. Students may submit after the deadline (and their submissions are evaluated), but no points are awarded for them. An example of assignments from Arduino classes are depicted in the following:
+
+![image](https://github.com/user-attachments/assets/85abadf3-9732-49cd-9869-ca30df2d8bd2)
+
+Students can access the assignment specification (rendered Markdown) and submit their solutions by uploading source code (or data) files.
 
 - assignments list and creation
 - solution process
