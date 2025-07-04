@@ -27,21 +27,26 @@ Teachers, who need to access the group, have to be associated with a group as
 - or **observers** (read-only access).
 Administrators are special in two ways -- their names are also displayed in the group listings, and administrator privileges are transitively applied on all sub-groups (unlike supervisors or observers). The teachers' affiliations can be managed on the *Group Info* page.
 
-### Exercises
 
-Exercises
+## Solving assignments
 
-Shadow assignments
-
-
-## Assignments and Solutions
-- Assignment vs Exercise
-- Creating an assignment (configs)
-- Solving an assignment
+- assignments list and creation
+- solution process
+- points and point table
+- solution inspection, code reviews
+- shadow assignments
 
 
-## Creating exercises
+## Exercises
+
+- What is the exercise made of
+- Runtime environments
+- Tests
+- HWG + limits
+
 
 
 ## Pipelines
 
+
+## Other features
