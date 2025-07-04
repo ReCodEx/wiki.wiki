@@ -49,7 +49,10 @@ The overall correctness of the solution is computed as the (weighted) average of
 
 ![image](https://github.com/user-attachments/assets/1133ddf0-30ee-4dea-8c86-62f2590b2a0d)
 
-- solution inspection, code reviews
+Apart from automated assessment, ReCodEx also integrates means for the teachers to inspect the solutions. *Submitted files* page shows the contents of all files in one place and allows the teachers to compare them to other solutions (like the previously submitted solution of the same student) or conduct regular code reviews. In the code reviews, the teacher can comment on individual lines of code (similarly to code reviews in GitHub):
+
+![image](https://github.com/user-attachments/assets/a393aa8b-983c-4b8d-9696-d5b9c7abcbd0)
+
 - shadow assignments
 
 
