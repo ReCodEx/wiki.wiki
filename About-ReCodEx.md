@@ -41,12 +41,14 @@ Students can access the assignment specification (rendered Markdown) and submit 
 
 ![image](https://github.com/user-attachments/assets/1defb167-61ee-4450-9073-701ae2931a99)
 
-Once a solution is submitted by a student, it is immediately enqueued for evaluation. Once the evaluation is completed, the solution is graded (assigned points), and the student can inspect the results. Most notably, the results table summarizes the outcomes of individual tests (judge results and consumed resources). In case of judge failures, the student can read the log from the judge to get more detailed information on why the solution is not working properly (so the user can fix the solution and resubmit again). An example of test results, where two of three tests have failed (the judge indicated wrong outputs).
+Once a solution is submitted by a student, it is immediately enqueued for evaluation. Once the evaluation is completed, the solution is graded (assigned points), and the student can inspect the results. Most notably, the results table summarizes the outcomes of individual tests (judge results and consumed resources). In case of judge failures, the student can read the log from the judge to get more detailed information on why the solution is not working properly (so the user can fix the solution and resubmit again). An example of test results, where two of three tests have failed (the judge indicated wrong outputs):
 
 ![image](https://github.com/user-attachments/assets/246f5f1f-b197-4412-a653-5e5cb5075489)
 
+The overall correctness of the solution is computed as the (weighted) average of correctness values from individual tests. The points are computed simply by multiplying the correctness by max. points set for the given assignment (for solutions that are submitted before the deadline). The points may be overridden by the teacher, or additional bonus points may be awarded (e.g., points `1+2` indicate 1 point awarded from the evaluation and +2 bonus points awarded by the teacher). Points achieved from the best solutions are summarized on the *Group Students* page:
 
-- points and point table
+![image](https://github.com/user-attachments/assets/1133ddf0-30ee-4dea-8c86-62f2590b2a0d)
+
 - solution inspection, code reviews
 - shadow assignments
 
