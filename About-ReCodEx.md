@@ -15,21 +15,17 @@ Groups form a tree-like hierarchy. Each group has exactly one parent, except for
 
 ![image](https://github.com/user-attachments/assets/14e50098-6649-4a23-b5de-784f662fc47b)
 
-The 1st level group (note that the root group is not visualized here) corresponds to a *Programming* course. The second level represents a semester (which is practical, so we can archive the entire semester at once), and the two groups at the third level correspond to two lab groups (one being taught on Friday, the other on Wednesday).
+The 1st level group (note that the root group is not visualized here) corresponds to a *Programming* course. The second level represents a semester (which is practical, so we can archive all groups of a semester once it concludes), and the two groups at the third level correspond to two lab groups (one being taught on Friday, the other on Wednesday).
 
-Once a group is no longer needed (e.g., after the semester), it can be set into **archived** mode. Archived groups (and all their transitive sub-groups) are not being displayed in regular listings, but they can be listed on the *Archive* page. Archived groups (and all other entities directly linked to them) are read-only.
-
-
-### Selecting a group
-
-In the UI, a user needs to select a group for most interactions (e.g., to list its assignments, its members, ...). This is usually done on the *Dashboard* or the *instance page*. However, since this is a frequent operation, a quick selection can be performed by clicking the top panel, where the selected group is also displayed.
+In the UI, a user needs to select a group for most interactions (e.g., to list its assignments, its members, ...). This is usually done on the *Dashboard* or the *instance page*. However, since this is a frequent operation, a quick selection can be performed by clicking the top panel, where the selected group is also displayed. Let us note that the name in the figure is hierarchical (i.e., containing the names of parent groups, similarly to an absolute path to a file).
 
 ![image](https://github.com/user-attachments/assets/dd0a7b43-463f-4768-ac9b-cd5bb39dbc41)
 
-
-### Group administration
-
-Admins
+Teachers, who need to access the group, have to be associated with a group as
+- **administrators** (users with full control),
+- **supervisors** (who can manage only the students, assignments, and solutions),
+- or **observers** (read-only access).
+Administrators are special in two ways -- their names are also displayed in the group listings, and administrator privileges are transitively applied on all sub-groups (unlike supervisors or observers). The teachers' affiliations can be managed on the *Group Info* page.
 
 ### Exercises
 
