@@ -70,23 +70,26 @@ An exercise defines a list of tests. Each test is executed independently and con
 - execution (running the tested solution in a safe environment using test inputs and arguments)
 - judge (evaluating the results of an execution)
 
-The compilation can be skipped (in case of interpreted languages) or executed just once for all tests (if they share the compilation parameters). Execution is performed in a sandbox that measures and limits consumed time and memory. The result of the execution is collected either from stdout or a predefined file and passed to a judge. Judge is a script that verifies the correctness of the result and optionally yields a log that may help the user find the error. It can be anything from a common `diff` tool to a custom script provided by the teacher. An example of a test configuration is in the following figure:
+The compilation can be skipped (in case of interpreted languages) or executed just once for all tests (if they share the compilation parameters). Execution is performed in a sandbox that measures and limits consumed time and memory. The result of the execution is collected either from stdout or a predefined file and passed to a judge. Judge is a script that verifies the correctness of the result (usually by comparing it with a reference output) and optionally yields a log that may help the user find the error. It can be anything from a common `diff` tool to a custom script provided by the teacher. An example of a test configuration is in the following figure:
 
 ![image](https://github.com/user-attachments/assets/8ffb7ea5-7baf-4ac7-ac46-ae29569de873)
+
+### Runtime environments
 
 An exercise can be configured for multiple runtime environments (programming languages). Students may choose any of these languages to solve the assignment. Some courses aim at a single language (like Programming in C++), others (like the CS1 programming course or Algorithms and data structures) offer the students a choice. Some specialized environments (data-only, Haskell, ...) are not compatible with others (due to severe differences in test configurations), so they cannot be combined. A selection form with currently configured environments is depicted below:
 
 ![image](https://github.com/user-attachments/assets/7c5457f0-e9ed-4a30-b11f-7730c0544b60)
 
+### Limits
+
+An exercise is configured for a particular **hardware group**. The hardware group identifies a group of workers that can evaluate the assignment. Workers in the same group must share the same configuration of the environment (compiler versions, installed libraries) and have identical hardware (so the time measurements are comparable).
+
 ![image](https://github.com/user-attachments/assets/c95c7f1d-0004-4e68-a3f6-0988749d94a5)
 
+The exercise holds time and memory limits, which are set to be valid on the selected hardware group (usually based on measuring the performance of reference solutions). A time and memory limit needs to be set for every test in every runtime environment (as depicted in the previous figure).
 
-- What is the exercise made of
-- Runtime environments
-- Tests
-- HWG + limits
 
-## Pipelines
+# Pipelines
 
 
 ## Other features
