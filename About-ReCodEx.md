@@ -1,6 +1,6 @@
 # This page is being prepared...
 
-<img src="https://github.com/user-attachments/assets/62009d17-80c6-4f57-b510-fcd84a0f1dd0" width="50%" />
+<img src="https://github.com/user-attachments/assets/62009d17-80c6-4f57-b510-fcd84a0f1dd0" alt="ReCodEx logo" height="100" />
 
 ReCodEx is an open-source system for automated evaluation of coding assignments. It is being developed at [School of Computer Science](https://cs.mff.cuni.cz), [Faculty of Mathematics and Physics](https://www.mff.cuni.cz), [Charles University](https://cuni.cz) in Prague (Czechia). Its main objective is to assist with practical coding classes, evaluating lab assignments, homework, and lab tests.
 
