@@ -58,14 +58,28 @@ Finally, the group has a way to provide additional points for accomplishments th
 
 # Exercises
 
-An **exercise is a template for an assignment. It comprises the specification (text in Markdown), attachment files (which can be referenced from the specification), supplementary files (which can be used in tests), configuration for tests and limits (for time and memory), and reference solutions.
+An **exercise** is a template for an assignment. It comprises the specification (text in Markdown), attachment files (which can be referenced from the specification), supplementary files (which can be used in tests), configuration for tests and limits (for time and memory), and reference solutions.
 
 Each exercise is associated with at least one group (referred to as *group of residence*). The group of residents restricts which teachers can see (and assign) the exercise; in particular, only admins and supervisors of the group of residence (or any of its sub-groups) can do that. The expected utilization is that exercises of a particular course are associated with the top-level group representing the course, so they can be accessed in any sub-group (corresponding to a student's lab group) of that course. This way, exercises from different courses will not mix up, but sharing of an exercise is still possible (it can be placed in multiple groups of residence).
 
 
 ### Testing
 
-An exercise defines a list of tests. Each test is executed independently and contributes to the overall correctness score.
+An exercise defines a list of tests. Each test is executed independently and contributes to the overall correctness score. A test comprises the following steps:
+- compilation (for compiled languages)
+- execution (running the tested solution in a safe environment using test inputs and arguments)
+- judge (evaluating the results of an execution)
+
+The compilation can be skipped (in case of interpreted languages) or executed just once for all tests (if they share the compilation parameters). Execution is performed in a sandbox that measures and limits consumed time and memory. The result of the execution is collected either from stdout or a predefined file and passed to a judge. Judge is a script that verifies the correctness of the result and optionally yields a log that may help the user find the error. It can be anything from a common `diff` tool to a custom script provided by the teacher. An example of a test configuration is in the following figure:
+
+![image](https://github.com/user-attachments/assets/8ffb7ea5-7baf-4ac7-ac46-ae29569de873)
+
+An exercise can be configured for multiple runtime environments (programming languages). Students may choose any of these languages to solve the assignment. Some courses aim at a single language (like Programming in C++), others (like the CS1 programming course or Algorithms and data structures) offer the students a choice. Some specialized environments (data-only, Haskell, ...) are not compatible with others (due to severe differences in test configurations), so they cannot be combined. A selection form with currently configured environments is depicted below:
+
+![image](https://github.com/user-attachments/assets/7c5457f0-e9ed-4a30-b11f-7730c0544b60)
+
+![image](https://github.com/user-attachments/assets/c95c7f1d-0004-4e68-a3f6-0988749d94a5)
+
 
 - What is the exercise made of
 - Runtime environments
