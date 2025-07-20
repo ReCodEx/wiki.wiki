@@ -1,16 +1,21 @@
 This change log tracks the releases on our [pilot server](https://recodex.mff.cuni.cz/). Since ReCodEx is composed of many components, we also provide a table of component versions that work together in stable releases.
 
-The [sis-web-app](https://github.com/ReCodEx/SIS-ext-webapp) and [sis-core](https://github.com/ReCodEx/SIS-ext-core) are modules of SIS-CodEx extension that is used for data integration with CUNI [SIS](https://is.cuni.cz/studium/index.php). Non-CUNI users may simply ignore these modules.
+The [sis-web-app](https://github.com/ReCodEx/SIS-ext-webapp) and [sis-core](https://github.com/ReCodEx/SIS-ext-core) are modules of the SIS-CodEx extension that are used for data integration with [CUNI](https://cuni.cz/) [SIS](https://is.cuni.cz/studium/index.php). Non-CUNI users (i.e., practically everyone) may simply ignore these modules.
 
 | Date | [web-app](https://github.com/ReCodEx/web-app/releases) | [core-api](https://github.com/ReCodEx/api/releases) | [worker](https://github.com/ReCodEx/worker/releases) | [broker](https://github.com/ReCodEx/broker/releases) | [monitor](https://github.com/ReCodEx/monitor/releases) | [cleaner](https://github.com/ReCodEx/cleaner/releases) | [sis-web-app](https://github.com/ReCodEx/SIS-ext-webapp) | [sis-core](https://github.com/ReCodEx/SIS-ext-core) |
 | --- |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| 9.6.2025    |  v2.**17**.0 |  v2.**17.0** |  v1.9.0      |  v1.4.0  |  v1.1.1  |  v1.2.0  | v0.1.0     | v0.1.0     |
-| 16.4.2025   |  v2.**16.0** |  v2.16.**1** |  v1.9.0      |  v1.4.0  |  v1.1.1  |  v1.2.0  | v0.1.0     | v0.1.0     |
-| 1.4.2025    |  v2.15.**2** |  v2.**16**.0 |  v1.9.0      |  v1.4.0  |  v1.1.1  |  v1.2.0  | v0.1.0     | v0.1.0     |
-| 18.2.2025   |  v2.15.1     |  v2.15.0     |  v1.9.0      |  v1.4.0  |  v1.1.1  |  v1.2.0  | **v0.1.0** | **v0.1.0** |
-| 14.2.2025   |  v2.15.**1** |  v2.15.0     |  v1.9.0      |  v1.4.0  |  v1.1.1  |  v1.2.0  | ---        | ---        |
-| 13.2.2025   |  v2.**15**.0 |  v2.**15**.0 |  v1.9.0      |  v1.4.0  |  v1.1.1  |  v1.2.0  | ---        | ---        |
+| 20.7.2025   |  v2.17.0     |  v2.17.0     |  v1.9.**1**  |  v1.4.0  |  v1.**2.0**  |  v1.**3**.0  | v0.1.0     | v0.1.0     |
+| 9.6.2025    |  v2.**17**.0 |  v2.**17.0** |  v1.9.0      |  v1.4.0  |  v1.1.1      |  v1.2.0      | v0.1.0     | v0.1.0     |
+| 16.4.2025   |  v2.**16.0** |  v2.16.**1** |  v1.9.0      |  v1.4.0  |  v1.1.1      |  v1.2.0      | v0.1.0     | v0.1.0     |
+| 1.4.2025    |  v2.15.**2** |  v2.**16**.0 |  v1.9.0      |  v1.4.0  |  v1.1.1      |  v1.2.0      | v0.1.0     | v0.1.0     |
+| 18.2.2025   |  v2.15.1     |  v2.15.0     |  v1.9.0      |  v1.4.0  |  v1.1.1      |  v1.2.0      | **v0.1.0** | **v0.1.0** |
+| 14.2.2025   |  v2.15.**1** |  v2.15.0     |  v1.9.0      |  v1.4.0  |  v1.1.1      |  v1.2.0      | ---        | ---        |
+| 13.2.2025   |  v2.**15**.0 |  v2.**15**.0 |  v1.9.0      |  v1.4.0  |  v1.1.1      |  v1.2.0      | ---        | ---        |
 
+## 20.7.2025
+- Adding support for RHEL10-compatible builds.
+- **!! Monitor and Cleaner will support only el10 branch now !!** (user previous versions for el9)
+ 
 ## 9.6.2025
 - Improving visualization of locked (and unlocked) students during exams, adding translated IPs.
 - Adding swagger (OpenAPI) specification (now available at [https://recodex.github.io/api/](https://recodex.github.io/api/))
