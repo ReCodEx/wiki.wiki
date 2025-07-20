@@ -15,6 +15,7 @@ The [sis-web-app](https://github.com/ReCodEx/SIS-ext-webapp) and [sis-core](http
 ## 20.7.2025
 - Adding support for RHEL10-compatible builds.
 - **!! Monitor and Cleaner will support only el10 packages now !!** (user previous versions for el9)
+- Monitor and Cleaner were converted to modern Python .toml configuration (build and deployment).
  
 ## 9.6.2025
 - Improving visualization of locked (and unlocked) students during exams, adding translated IPs.
