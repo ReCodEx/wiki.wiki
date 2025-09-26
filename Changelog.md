@@ -13,7 +13,7 @@ The [sis-web-app](https://github.com/ReCodEx/SIS-ext-webapp) and [sis-core](http
 | 14.2.2025   |  v2.15.**1** |  v2.15.0     |  v1.9.0      |  v1.4.0  |  v1.1.1      |  v1.2.0      | ---        | ---        |
 | 13.2.2025   |  v2.**15**.0 |  v2.**15**.0 |  v1.9.0      |  v1.4.0  |  v1.1.1      |  v1.2.0      | ---        | ---        |
 
-## 26.9.2025**
+## 26.9.2025
 - SIS integration has been moved into an extension (removed from UI, deprecated in core-api).
 - SIS integration release 1.0: Now handling user data synchronization, joining groups (students), creating/binding groups from/to SIS events (teachers), and external attributes management (system admins).
 - Additional improvements in API endpoint annotations and parameter verifications.
