@@ -1,5 +1,7 @@
 Tato stránka obsahuje často kladené dotazy posbírané na MFF-UK. Obecný FAQ můžete nalézt [zde](https://github.com/ReCodEx/wiki/wiki/FAQ).
-Otázky jsou rozděleny do sekcí dle rolí uživatelů.
+Otázky jsou pro přehlednost rozděleny do několika kategorií.
+
+Pokud nenaleznete odpovědi zde, zkuste se prosím podívat do [uživatelské dokumentace](https://github.com/ReCodEx/wiki/wiki/User-documentation).
 
 ## Všichni uživatelé
 
@@ -31,6 +33,8 @@ Klikněte na odkaz pod přihlašovacím formulářem (*Obnovit své heslo*). Po 
 
 ## Studenti
 
+V první řadě bychom Vás rádi požádali, abyste vaše problémy, se kterými si neporadíte sami (ani po přečtení tohoto textu), řešili nejprve s vašim vyučujícím. Podporu kontaktujte až v případě, že vyučující nemůže daný problém vyřešit, případně nemáte jinou možnost. Děkujeme :)
+
 > **Proč po prvním přihlášení nevidím žádné skupiny?**
 
 Pokud váš předmět neuvádí jinak, přihlašování do skupin řeší modul *SIS Integrace*. V něm uvidíte seznam vašich rozvrhových listků a k nim navázaných ReCodEx skupin, do kterých se následně můžete přihlásit.
@@ -56,4 +60,33 @@ Selhání ve vyhodncení může mít několik důvodů, ty nejčastější jsou:
 
 Pokud je chyba v úloze nebo samotném systému, dojde po opravě k novému vyhodnocení vaší již odevzdané úlohy, takže není třeba odevzdávat znovu.
 
+
 ## Vyučující
+
+> **Jak funguje organizace skupin v ReCodExu?**
+
+Většina předmětů používá 3-úrovňovou hierarchii Skupina předmětu(ů) > Semestr > Cvičení (odpovídá rozvrhovému lístku). Skupiny cvičení jsou běžné skupiny (kam se přihlašují studenti a kde se zadávají úlohy), ostatní úrovně jsou organizační (studenti se tam nemůžou přihlásit). Skupiny předmětů (nejvyšší úroveň) slouží typicky také jako složka pro úlohy (ze kterých se se vytváří *zadané úlohy* ve skupinách cvičení). Skupina semestru se (společně s celým podstromem) po skončení semestru (resp. akademického roku) přesune do archivu.
+
+> **Začal semestr, ale stále nemám žádne skupiny pro cvičení, proč?**
+
+Skupiny pro jednotlivá cvičení vytvoříte v modulu *SIS integrace*, kde se vám nabídne seznam předmětů (rozvrhových lístků), které vyučujete. Buď můžete vyrobit novou skupinu v podstromě pod příslušným semestrem a předmětem, nebo můžete svázat rozvrhový lístek s již existující skupinou, kterou administrujete.
+
+> **Proč nevidím v nově vyrobené skupině žádné studenty?**
+
+Automatické načtení zapsaných studentů nám SIS neumožňuje. Studenti se můžou do vytvořených skupin hlásit také v modulu *SIS integrace* (kde vidí skupiny opodvídající jejich rozvrhovým lístkům).
+
+> **Jaký je rozdíl mezi administrátorem a vedoucím skupiny?**
+
+Administrátor má všechna práva na danou skupinu i podskupiny. Vedoucí nemůže manipulovat s vyučujícími ve skupině a toto právo se nedědí na podskupiny, jinak má stejná práva jako administrátor (může spravovat studenty, zadávat úkoly...). Vedoucí se také nezobrazuje v seznamu administrátorů (ve stromových zobrazeních skupin).
+
+> **Kdo je to pozorovatel skupiny?**
+
+Jedná se o roli uživatele ve skupine (jako je administrátor nebo vyučující). Pozorovatel vidí všechny informace skupiny, ale pouze v režimu pro čtení.
+
+> **Ze skupiny mi zmizel student, kam se poděl?**
+
+Ve výchozím nastavení se můžou studenti sami odhlásit ze skupiny (bez vědomí vyučujícího). Pokud je toto nežádoucí, upravte nastavení skupiny a zaškrtněte příznak *Zadržuje studenty*. U takové skupiny pak může odhlásit studenty pouze vyučující (administrátor/vedoucí).
+
+> **Co je to zkoušková skupina?**
+
+Jendá se pouze o příznak, který indikuje, že skupina slouží k jednorázovému testu/zkoušce (u skupiny se bude zobrazovat příslušná ikonka). Tento příznak je nezávíslý na nastavení [zkouškových termínů](https://github.com/ReCodEx/wiki/wiki/User-documentation%3A-Exam-groups), které lze plánovat i v normální skupině.
