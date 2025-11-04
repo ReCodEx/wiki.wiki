@@ -18,6 +18,7 @@
 
 ## Separate pages
 * [[Frequently Asked Questions|FAQ]]
+* Frequently Asked Questions (MFF-CUNI specific) [[EN|FAQ-mff-en]], [[CS|FAQ-mff-cs]]
 * [[Changelog]]
 * [[Logo]]
 * [[Runtime Environments]]
