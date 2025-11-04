@@ -47,6 +47,13 @@ Záleží na konfiguraci skupiny. Pokud nevidíte tlačitko pro odhlášení ze 
 
 ReCodEx je nástroj k odevzdávání (odladěných) řešení, ne pro online debugging. Počty odevdání mají limit, aby nemohlo dojít k přehlcení systémů. Také to má motivovat k tomu, abyste si svá řešení otestovali (nebo alespoň zkusili zkompilovat), než je odevzdáte. Pokud vám řešení dojdou, vyučující může stará (špatná) řešení smazat a tím vám přidat pokusy.
 
+> **Odevzdal jsem řešení, ale misto výsledků vidím, že řešení _selhalo_. Co dělám špatně?**
 
+Selhání ve vyhodncení může mít několik důvodů, ty nejčastější jsou:
+- Odevzdáváte jíné soubory, než máte. Ve zprávě se objeví hláška `File xxx is already defined by author of the exercise`, která indikuje soubor, který jste neměli odevzdat. Přečtěte si znovu zadání!
+- Chyba v nastavení úlohy. Neodevzdávejte znovu, ale kontaktujte vašeho vyučujícího.
+- Chyba backendu ReCodExu. Systém má kontinuální monitoring, takže je také možné, že na opravě problému se již pracuje. V každém příadě **neodevzdávejte** řešení znovu, ale kontaktujte vašeho vyučujícího, případně vyčkejte na opravu.
+
+Pokud je chyba v úloze nebo samotném systému, dojde po opravě k novému vyhodnocení vaší již odevzdané úlohy, takže není třeba odevzdávat znovu.
 
 ## Vyučující
