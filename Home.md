@@ -17,7 +17,7 @@
   * [[External Authenticators]] (authentication protocol)
 
 ## Separate pages
-* [[FAQ]]
+* [[FAQ|Frequently Asked Questions]]
 * [[Changelog]]
 * [[Logo]]
 * [[Runtime Environments]]
