@@ -5,7 +5,7 @@ Otázky jsou rozděleny do sekcí dle rolí uživatelů.
 
 > **Jak si založím účet?**
 
-Účet je studentům a zaměstnancům MFF (a vybraných dalších fakult) založen automaticky při prvním přihlášení pře CAS (*Přihlásit se pomocí externí služby*). Po přihlášení (přes CAS) hledejte na stránce *Nastavení* tlačítko *Vytvořit lokální účet*.
+Účet je studentům a zaměstnancům MFF (a vybraných dalších fakult) založen automaticky při prvním přihlášení pře CAS (*Přihlásit se pomocí externí služby*). 
 
 > **Autentizace CAS-em se podaří, ale účet se mi nevytvoří, co s tím?**
 
@@ -14,12 +14,26 @@ Problém je nejspíš ve vašich parametrech v CUNI LDAPu. Účty se vytváří 
 2. Kontaktujte vašeho vyučujícího u předmětu, který chcete studovat, a předejte mu kontaktní údaje (uveďte stejnou emailovou adresu, jako máte v SISu. Vyučující vám pošle pozvánku, na základě které si vytvoříte lokální účet.
 3. Pokud předchozí pravidlo nelze použít, obraťte se na podporu (`recodex@mff.cuni.cz`).
 
-
+Po vytvoření lokálního účtu je možné se přihlašovat i CASem (účty se automaticky spárují). Podmínkou je, aby lokální účet měl stejný email, jaký máte v CASu.
 
 > **Můžu dostat i lokální účet?**
 
-Ano a je to dobrý nápad. Pak se můžete přihlásit, i když nefunguje CAS. 
+Ano a je to dobrý nápad. Pak se můžete přihlásit, i když nefunguje CAS. Po přihlášení (přes CAS) hledejte na stránce *Nastavení* tlačítko *Vytvořit lokální účet*.
+
+> **Co když zapomenu heslo k lokálnímu účtu?**
+
+Klikněte na odkaz pod přihlašovacím formulářem (*Obnovit své heslo*). Po zadání vaší emailové adresy vám bude zaslán link pro jednorázovou změnu hesla.
+
 
 ## Studenti
+
+> **Proč po prvním přihlášení nevidím žádné skupiny?**
+
+Pokud váš předmět neuvádí jinak, přihlašování do skupin řeší modul *SIS Integrace*. V něm uvidíte seznam vašich rozvrhových listků a k nim navázaných ReCodEx skupin, do kterých se následně můžete přihlásit.
+
+> **Proč v SIS integrace u svého lísku nevidím žádné/ty správné skupiny?**
+
+Skupiny vytváří vyučující pro své předměty, obraťte se na něj. Je možné, že skupiny ještě nestihl vytvořit, případně používá jiný mechanismus přidávání studentů do skupiny (např. vám poslal pozvánku).
+
 
 ## Vyučující
