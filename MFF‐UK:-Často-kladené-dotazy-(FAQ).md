@@ -69,7 +69,7 @@ Většina předmětů používá 3-úrovňovou hierarchii Skupina předmětu(ů)
 
 > **Začal semestr, ale stále nemám žádne skupiny pro cvičení, proč?**
 
-Skupiny pro jednotlivá cvičení vytvoříte v modulu *SIS integrace*, kde se vám nabídne seznam předmětů (rozvrhových lístků), které vyučujete. Buď můžete vyrobit novou skupinu v podstromě pod příslušným semestrem a předmětem, nebo můžete svázat rozvrhový lístek s již existující skupinou, kterou administrujete.
+Skupiny pro jednotlivá cvičení vytvoříte v modulu *SIS integrace*, kde se vám nabídne seznam předmětů (rozvrhových lístků), které vyučujete. Buď můžete vyrobit novou skupinu v podstromě pod příslušným semestrem a předmětem, nebo můžete svázat rozvrhový lístek s již existující skupinou, kterou administrujete. Pokud ještě nemáte odpovídající skupiny pro předmět/semestr, kontaktujte podporu (`recodex@mff.cuni.cz`).
 
 > **Proč nevidím v nově vyrobené skupině žádné studenty?**
 
@@ -89,4 +89,4 @@ Ve výchozím nastavení se můžou studenti sami odhlásit ze skupiny (bez věd
 
 > **Co je to zkoušková skupina?**
 
-Jendá se pouze o příznak, který indikuje, že skupina slouží k jednorázovému testu/zkoušce (u skupiny se bude zobrazovat příslušná ikonka). Tento příznak je nezávíslý na nastavení [zkouškových termínů](https://github.com/ReCodEx/wiki/wiki/User-documentation%3A-Exam-groups), které lze plánovat i v normální skupině.
+Jedná se pouze o příznak, který indikuje, že skupina slouží k jednorázovému testu/zkoušce (u skupiny se bude zobrazovat příslušná ikonka). Tento příznak je nezávíslý na nastavení [zkouškových termínů](https://github.com/ReCodEx/wiki/wiki/User-documentation%3A-Exam-groups), které lze plánovat i v normální skupině.
