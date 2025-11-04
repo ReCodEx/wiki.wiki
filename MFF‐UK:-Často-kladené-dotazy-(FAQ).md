@@ -12,7 +12,7 @@ Pokud zde nenajdete odpovědi, zkuste se prosím podívat do [uživatelské doku
 > **Autentizace CASem se podaří, ale účet se mi nevytvoří, co s tím?**
 
 Problém je nejspíš ve vašich parametrech v CUNI LDAPu. Účty se vytvářejí jen běžným studentům a vyučujícím. Pokud jste jiným typem studenta (externista, CŽV, ...) nebo vyučujícího, postupujte následovně:
-1. Pokud jste běžným studentem na MFF, ověřte, že tomu tak je (např. nemáte přerušené studium). Pokud je problém zde, pokuste se o nápravu přes studijní oddělení.
+1. Pokud jste běžným studentem na MFF, ověřte, že tomu tak je i ve vašich záznamech (např. nemáte přerušené studium). Pokud je problém zde, pokuste se o nápravu přes studijní oddělení.
 2. Kontaktujte svého vyučujícího u předmětu, který chcete studovat, a předejte mu kontaktní údaje (uveďte stejnou e‑mailovou adresu jako máte v SISu). Vyučující vám pošle pozvánku, na základě které si vytvoříte lokální účet.
 3. Pokud předchozí pravidlo nelze použít, obraťte se na podporu (`recodex@mff.cuni.cz`).
 
@@ -74,6 +74,10 @@ Skupiny pro jednotlivá cvičení vytvoříte v modulu *SIS integrace*, kde se v
 > **Proč nevidím v nově vytvořené skupině žádné studenty?**
 
 Automatické načtení zapsaných studentů nám SIS neumožňuje. Studenti se mohou do vytvořených skupin hlásit také v modulu *SIS integrace* (kde vidí skupiny odpovídající jejich rozvrhovým lístkům).
+
+> **Můžu přidat studenty i jinak?**
+
+Studenty lze přidávat ručně jednoho po druhém (*Studenti ve skupině*, formulář *Přidat studenta*). Na stejném místě je možné *Pozvat k registraci* studenta, který ještě nemá účet v SISu (pokud má účet v CAS/LDAP, je nezbytné vyplnit mu stejnou emailovou adresu, aby mohly být účty později spárovány). Alternativní postup je vytvořit *Pozvánku* (odkaz), kterou lze studentům zaslat alternativními kanály (email, Mattermost, ...).
 
 > **Jaký je rozdíl mezi administrátorem a vedoucím skupiny?**
 
