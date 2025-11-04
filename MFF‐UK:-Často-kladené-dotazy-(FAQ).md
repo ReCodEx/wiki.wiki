@@ -24,6 +24,10 @@ Ano a je to dobrý nápad. Pak se můžete přihlásit, i když nefunguje CAS. P
 
 Klikněte na odkaz pod přihlašovacím formulářem (*Obnovit své heslo*). Po zadání vaší emailové adresy vám bude zaslán link pro jednorázovou změnu hesla.
 
+> **ReCodEx mi při přihlášení píše, že můj účet je zablokovaný!**
+
+Účty v ReCodExu po několika letech odstraňujeme a před-krokem k odstranění je nejprve zablokování účtu. Pokud jste se několik let nepřihlásili, je to nejspíše tento připad. Kontaktujte podporu (`recodex@mff.cuni.cz`) a požádejte o povolení účtu.
+
 
 ## Studenti
 
@@ -42,5 +46,7 @@ Záleží na konfiguraci skupiny. Pokud nevidíte tlačitko pro odhlášení ze 
 > **Proč máme jen X (obvykle 50) pokusů na odevzdání řešení? To není dost k odladění úlohy...**
 
 ReCodEx je nástroj k odevzdávání (odladěných) řešení, ne pro online debugging. Počty odevdání mají limit, aby nemohlo dojít k přehlcení systémů. Také to má motivovat k tomu, abyste si svá řešení otestovali (nebo alespoň zkusili zkompilovat), než je odevzdáte. Pokud vám řešení dojdou, vyučující může stará (špatná) řešení smazat a tím vám přidat pokusy.
+
+
 
 ## Vyučující
