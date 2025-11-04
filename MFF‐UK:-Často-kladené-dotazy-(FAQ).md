@@ -31,9 +31,16 @@ Klikněte na odkaz pod přihlašovacím formulářem (*Obnovit své heslo*). Po 
 
 Pokud váš předmět neuvádí jinak, přihlašování do skupin řeší modul *SIS Integrace*. V něm uvidíte seznam vašich rozvrhových listků a k nim navázaných ReCodEx skupin, do kterých se následně můžete přihlásit.
 
-> **Proč v SIS integrace u svého lísku nevidím žádné/ty správné skupiny?**
+> **Proč v SIS integrace u svého lísku nevidím žádné (resp. ty správné) skupiny?**
 
 Skupiny vytváří vyučující pro své předměty, obraťte se na něj. Je možné, že skupiny ještě nestihl vytvořit, případně používá jiný mechanismus přidávání studentů do skupiny (např. vám poslal pozvánku).
 
+> **Můžu se odhlásit ze skupiny?**
+
+Záleží na konfiguraci skupiny. Pokud nevidíte tlačitko pro odhlášení ze skupiny, pak to vyučující v dané skupině studentům neumožňuje. Pokud máte legitimní důvod (např. změna cvičení), požádejte vašeho vyučujícícho, aby vás ze skupiny odebral.
+
+> **Proč máme jen X (obvykle 50) pokusů na odevzdání řešení? To není dost k odladění úlohy...**
+
+ReCodEx je nástroj k odevzdávání (odladěných) řešení, ne pro online debugging. Počty odevdání mají limit, aby nemohlo dojít k přehlcení systémů. Také to má motivovat k tomu, abyste si svá řešení otestovali (nebo alespoň zkusili zkompilovat), než je odevzdáte. Pokud vám řešení dojdou, vyučující může stará (špatná) řešení smazat a tím vám přidat pokusy.
 
 ## Vyučující
