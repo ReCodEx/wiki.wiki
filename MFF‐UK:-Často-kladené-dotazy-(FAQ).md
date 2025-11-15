@@ -89,8 +89,12 @@ Jedná se o roli uživatele ve skupině (jako je administrátor nebo vyučujíc�
 
 > **Ze skupiny mi zmizel student, kam se poděl?**
 
-Ve výchozím nastavení se mohou studenti sami odhlásit ze skupiny (bez vědomí vyučujícího). Pokud je toto nežádoucí, upravte nastavení skupiny a zaškrtněte příznak *Zadržuje studenty*. U takové skupiny pak může odhlásit studenty pouze vyučující (administrátor/vedoucí).
+Ve výchozím nastavení se mohou studenti sami odhlásit ze skupiny (bez vědomí vyučujícího). Pokud je toto nežádoucí, upravte nastavení skupiny a zaškrtněte příznak *Zadržuje studenty*. U takové skupiny pak může odhlásit studenty pouze vyučující (administrátor/vedoucí). Studenta také můžete do skupiny snadno vrátit (a znovu uvidíte jeho odevzdná řešení a body, tyto údaje se při opuštění skupiny nemažou).
 
 > **Co je to zkoušková skupina?**
 
 Jedná se pouze o příznak, který indikuje, že skupina slouží k jednorázovému testu/zkoušce (u skupiny se bude zobrazovat příslušná ikonka). Tento příznak je nezávislý na nastavení [zkouškových termínů](https://github.com/ReCodEx/wiki/wiki/User-documentation%3A-Exam-groups), které lze plánovat i v normální skupině.
+
+> **Omylem jsem si smazal skupinu/úlohu**
+
+Není důvod k panice. Klíčové entity (skupiny, úlohy, zadané úlohy, ...) se nikdy přímo nemažou, ale pouze se v databázi označí jako smazané. Operaci je tedy možné vrátit zpět, ale vyžaduje to zásah administrátora systému. Pokud taková situace nastane, obraťte se co nejdříve na podporu (`recodex@mff.cuni.cz`) a poskytněte co nejvíce informací (co a kde jste smazali, kdy přibližně k tomu došlo, ...).
