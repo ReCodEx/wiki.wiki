@@ -98,3 +98,7 @@ Jedná se pouze o příznak, který indikuje, že skupina slouží k jednorázov
 > **Omylem jsem si smazal skupinu/úlohu. Jde to zachránit?**
 
 Není důvod k panice. Klíčové entity (skupiny, úlohy, zadané úlohy, ...) se nikdy přímo nemažou, ale pouze se v databázi označí jako smazané. Operaci je tedy možné vrátit zpět, ale vyžaduje to zásah administrátora systému. Pokud taková situace nastane, obraťte se co nejdříve na podporu (`recodex@mff.cuni.cz`) a poskytněte co nejvíce informací (co a kde jste smazali, kdy přibližně k tomu došlo, ...).
+
+> **Často řeším hromadné operace v ReCodExu. Jak se neuklikat k smrti?**
+
+ReCodEx má klasické REST API, které je [zdokumentované](https://recodex.github.io/api/). Vedle toho nabízíme [knohovnu pro Python](https://github.com/ReCodEx/pylib) a její nadstavbu pro příkazovou řádku [CLI](https://github.com/ReCodEx/cli). S jejich pomocí můžete řadu operací automatizovat skripty v Pythonu nebo Bashi. Pro ladění je vhodné si skripty zkoušet na naší [testovací instanci ReCodExu](https://recodex-test.ms.mff.cuni.cz/), kam se každou noc překopírují data z ostrého prostředí.
