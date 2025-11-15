@@ -95,6 +95,6 @@ Ve výchozím nastavení se mohou studenti sami odhlásit ze skupiny (bez vědom
 
 Jedná se pouze o příznak, který indikuje, že skupina slouží k jednorázovému testu/zkoušce (u skupiny se bude zobrazovat příslušná ikonka). Tento příznak je nezávislý na nastavení [zkouškových termínů](https://github.com/ReCodEx/wiki/wiki/User-documentation%3A-Exam-groups), které lze plánovat i v normální skupině.
 
-> **Omylem jsem si smazal skupinu/úlohu**
+> **Omylem jsem si smazal skupinu/úlohu. Jde to zachránit?**
 
 Není důvod k panice. Klíčové entity (skupiny, úlohy, zadané úlohy, ...) se nikdy přímo nemažou, ale pouze se v databázi označí jako smazané. Operaci je tedy možné vrátit zpět, ale vyžaduje to zásah administrátora systému. Pokud taková situace nastane, obraťte se co nejdříve na podporu (`recodex@mff.cuni.cz`) a poskytněte co nejvíce informací (co a kde jste smazali, kdy přibližně k tomu došlo, ...).
