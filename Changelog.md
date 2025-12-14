@@ -4,6 +4,7 @@ The [sis-web-app](https://github.com/ReCodEx/SIS-ext-webapp) and [sis-core](http
 
 | Date | [web-app](https://github.com/ReCodEx/web-app/releases) | [core-api](https://github.com/ReCodEx/api/releases) | [worker](https://github.com/ReCodEx/worker/releases) | [broker](https://github.com/ReCodEx/broker/releases) | [monitor](https://github.com/ReCodEx/monitor/releases) | [cleaner](https://github.com/ReCodEx/cleaner/releases) | [sis-web-app](https://github.com/ReCodEx/SIS-ext-webapp) | [sis-core](https://github.com/ReCodEx/SIS-ext-core) |
 | --- |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| 14.12.2025  |  v2.**19**.0 |  v2.**19**.0 |  v1.9.1      |  v1.4.0  |  v1.2.0      |  v1.3.0      | v1.0.0     | v1.0.0     |
 | 26.9.2025   |  v2.**18**.0 |  v2.**18**.0 |  v1.9.1      |  v1.4.0  |  v1.2.0      |  v1.3.0      | **v1.0.0** | **v1.0.0** |
 | 20.7.2025   |  v2.17.0     |  v2.17.0     |  v1.9.**1**  |  v1.4.0  |  v1.**2.0**  |  v1.**3**.0  | v0.1.0     | v0.1.0     |
 | 9.6.2025    |  v2.**17**.0 |  v2.**17.0** |  v1.9.0      |  v1.4.0  |  v1.1.1      |  v1.2.0      | v0.1.0     | v0.1.0     |
@@ -12,6 +13,44 @@ The [sis-web-app](https://github.com/ReCodEx/SIS-ext-webapp) and [sis-core](http
 | 18.2.2025   |  v2.15.1     |  v2.15.0     |  v1.9.0      |  v1.4.0  |  v1.1.1      |  v1.2.0      | **v0.1.0** | **v0.1.0** |
 | 14.2.2025   |  v2.15.**1** |  v2.15.0     |  v1.9.0      |  v1.4.0  |  v1.1.1      |  v1.2.0      | ---        | ---        |
 | 13.2.2025   |  v2.**15**.0 |  v2.**15**.0 |  v1.9.0      |  v1.4.0  |  v1.1.1      |  v1.2.0      | ---        | ---        |
+
+
+## 14.12.2025
+- Merging supplementary and attachment files into exercise files (attachment files are deprecated, old links work for now, but they will be removed in the future)
+- Creating exercise file links as a replacement for attachment files (each link has a unique `key` and occurrences of `%%key%%` in the exercise/assignment texts are replaced with proper download links in the webapp)
+- Enabling partial assignment sync from the exercise (texts and configuration can now be synced separately)
+- Better editor for larger markdown text (assignment specification) and allowing fallback to simple <textarea>
+- Various minor visual and ux improvements, enabling new C# projects in webapp forms, custom FAQ sites
+- Adding cookie-based authentication to simplify ACL checking for in-browser file downloads
+- Dependency upgrades for core and webapp modules, new Adminer version
+- Webapp is dropping support of Node.js 20 (only 22+ is supported now)
+
+### Important migration notes for v2.19:
+
+Before continuing, please do not forget to perform database migration (`./bin/console migrations:migrate`) as usual.
+
+**1. Please, update your configuration:**
+In `<ReCodEx-core-api-root>/app/config/config.local.neon`, add a new parameter under `parameters` -> `accessManager` as follows:
+```
+    tokenCookieName: 'recodex_accessToken'
+```
+The value of the parameter needs to be combined as the key specified in your web-app `env.json` config under the `PERSISTENT_TOKENS_KEY_PREFIX` key (the default is `recodex`) and `_accessToken` suffix. This modification is necessary to enable cookie-based authentication, which is required for the proper download of the new exercise file attachments (implemented by the exercise file links mechanism) when restrictions on authenticated users are imposed by the links.
+
+**2. Additional migration of the attachment files** into exercise files with appropriate links is necessary. This will not only update data in the database, but also copy necessary files in the file storage (from attachments to hash storage) as well.
+Please note that **attachment files are now deprecated** and will be removed in future versions.
+
+The following command was implemented to facilitate the file migration:
+```
+./bin/console exercises:convert-attachments
+```
+When executed without additional parameters, the command will assess the situation, but not perform any modifications. When ready, execute it with `--forReal` option, which will actually make the changes.
+Important additional options you might want to provide:
+- `--apiBase https://<your.recodex.domain>/api` -- This is important, especially if performing a test migration on a server, where the data from your production are copied, but the testing server has a different domain in the configuration. If the right API URL (that is used in attachment file links) is set in the ReCodEx core-api module configuration, this argument is not necessary.
+- `--missingLog ~/rex-missing.csv` -- saves a CSV report with missing attachment files to the given file path, so it can be processed later (the users may be informed).
+- `--invalidLog ~/rex-invalid.csv` -- saves a CSV report about invalid file links used in the exercise texts to the given file path, so it can be processed later (the users may be informed).
+- `--notSyncedLog ~/rex-notsync.csv` -- saves a CSV report listing assignments that are not synchronized (and their exercises have attachment files) to the given file path, so it can be processed later (the users may be informed).
+- Additionally, arguments `-v`, `-vv`, or `-vvv` can be used to increase the verbosity of the output (recommended at least for the trial run).
+
 
 ## 26.9.2025
 - SIS integration has been moved into an extension (removed from UI, deprecated in core-api).
