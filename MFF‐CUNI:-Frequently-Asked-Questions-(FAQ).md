@@ -7,28 +7,28 @@ If you cannot find the answer here, please check the [user documentation](https:
 
 > **How do I create an account?**
 
-Accounts for students and employees of MFF (and selected other faculties) are created automatically on your first login via CAS (*Sign in using an external service*).
+Accounts for students and employees of MFF (and selected other faculties) are created automatically on your first login via CAS (*Sign in by external authenticator*).
 
 > **CAS authentication succeeds, but my account is not created. What should I do?**
 
-The problem is most likely in your attributes in the CUNI LDAP directory. Accounts are created only for regular students and teachers. If you are a different type of student (external, lifelong learning, ...) or a different type of teacher, proceed as follows:
-1. If you are a regular student at MFF, verify that this is also true in your records (e.g., that your studies are not interrupted). If the issue is there, try to resolve it via the study department.
-2. Contact the teacher of the course you want to take and provide your contact details (use the same e‑mail address as in SIS). The teacher will send you an invitation based on which you can create a local account.
+The problem is most likely in your attributes in the CUNI LDAP directory. Accounts are created only for regular students and teachers. If you are a different type of student (Erasmus intern, lifelong learning, ...) or a different type of employee, proceed as follows:
+1. If you are a regular student at MFF, verify that this is also true in your records (e.g., that your studies are not interrupted). If the issue is there, try to resolve it via the study office.
+2. Contact the teacher of the course you want to take and provide your contact details (use the same e‑mail address as in SIS). The teacher will send you an invitation, based on which you can create a local account.
 3. If the previous rule cannot be applied, contact support (`recodex@mff.cuni.cz`).
 
 After creating a local account, you can also log in via CAS (the accounts will be paired automatically). The local account must use the same e‑mail address as your CAS account.
 
 > **Can I also get a local account?**
 
-Yes, and it is a good idea. You can then log in even if CAS is down. After signing in (via CAS), look for the *Create a local account* button on the *Settings* page.
+Yes, and it is a good idea. You can then log in even if CAS is down. After signing in (via CAS), look for the *Create local account* button on the *Settings* page.
 
 > **What if I forget the password for my local account?**
 
 Click the link below the sign-in form (*Reset your password*). After entering your e‑mail address, you will be sent a one-time link to change your password.
 
-> **ReCodEx says my account is blocked when I try to sign in!**
+> **ReCodEx says my account is disabled when I try to sign in!**
 
-We remove accounts in ReCodEx after several years; as a first step before removal, we block the account. If you have not signed in for years, this is the most likely reason. Contact support (`recodex@mff.cuni.cz`) and ask to have your account unblocked.
+We remove accounts in ReCodEx after several years of inactivity. The first step before removal is disabling the account. If you have not signed in for years, this is the most likely reason. Contact support (`recodex@mff.cuni.cz`) and ask to have your account enabled.
 
 
 ## Students
@@ -37,24 +37,24 @@ First of all, we would like to ask you to discuss any issues you cannot solve yo
 
 > **Why don’t I see any groups after my first login?**
 
-Unless your course says otherwise, group enrollment is handled by the *SIS integration* module. There you will see the list of your timetable sheets and the corresponding ReCodEx groups, which you can then join.
+Unless your course says otherwise, group enrollment is handled by the *SIS integration* module. There you will see the list of your SIS scheduling events and the corresponding ReCodEx groups, which you can then join.
 
-> **Why don’t I see any groups (or the correct ones) for my sheet in SIS integration?**
+> **Why don’t I see any/appropriate groups at my scheduling events in SIS integration?**
 
-Groups are created by the teacher for their course—please contact them. It is possible they have not created the groups yet, or they use a different mechanism to add students to a group (e.g., they sent you an invitation).
+Groups are created by the teacher for their course — please contact them. It is possible they have not created the groups yet, or they use a different mechanism to add students to a group (e.g., they sent you an invitation).
 
 > **Can I leave a group?**
 
-It depends on the group configuration. If you do not see a button to leave the group, the teacher has not enabled this for students in that group. If you have a legitimate reason (e.g., you are changing tutorial sessions), ask your teacher to remove you from the group.
+It depends on the group configuration. If you do not see a button to leave the group, the teacher has not enabled this for students in that group. If you have a legitimate reason (e.g., you are changing seminars), ask your teacher to remove you from the group.
 
 > **Why do we only have X (usually 50) submission attempts? That’s not enough to debug the assignment...**
 
 ReCodEx is a tool for submitting (debugged) solutions, not for online debugging. The number of submissions is limited to prevent overloading the system. It is also meant to motivate you to test (or at least compile) your solution before submitting it. If you run out of attempts, the teacher can delete old (incorrect) submissions, which effectively gives you more attempts.
 
-> **I submitted my solution, but instead of results I see that the solution _failed_. What am I doing wrong?**
+> **I submitted my solution, but instead of results, I see that the solution _failed_. What am I doing wrong?**
 
 Evaluation can fail for several reasons; the most common are:
-- You are submitting files you are not supposed to. The report will contain a message like `File xxx is already defined by author of the exercise`, indicating a file that you should not have submitted. Read the assignment again.
+- You are submitting files you are not supposed to. The report will contain a message like `File xxx is already defined by the author of the exercise`, indicating a file that you should not have submitted. Read the assignment specification again.
 - The assignment is misconfigured. Do not submit again; contact your teacher.
 - A ReCodEx backend issue. The system is continuously monitored, so it is also possible that a fix is already in progress. In any case, **do not submit again**; contact your teacher, or wait for the fix.
 
