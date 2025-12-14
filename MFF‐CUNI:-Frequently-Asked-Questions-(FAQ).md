@@ -65,35 +65,35 @@ If the issue is in the assignment or the system itself, the already submitted so
 
 > **How does group organization work in ReCodEx?**
 
-Most courses use a three-level hierarchy: Course group > Semester > Tutorial group (corresponding to a timetable sheet). Tutorial groups are regular groups (students join them and assignments are created there); the other levels are organizational (students cannot join them). Course groups (the top level) typically also serve as a folder for assignments (from which *assigned exercises* are created in tutorial groups). After the semester (or academic year) ends, the semester group (together with its whole subtree) is moved to the archive.
+Most courses use a three-level hierarchy: Course > Semester > Lab group (corresponding to scheduling events from SIS). Lab groups are regular groups (students join them and assignments are created there); the other levels are organizational (students cannot join them). Course groups (the top level) typically also serve as a folder for exercises (from which *assignments* are created in lab groups). After the semester (or academic year) ends, the semester group (together with its whole subtree) is moved to the archive.
 
 > **The semester has started, but I still have no tutorial groups. Why?**
 
-You create tutorial groups in the *SIS integration* module, where you will see the list of courses (timetable sheets) you teach. You can either create a new group under the appropriate semester and course subtree, or link a timetable sheet to an existing group that you administer. If you still do not have the corresponding groups for the course/semester, contact support (`recodex@mff.cuni.cz`).
+You create tutorial groups in the *SIS integration* module, where you will see the list of courses (SIS scheduling events) you teach. You can either create a new group under the appropriate semester-course subtree or link a scheduling event to an existing group that you administer. If you do not have the corresponding parent groups for the course/semester, contact system support (`recodex@mff.cuni.cz`).
 
 > **Why don’t I see any students in a newly created group?**
 
-SIS does not allow us to automatically load enrolled students. Students can join the created groups themselves via the *SIS integration* module (where they see the groups corresponding to their timetable sheets).
+SIS does not allow us to automatically load enrolled students. Students can join the created groups themselves via the *SIS integration* module (where they see the groups corresponding to their scheduling events).
 
 > **Can I add students in another way?**
 
-You can add students manually one by one (*Students in group*, the *Add student* form). In the same place, you can also *Invite to registration* a student who does not yet have an account in SIS (if they have a CAS/LDAP account, it is necessary to fill in the same e‑mail address so that the accounts can be paired later). Alternatively, you can create an *Invitation* (link), which can be sent to students via other channels (e‑mail, Mattermost, ...).
+You can add students manually one by one (*Group students*, the *Add student* form). In the same place, you can also *Invite to register* a student who does not yet have an account in ReCodEx (if they have a CAS/LDAP account, it is necessary to fill in the same e‑mail address so that the accounts can be paired later). Alternatively, you can create an *Invitation* (link), which can be sent to students via other channels (e‑mail, Mattermost, ...).
 
-> **What is the difference between an administrator and a group leader?**
+> **What is the difference between an administrator and a supervisor?**
 
-An administrator has all permissions for the group and its subgroups. A leader cannot manage teachers in the group and this permission is not inherited by subgroups; otherwise they have the same permissions as an administrator (they can manage students, create assignments, ...). Leaders are also not shown in the list of administrators (in the tree views of groups).
+An administrator has all permissions for the group and its subgroups. A supervisor cannot manage teachers in the group, and this permission is not inherited by subgroups; otherwise, they have the same permissions as an administrator (they can manage students, create assignments, ...). Supervisors are also not shown in the list of administrators (in the tree views of groups).
 
 > **Who is a group observer?**
 
-This is a user role in a group (like administrator or teacher). An observer can see all information in the group, but only in read-only mode.
+This is a user role in a group (like administrator or supervisor). An observer can see all information in the group, but in read-only mode.
 
 > **A student disappeared from my group. Where did they go?**
 
-By default, students can leave a group themselves (without the teacher’s knowledge). If this is undesirable, adjust the group settings and enable *Retain students*. In such a group, only a teacher (administrator/leader) can remove students. You can also easily add the student back to the group (and you will see their submitted solutions and points again; this data is not deleted when they leave the group).
+By default, students can leave a group themselves (without the teacher’s knowledge). If this is undesirable, adjust the group settings and enable the *Detaining* option. In such a group, only a teacher (administrator/supervisor) can remove students. You can also easily add the student back to the group (and you will see their submitted solutions and points again; this data is not deleted when they leave the group).
 
 > **What is an exam group?**
 
-This is just a flag indicating that the group is used for a one-time test/exam (an icon will be shown for the group). This flag is independent of the [exam date settings](https://github.com/ReCodEx/wiki/wiki/User-documentation%3A-Exam-groups), which can also be planned in a normal group.
+This is just a flag indicating that the group is used for a one-time test/exam (an icon will be shown for the group). This flag is independent of the [exam terms](https://github.com/ReCodEx/wiki/wiki/User-documentation%3A-Exam-groups), which can also be planned in a normal group.
 
 > **I accidentally deleted a group/exercise. Can it be recovered?**
 
@@ -101,5 +101,4 @@ There is no need to panic. Key entities (groups, exercises, assigned exercises, 
 
 > **I often need to perform bulk operations in ReCodEx. How do I avoid endless clicking?**
 
-ReCodEx has a standard REST API that is [documented here](https://recodex.github.io/api/). In addition, we provide a [Python library](https://github.com/ReCodEx/pylib) and its command-line extension [CLI](https://github.com/ReCodEx/cli). With their help, you can automate many operations using scripts in Python or Bash. For debugging, it is a good idea to try scripts on our [ReCodEx test instance](https://recodex-test.ms.mff.cuni.cz/), where production data is copied every night.
-
+ReCodEx has a standard REST API that is [documented here](https://recodex.github.io/api/). In addition, we provide a [Python library](https://github.com/ReCodEx/pylib) and its command-line extension [CLI](https://github.com/ReCodEx/cli). With their help, you can automate many operations using scripts in Python or Bash. For debugging, it is a good idea to try scripts on our [ReCodEx test instance](https://recodex-test.ms.mff.cuni.cz/), where production data are copied every night.
