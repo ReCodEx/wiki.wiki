@@ -77,7 +77,7 @@ Automatické načtení zapsaných studentů nám SIS neumožňuje. Studenti se m
 
 > **Můžu přidat studenty i jinak?**
 
-Studenty lze přidávat ručně jednoho po druhém (*Studenti ve skupině*, formulář *Přidat studenta*). Na stejném místě je možné *Pozvat k registraci* studenta, který ještě nemá účet v SISu (pokud má účet v CAS/LDAP, je nezbytné vyplnit mu stejnou emailovou adresu, aby mohly být účty později spárovány). Alternativní postup je vytvořit *Pozvánku* (odkaz), kterou lze studentům zaslat alternativními kanály (email, Mattermost, ...).
+Studenty lze přidávat ručně jednoho po druhém (*Studenti ve skupině*, formulář *Přidat studenta*). Na stejném místě je možné *Pozvat k registraci* studenta, který ještě nemá účet v ReCodExu (pokud má účet v CAS/LDAP, je nezbytné vyplnit mu stejnou emailovou adresu, aby mohly být účty později spárovány). Alternativní postup je vytvořit *Pozvánku* (odkaz), kterou lze studentům zaslat alternativními kanály (email, Mattermost, ...).
 
 > **Jaký je rozdíl mezi administrátorem a vedoucím skupiny?**
 
