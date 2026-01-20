@@ -91,5 +91,6 @@ The exercise holds time and memory limits, which are set to be valid on the sele
 
 # Pipelines
 
+<img width="966" height="623" alt="image" src="https://github.com/user-attachments/assets/b6ec48f1-1be6-4189-bcdc-62483faa258c" />
 
 ## Other features
