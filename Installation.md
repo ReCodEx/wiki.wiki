@@ -1,5 +1,7 @@
 ---
+
 This page is currently being rewritten. The old installation manual page is here: [[Installation (OLD)]]
+
 ---
 
 This tutorial describes a complete installation and configuration of ReCodEx on RHEL-compatible systems (we use [AlmaLinux](https://almalinux.org/) 10). Some details may vary for other systems (RPM packages are released for el10 systems only) and possibly also change in the future. We also have experience running ReCodEx on Debian-based systems, but we do not provide deb packages for installation (modules needs to be installed from git repositories).
@@ -19,6 +21,6 @@ The web app and the core module (REST API) are essential in all cases. The broke
 
 The installation is divided into steps:
 
-1) [Prerequisites]
-2) Installation of the web application and the core module
+1) [[Prerequisites|Installation: Prerequisites]]
+2) [[Installing main modules|Installation: Main modules]]
 
