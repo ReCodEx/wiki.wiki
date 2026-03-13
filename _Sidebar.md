@@ -8,9 +8,12 @@
 - [[Runtime Environments]]
 - [[Exit Code Mappings]]
 
+### [[Installation]]
+1) [[Prerequisites|Installation: Prerequisites]]
+2) [[Installing main modules|Installation: Main modules]]
+
 ### Appendices
 
-- [[Installation]]
 - [[Job Configuration]]
 - [[Exercise Configuration]]
 - [[Database]]
