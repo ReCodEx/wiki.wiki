@@ -1,3 +1,9 @@
+# THIS SECTION IS BEING REWRITTEN
+
+Below is the old version.
+
+---
+
 When all components are working together, consider switching the `logger` > `level`
 from `debug` to `info` for broker and monitor (and do not forget to restart the services).
 
