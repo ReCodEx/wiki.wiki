@@ -10,7 +10,7 @@
 
 ### Appendices
 
-- [[Installation (OLD)]]
+- [[Installation]]
 - [[Job Configuration]]
 - [[Exercise Configuration]]
 - [[Database]]
