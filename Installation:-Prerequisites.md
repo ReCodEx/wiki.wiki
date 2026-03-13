@@ -1,10 +1,10 @@
-Before we get started, make sure that you are using a file system that supports ACLs. If you are doing fresh install of modern distro, it should not be a problem. Filesystems like `xfs` and `zfs` use ACLs always. Older filesystems like `ext4` use ACLs unless you explicitly disable them. However, if you are using more obscure FS, make sure ACLs are in place (ReCodEx will work without ACLs, but all recodex-core CLI commands would have to be executed under `apache`/web-server user). Furthermore, the isolate sandbox (required by backend workers) could use disk quotas.
+Before we get started, make sure that you are using a file system that supports ACLs. If you are doing a fresh install of a modern distro, it should not be a problem. Filesystems like `xfs` and `zfs` always use ACLs. Older filesystems like `ext4` use ACLs unless you explicitly disable them. However, if you are using more obscure FS, make sure ACLs are in place (ReCodEx will work without ACLs, but all recodex-core CLI commands would have to be executed under `apache`/web-server user). Furthermore, the *isolate* sandbox (required by backend workers) could use disk quotas.
 
-After minimal installation of your system do the following:
-* Disable SELinux (it is possible to run ReCodEx with SELinux, but it is not tested and you would have to set up the policies yourself)
+After minimal installation of your system, do the following:
+* Disable SELinux (it is possible to run ReCodEx with SELinux, but it is not tested, and you would have to set up the policies yourself)
 * Enable EPEL and Power Tools/CRB repos
-* Apache 2.4 (httpd service), configure it, install SSL certificates, and open firewall for HTTPS
-* MariaDB (10.3 or newer); it is also recommended to secure the DB properly (set root password etc.) 
+* Apache 2.4 (httpd service), configure it, install SSL certificates, and open the firewall for HTTPS
+* MariaDB (10.3 or newer); it is also recommended to secure the DB properly (set root password, etc.) 
 * PHP 8.3 (PHP 8.4 is not supported yet)
 * Node.js 22.x or 24.x
 
@@ -19,7 +19,7 @@ Install Apache and SSL. We use certbot and Let's Encrypt for SSL certificates, b
 # dnf install httpd mod_ssl certbot python3-certbot-apache
 ```
 
-Open `/etc/httpd/conf.d/<your-domain-name>.conf` file (use your domain name or other name for the config file like `default`) in your favorite editor an copy inside the following:
+Open `/etc/httpd/conf.d/<your-domain-name>.conf` file (use your domain name or other name for the config file like `default`) in your favorite editor and copy inside the following:
 ```
 <VirtualHost *:80>
     ServerName <your-domain-name>
@@ -53,7 +53,7 @@ Finally, use certbot to get the SSL certificates for your domain:
 ```
 # certbot --apache
 ```
-The certbot will manage your certificates automatically (request new ones and deploy them when needed). Also, it created a new config file in `/etc/httpd/conf.d` (something like your previous config file with `-le-ssl.conf` suffix). This file you will need to edit later to configure web-app and core modules properly.
+The certbot will manage your certificates automatically (request new ones and deploy them when needed). Also, it created a new config file in `/etc/httpd/conf.d` (something like your previous config file with `-le-ssl.conf` suffix). This file you will need to edit later to configure the web-app and core modules properly.
 
 
 Installing and configuring MariaDB:
@@ -67,7 +67,7 @@ Create the database and user for ReCodEx. Run
 ```
 # mysql -uroot -p
 ```
-And then execute these SQLs on terminal:
+And then execute these SQLs on the terminal:
 ```sql
 CREATE DATABASE `recodex`;
 CREATE USER 'recodex'@'localhost' IDENTIFIED BY 'someSecretPasswordYouNeedToSetYourself';
@@ -81,7 +81,7 @@ Configuring the PHP repository:
 # dnf install dnf-utils http://rpms.remirepo.net/enterprise/remi-release-10.rpm
 # dnf module enable php:remi-8.3
 ```
-You can pre-install php (`dnf install php`), but if you are installing core module from rpm package, it will pull the required PHP version as dependency.
+You can pre-install PHP (`dnf install php`), but if you are installing the core module from rpm package, it will pull the required PHP version as a dependency.
 
 Installing Node.js:
 ```
@@ -90,9 +90,9 @@ Installing Node.js:
 # dnf -y install nodejs
 ```
 
-You may check the right version is installed by typing `node -v`, which should report version of Node.js (starting with 24).
+You may check the right version is installed by typing `node -v`, which should report the version of Node.js (starting with 24).
 
-Finally, for installing modules from rpm packages, you need to add ReCodEx repository to your system:
+Finally, for installing modules from rpm packages, you need to add the ReCodEx repository to your system:
 ```
 # dnf copr enable semai/ReCodEx
 ```
