@@ -96,3 +96,8 @@ Finally, for installing modules from rpm packages, you need to add ReCodEx repos
 ```
 # dnf copr enable semai/ReCodEx
 ```
+
+---
+
+- Back to main [[Installation]] page
+- Next: [[Installing main modules|Installation: Main modules]]
