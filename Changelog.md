@@ -17,7 +17,10 @@ The [sis-web-app](https://github.com/ReCodEx/SIS-ext-webapp) and [sis-core](http
 | 13.2.2025   |  v2.**15**.0 |  v2.**15**.0 |  v1.9.0      |  v1.4.0  |  v1.1.1      |  v1.2.0      | ---        | ---        |
 
 ## 20.3.2026
-IN PROGRESS...
+- Solving problems with a large amount of data (solutions, files) on various pages
+- Optimizing ACL for faster data loading
+- Fixing various UI issues (progress bar, shortcut keys...)
+- Upgrading JWT lib (!!! new secret key must be at least 32 chars long !!!)
 
 ## 13.2.2026
 - Adding a "logout from all sessions" button and short session option to login forms (so users can work more safely on public PCs).
