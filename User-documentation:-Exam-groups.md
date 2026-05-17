@@ -59,10 +59,10 @@ A new exam term can be scheduled (or started immediately) on the *Exam Terms* pa
 ![image](https://github.com/user-attachments/assets/0f7f4251-a64a-4171-b059-2a0bdba2f8a3)
 
 When the exam is being scheduled, a *lock type* needs to be selected, which defines the level of access the locked students will have.
-- **Restricted access**: the lock will prevent students from accessing any other group once they are locked in.
-- **Accepted solutions**: the lock will permit the students to access other groups in read-only mode, but only solutions marked as accepted are accessible.
-- **Reviewed and accepted solutions**: the lock will permit the students to access other groups in read-only mode, but only solutions marked either accepted or reviewed are accessible.
-- **All visible (read-only)**: the lock will permit the students to access other groups in read-only mode, and all the solutions are accessible.
+- **restricted**: the lock will prevent students from accessing any other group once they are locked in.
+- **accepted**: the lock will permit the students to access other groups in read-only mode, but only solutions marked as **accepted** are accessible.
+- **reviewed**: the lock will permit the students to access other groups in read-only mode, but only solutions marked either **accepted or reviewed** are accessible.
+- **visible**: the lock will permit the students to access other groups in read-only mode, and **all** the solutions are accessible.
 
 The *accepted* and *reviewed* lock types were introduced to allow students access to their previous solutions whilst preventing them from uploading unsanctioned source code to other groups (which may not even be accessible by the teacher who supervises the test). It is assumed that accepted or reviewed solutions were checked by a teacher, so they should be ok.
 
