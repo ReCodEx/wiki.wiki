@@ -4,7 +4,7 @@ The [sis-web-app](https://github.com/ReCodEx/SIS-ext-webapp) and [sis-core](http
 
 | Date | [web-app](https://github.com/ReCodEx/web-app/releases) | [core-api](https://github.com/ReCodEx/api/releases) | [worker](https://github.com/ReCodEx/worker/releases) | [broker](https://github.com/ReCodEx/broker/releases) | [monitor](https://github.com/ReCodEx/monitor/releases) | [cleaner](https://github.com/ReCodEx/cleaner/releases) | [sis-web-app](https://github.com/ReCodEx/SIS-ext-webapp) | [sis-core](https://github.com/ReCodEx/SIS-ext-core) |
 | --- |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| 20.3.2026   |  v2.**22**.0 |  v2.**22**.0 |  v1.9.1      |  v1.4.0  |  v1.3.0      |  v1.3.0      | v1.1.0     | v1.1.0     |
+| 17.5.2026   |  v2.**22**.0 |  v2.**22**.0 |  v1.9.1      |  v1.4.0  |  v1.3.0      |  v1.3.0      | v1.1.0     | v1.1.0     |
 | 20.3.2026   |  v2.**21**.0 |  v2.**21**.0 |  v1.9.1      |  v1.4.0  |  v1.3.0      |  v1.3.0      | v1.1.0     | v1.1.0     |
 | 13.2.2026   |  v2.**20**.0 |  v2.**20**.0 |  v1.9.1      |  v1.4.0  |  v1.**3**.0  |  v1.3.0      | v1.**1**.0 | v1.**1**.0 |
 | 14.12.2025  |  v2.**19**.0 |  v2.**19**.0 |  v1.9.1      |  v1.4.0  |  v1.2.0      |  v1.3.0      | v1.0.0     | v1.0.0     |
