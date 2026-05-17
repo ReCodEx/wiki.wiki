@@ -4,6 +4,7 @@ The [sis-web-app](https://github.com/ReCodEx/SIS-ext-webapp) and [sis-core](http
 
 | Date | [web-app](https://github.com/ReCodEx/web-app/releases) | [core-api](https://github.com/ReCodEx/api/releases) | [worker](https://github.com/ReCodEx/worker/releases) | [broker](https://github.com/ReCodEx/broker/releases) | [monitor](https://github.com/ReCodEx/monitor/releases) | [cleaner](https://github.com/ReCodEx/cleaner/releases) | [sis-web-app](https://github.com/ReCodEx/SIS-ext-webapp) | [sis-core](https://github.com/ReCodEx/SIS-ext-core) |
 | --- |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| 20.3.2026   |  v2.**22**.0 |  v2.**22**.0 |  v1.9.1      |  v1.4.0  |  v1.3.0      |  v1.3.0      | v1.1.0     | v1.1.0     |
 | 20.3.2026   |  v2.**21**.0 |  v2.**21**.0 |  v1.9.1      |  v1.4.0  |  v1.3.0      |  v1.3.0      | v1.1.0     | v1.1.0     |
 | 13.2.2026   |  v2.**20**.0 |  v2.**20**.0 |  v1.9.1      |  v1.4.0  |  v1.**3**.0  |  v1.3.0      | v1.**1**.0 | v1.**1**.0 |
 | 14.12.2025  |  v2.**19**.0 |  v2.**19**.0 |  v1.9.1      |  v1.4.0  |  v1.2.0      |  v1.3.0      | v1.0.0     | v1.0.0     |
@@ -15,6 +16,14 @@ The [sis-web-app](https://github.com/ReCodEx/SIS-ext-webapp) and [sis-core](http
 | 18.2.2025   |  v2.15.1     |  v2.15.0     |  v1.9.0      |  v1.4.0  |  v1.1.1      |  v1.2.0      | **v0.1.0** | **v0.1.0** |
 | 14.2.2025   |  v2.15.**1** |  v2.15.0     |  v1.9.0      |  v1.4.0  |  v1.1.1      |  v1.2.0      | ---        | ---        |
 | 13.2.2025   |  v2.**15**.0 |  v2.**15**.0 |  v1.9.0      |  v1.4.0  |  v1.1.1      |  v1.2.0      | ---        | ---        |
+
+## 17.5.2026
+- Extending exam lock from strict/regular to four types (restricted, accepted, reviewed, and visible).
+- Restricting the number of solution files that can be displayed in solution detail and source code pages.
+- Fixing OpenAPI (Swagger) generator and specification.
+- Fixing bug in zip content retrieval and visualization.
+- New way of generating the version file to properly report the API version.
+
 
 ## 20.3.2026
 - Solving problems with a large amount of data (solutions, files) on various pages
