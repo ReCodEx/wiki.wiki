@@ -68,11 +68,11 @@ The *accepted* and *reviewed* lock types were introduced to allow students acces
 
 It is recommended to set the beginning time slightly later than the exam is expected to start, since it can be edited until the exam starts. For convenience, there is also a *Start Now* button, which changes the beginning to the current time.
 
-![image](https://github.com/user-attachments/assets/c896552c-3320-45d9-9ca8-01254416048c)
+<img width="720" height="342" alt="image" src="https://github.com/user-attachments/assets/4b7946ee-84ce-4766-8c00-72db5a43e6bc" />
 
 Once the exam is started, only its end time may be edited. There is also a *Terminate Now* button that quickly adjusts the exam end time to the current time.
 
-![image](https://github.com/user-attachments/assets/01daaaac-c043-4d44-a0e1-713856cb673e)
+<img width="713" height="343" alt="image" src="https://github.com/user-attachments/assets/f1ee43e4-fd16-43c0-85f9-0d757fda1d32" />
 
 Once the exam terminates, it can no longer be edited, and all the locks are released. Hence, it is usually practical to set the exam end time with a sufficient margin, especially since the teacher can cut it short with a single button.
 
