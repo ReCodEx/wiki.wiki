@@ -58,11 +58,13 @@ A new exam term can be scheduled (or started immediately) on the *Exam Terms* pa
 
 ![image](https://github.com/user-attachments/assets/0f7f4251-a64a-4171-b059-2a0bdba2f8a3)
 
-When the exam is being scheduled, a *lock type* needs to be selected which defines the level of access the locked students will have.
-- **Strict** lock will prevent students from accessing any other group once they have locked in.
-- **Regular** lock will permit the students to access other groups, but only in read-only mode.
+When the exam is being scheduled, a *lock type* needs to be selected, which defines the level of access the locked students will have.
+- **Restricted access**: the lock will prevent students from accessing any other group once they are locked in.
+- **Accepted solutions**: the lock will permit the students to access other groups in read-only mode, but only solutions marked as accepted are accessible.
+- **Reviewed and accepted solutions**: the lock will permit the students to access other groups in read-only mode, but only solutions marked either accepted or reviewed are accessible.
+- **All visible (read-only)**: the lock will permit the students to access other groups in read-only mode, and all the solutions are accessible.
 
-It is recommended to set the beginning time slightly later than the exam is expected to start since it can be edited until the exam starts. For convenience, there is also a *Start Now* button which changes the beginning to the current time.
+It is recommended to set the beginning time slightly later than the exam is expected to start, since it can be edited until the exam starts. For convenience, there is also a *Start Now* button, which changes the beginning to the current time.
 
 ![image](https://github.com/user-attachments/assets/c896552c-3320-45d9-9ca8-01254416048c)
 
