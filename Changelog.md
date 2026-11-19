@@ -4,6 +4,7 @@ The [sis-web-app](https://github.com/ReCodEx/SIS-ext-webapp) and [sis-core](http
 
 | Date | [web-app](https://github.com/ReCodEx/web-app/releases) | [core-api](https://github.com/ReCodEx/api/releases) | [worker](https://github.com/ReCodEx/worker/releases) | [broker](https://github.com/ReCodEx/broker/releases) | [monitor](https://github.com/ReCodEx/monitor/releases) | [cleaner](https://github.com/ReCodEx/cleaner/releases) | [sis-web-app](https://github.com/ReCodEx/SIS-ext-webapp) | [sis-core](https://github.com/ReCodEx/SIS-ext-core) |
 | --- |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| 19.11.2026  |  v2.**23**.0 |  v2.23.0     |  v2.0.0      |  v1.4.0  |  v1.3.0      |  v1.3.0      | v1.1.**1** | v1.1.**1** |
 | 9.10.2026   |  v2.22.0     |  v2.**23**.0 |  v**2.0.0**  |  v1.4.0  |  v1.3.0      |  v1.3.0      | v1.1.0     | v1.1.0     |
 | 17.5.2026   |  v2.**22**.0 |  v2.**22**.0 |  v1.9.1      |  v1.4.0  |  v1.3.0      |  v1.3.0      | v1.1.0     | v1.1.0     |
 | 20.3.2026   |  v2.**21**.0 |  v2.**21**.0 |  v1.9.1      |  v1.4.0  |  v1.3.0      |  v1.3.0      | v1.1.0     | v1.1.0     |
@@ -17,6 +18,9 @@ The [sis-web-app](https://github.com/ReCodEx/SIS-ext-webapp) and [sis-core](http
 | 18.2.2025   |  v2.15.1     |  v2.15.0     |  v1.9.0      |  v1.4.0  |  v1.1.1      |  v1.2.0      | **v0.1.0** | **v0.1.0** |
 | 14.2.2025   |  v2.15.**1** |  v2.15.0     |  v1.9.0      |  v1.4.0  |  v1.1.1      |  v1.2.0      | ---        | ---        |
 | 13.2.2025   |  v2.**15**.0 |  v2.**15**.0 |  v1.9.0      |  v1.4.0  |  v1.1.1      |  v1.2.0      | ---        | ---        |
+
+## 19.11.2026
+- Fixing bugs and security issues.
 
 ## 9.10.2026
 - The worker now supports two sandboxes (isolate v2 and new [ReCodEx Guardian](https://github.com/ReCodEx/guardian), which is our new default.
