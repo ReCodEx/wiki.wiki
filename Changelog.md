@@ -4,6 +4,7 @@ The [sis-web-app](https://github.com/ReCodEx/SIS-ext-webapp) and [sis-core](http
 
 | Date | [web-app](https://github.com/ReCodEx/web-app/releases) | [core-api](https://github.com/ReCodEx/api/releases) | [worker](https://github.com/ReCodEx/worker/releases) | [broker](https://github.com/ReCodEx/broker/releases) | [monitor](https://github.com/ReCodEx/monitor/releases) | [cleaner](https://github.com/ReCodEx/cleaner/releases) | [sis-web-app](https://github.com/ReCodEx/SIS-ext-webapp) | [sis-core](https://github.com/ReCodEx/SIS-ext-core) |
 | --- |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| 29.11.2026  |  v2.**24**.0 |  v2.**24**.0 |  v2.0.0      |  v1.4.0  |  v1.3.0      |  v1.3.0      | v1.1.1     | v1.1.1     |
 | 19.11.2026  |  v2.**23**.0 |  v2.23.0     |  v2.0.0      |  v1.4.0  |  v1.3.0      |  v1.3.0      | v1.1.**1** | v1.1.**1** |
 | 9.10.2026   |  v2.22.0     |  v2.**23**.0 |  v**2.0.0**  |  v1.4.0  |  v1.3.0      |  v1.3.0      | v1.1.0     | v1.1.0     |
 | 17.5.2026   |  v2.**22**.0 |  v2.**22**.0 |  v1.9.1      |  v1.4.0  |  v1.3.0      |  v1.3.0      | v1.1.0     | v1.1.0     |
@@ -18,6 +19,13 @@ The [sis-web-app](https://github.com/ReCodEx/SIS-ext-webapp) and [sis-core](http
 | 18.2.2025   |  v2.15.1     |  v2.15.0     |  v1.9.0      |  v1.4.0  |  v1.1.1      |  v1.2.0      | **v0.1.0** | **v0.1.0** |
 | 14.2.2025   |  v2.15.**1** |  v2.15.0     |  v1.9.0      |  v1.4.0  |  v1.1.1      |  v1.2.0      | ---        | ---        |
 | 13.2.2025   |  v2.**15**.0 |  v2.**15**.0 |  v1.9.0      |  v1.4.0  |  v1.1.1      |  v1.2.0      | ---        | ---        |
+
+## 29.11.2026
+- Limiting the number of concurrent uploads so React won't get overwhelmed by simultaneous updates.
+- Upgrading and fixing the Swagger generator and OpenAPI documentation.
+- Updating email templates so the emails look less like spam.
+- Fixing several bugs.
+- Enforcing light mode on the entire application.
 
 ## 19.11.2026
 - Fixing bugs and security issues.
